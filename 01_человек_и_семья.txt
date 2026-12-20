@@ -1,64 +1,73 @@
-взрослый	l'adulte([ladylt])
-младенец	le bébé([lə bebe])
-мальчик	le garçon([lə gaʁsɔ̃])
-ребёнок	l'enfant([lɑ̃fɑ̃])
-дочь	la fille([la fij])
-девочка	la fille([la fij])
-человек	l'humain([lymɛ̃])
-мужчина	l'homme([lɔm])
-женщина	la femme([la fam])
-я	je([ʒə])
-он	il([il])
-она	elle([ɛl])
-мы	nous([nu])
-ты/вы	tu/vous([ty]/[vu])
-они	ils/elles([il/ɛl])
-брат	le frère([lə fʁɛʁ])
-сестра	la sœur([la sœʁ])
-отец	le père([lə pɛʁ])
-мать	la mère([la mɛʁ])
-дедушка	le grand-père([lə gʁɑ̃pɛʁ])
-бабушка	la grand-mère([la ʁɑ̃mɛʁ])
-муж	le mari([lə maʁi])
-жена	la femme([la fam])
-сын	le fils([lə fis])
-родитель	le parent([lə paʁɑ̃])
-семья	la famille([la famij])
-друг	l'ami([lami])
-сосед	le voisin([lə vwazɛ̃])
-персона	la personne([la pɛʁsɔn])
-ребёнок	l'enfant([lɑ̃fɑ̃])
-младенец	le bébé([lə bebe])
-взрослый	l'adulte([ladylt])
-старый	vieux([vjø])
-пожилой	âgé([aʒe])
-молодой	jeune([ʒœn])
-новый	nouveau([nuvo])
-подросток	l'adolescent([ladɔlɛsɑ̃])
-старик	le vieillard([lə vjɛjaʁ])
-молодёжь	la jeunesse([la ʒønɛs])
-поколение	la génération([la ʒeneʁasjɔ̃])
-дядя	l'oncle([lɔ̃kl])
-тётя	la tante([la tɑ̃t])
-племянник	le neveu([lə nəvø])
-племянница	la nièce([la njɛs])
-кузен	le cousin([lə kuzɛ̃])
-кузина	la cousine([la kuzin])
-свекровь	la belle-mère([la bɛlmɛʁ])
-свёкор	le beau-père([lə bopɛʁ])
-невестка	la belle-fille([la bɛlfij])
-зять	le gendre([lə ʒɑ̃dʁ])
-тесть	le beau-père([lə bopɛʁ])
-тёща	la belle-mère([la bɛlmɛʁ])
-жених	le fiancé([lə fjɑ̃se])
-невеста	la fiancée([la fjɑ̃se])
-супруг	le conjoint([lə kɔ̃ʒwɛ̃])
-супруга	la conjointe([la kɔ̃ʒwɛ̃t])
-одиночка	le célibataire([lə selibataiʁ])
-вдовец	le veuf([lə vøf])
-вдова	la veuve([la vøv])
-разведённый	le divorcé([lə divɔʁse])
-разведённая	la divorcée([la divɔʁse])
-парочка	le couple([lə kupl])
-домохозяйка	la femme au foyer([la fam o fwaje])
-домохозяин	le père au foyer([lə pɛʁ o fwaje])
+взрослый	l'adulte (m/f) [ladylt]
+младенец	le bébé [lə bebe]
+мальчик	le garçon [lə ɡaʁsɔ̃]
+ребёнок	l'enfant (m/f) [lɑ̃fɑ̃]
+девочка, дочь	la fille [la fij]
+человек (представитель человеческого вида)	l'humain (m) [lymɛ̃]
+мужчина	l'homme (m) [lɔm]
+женщина, жена	la femme [la fam]
+я	je [ʒə]
+он	il [il]
+она	elle [ɛl]
+мы	nous [nu]
+ты	tu [ty]
+вы, Вы	vous [vu]
+они (мужской род или смешанная группа)	ils [il]
+они (женский род)	elles [ɛl]
+брат	le frère [lə fʁɛʁ]
+сестра	la sœur [la sœʁ]
+отец	le père [lə pɛʁ]
+мать	la mère [la mɛʁ]
+дедушка	le grand-père [lə ɡʁɑ̃pɛʁ]
+бабушка	la grand-mère [la ɡʁɑ̃mɛʁ]
+муж	le mari [lə maʁi]
+сын	le fils [lə fis]
+родитель	le parent [lə paʁɑ̃]
+родители	les parents (m pl.) [le paʁɑ̃]
+дедушка и бабушка	les grands-parents (m pl.) [le ɡʁɑ̃ paʁɑ̃]
+внук	le petit-fils [lə pəti fis]
+внучка	la petite-fille [la pətit fij]
+внуки	les petits-enfants (m pl.) [le pətizɑ̃fɑ̃]
+семья	la famille [la famij]
+друг	l'ami (m) [lami]
+подруга	l'amie (f) [lami]
+сосед	le voisin [lə vwazɛ̃]
+соседка	la voisine [la vwazin]
+человек, персона	la personne [la pɛʁsɔn]
+старый, старая	vieux / vieille [vjø / vjɛj]
+старый (перед гласной или немым h)	vieil [vjɛj]
+пожилой, пожилая	âgé / âgée [aʒe]
+молодой, молодая	jeune [ʒœn]
+новый, новая	nouveau / nouvelle [nuvo / nuvɛl]
+новый (перед гласной или немым h)	nouvel [nuvɛl]
+подросток (юноша)	l'adolescent (m) [ladɔlɛsɑ̃]
+подросток (девушка)	l'adolescente (f) [ladɔlɛsɑ̃t]
+старик	le vieillard [lə vjɛjaʁ]
+молодёжь	la jeunesse [la ʒœnɛs]
+поколение	la génération [la ʒeneʁasjɔ̃]
+дядя	l'oncle (m) [lɔ̃kl]
+тётя	la tante [la tɑ̃t]
+племянник	le neveu [lə nəvø]
+племянница	la nièce [la njɛs]
+кузен	le cousin [lə kuzɛ̃]
+кузина	la cousine [la kuzin]
+свекровь, тёща, мачеха	la belle-mère [la bɛlmɛʁ]
+свёкор, тесть, отчим	le beau-père [lə bopɛʁ]
+невестка (жена сына), падчерица	la belle-fille [la bɛlfij]
+зять	le gendre [lə ʒɑ̃dʁ]
+пасынок, зять	le beau-fils [lə bo fis]
+жених	le fiancé [lə fjɑ̃se]
+невеста	la fiancée [la fjɑ̃se]
+супруг	le conjoint [lə kɔ̃ʒwɛ̃]
+супруга	la conjointe [la kɔ̃ʒwɛ̃t]
+холостяк, мужчина без пары	le célibataire [lə selibatɛʁ]
+незамужняя женщина, женщина без пары	la célibataire [la selibatɛʁ]
+одиночка	le solitaire [lə sɔlitɛʁ]
+вдовец	le veuf [lə vœf]
+вдова	la veuve [la vøv]
+разведённый	le divorcé [lə divɔʁse]
+разведённая	la divorcée [la divɔʁse]
+пара (в отношениях)	le couple [lə kupl]
+домохозяйка	la femme au foyer [la fam o fwaje]
+отец, занимающийся домом и детьми	le père au foyer [lə pɛʁ o fwaje]
+мужчина, ведущий домашнее хозяйство	l'homme au foyer (m) [lɔm o fwaje]

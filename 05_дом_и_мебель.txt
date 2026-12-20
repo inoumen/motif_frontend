@@ -1,124 +1,130 @@
-квартира	l'appartement([lapartəmɑ̃])
-дом	la maison([la mɛzɔ̃])
-комната	la chambre([la ʃɑ̃bʁ])
-спальня	la chambre([la ʃɑ̃bʁ])
-ванная комната	la salle de bain([la sal də bɛ̃])
-кухня	la cuisine([la kɥizin])
-кровать	le lit([lə li])
-стул	la chaise([la ʃɛz])
-стол	la table([la tabl])
-дверь	la porte([la pɔʁt])
-окно	la fenêtre([la fənɛtʁ])
-потолок	le plafond([lə plafɔ̃])
-пол	le sol([lə sɔl])
-стена	le mur([lə myʁ])
-крыша	le toit([lə twa])
-двор	la cour([la kuʁ])
-ключ	la clé([la kle])
-замок	la serrure([la seʁyʁ])
-лампа	la lampe([la lɑ̃p])
-зеркало	le miroir([lə miʁwaʁ])
-ковёр	le tapis([lə tapi])
-подушка	l'oreiller([lɔʁɛje])
-одеяло	la couverture([la kuvɛʁtyʁ])
-ванна	la baignoire([la bɛɲwaʁ])
-душ	la douche([la duʃ])
-туалет	les toilettes([le twalɛt])
-гараж	le garage([lə gaʁaʒ])
-подвал	le sous-sol([lə susɔl])
-чердак	le grenier([lə gʁənje])
-балкон	le balcon([lə balkɔ̃])
-гостиная	le salon([lə salɔ̃])
-столовая	la salle à manger([la sal a mɑ̃ʒe])
-прихожая	l'entrée([lɑ̃tʁe])
-коридор	le couloir([lə kulwaʁ])
-кабинет	le bureau([lə byʁo])
-кладовка	le débarras([lə debaʁa])
-подсобка	la remise([la ʁəmiz])
-веранда	la véranda([la veʁɑ̃da])
-терраса	la terrasse([la tɛʁas])
-патио	le patio([lə patjo])
-двор	la cour([la kuʁ])
-сад	le jardin([lə ʒaʁdɛ̃])
-забор	la clôture([la klotyʁ])
-ворота	le portail([lə pɔʁtaj])
-калитка	la porte([la pɔʁt])
-лестница	l'escalier([leskalje])
-лифт	l'ascenseur([lasɑ̃sœʁ])
-эскалатор	l'escalator([leskalatɔʁ])
-диван	le canapé([lə kanape])
-кресло	le fauteuil([lə fotœj])
-пуфик	le pouf([lə puf])
-табурет	le tabouret([lə tabuʁɛ])
-кресло-качалка	la berceuse([la bɛʁsøz])
-кресло-мешок	le pouf([lə puf])
-журнальный столик	la table basse([la tabl bas])
-обеденный стол	la table à manger([la tabl a mɑ̃ʒe])
-письменный стол	le bureau([lə byʁo])
-тумбочка	la table de chevet([la tabl də ʃəvɛ])
-комод	la commode([la kɔmɔd])
-шкаф	le placard([lə plakaʁ])
-гардероб	l'armoire([laʁmwaʁ])
-книжный шкаф	la bibliothèque([la bibliɔtɛk])
-сервант	le buffet([lə byfɛ])
-витрина	la vitrine([la vitʁin])
-тумба	la console([la kɔ̃sɔl])
-полка	l'étagère([letaʒɛʁ])
-вешалка	le portemanteau([lə pɔʁtəmɑ̃to])
-крючок	le crochet([lə kʁɔʃɛ])
-кровать	le lit([lə li])
-двуспальная кровать	le lit double([lə li dubl])
-односпальная кровать	le lit simple([lə li sɛ̃pl])
-диван-кровать	le canapé-lit([lə kanapeli])
-раскладывающийся диван	le canapé convertible([lə kanape kɔ̃vɛʁtibl])
-матрас	le matelas([lə matla])
-пружинный матрас	le matelas à ressorts([lə matla a ʁəsɔʁ])
-подушка	le coussin([lə kusɛ̃])
-наволочка	la taie d'oreiller([la tɛ dɔʁɛje])
-простыня	le drap([lə dʁa])
-пододеяльник	la housse de couette([la us də kut])
-одеяло	la couverture([la kuvɛʁtyʁ])
-покрывало	le couvre-lit([lə kuvʁəli])
-плед	le plaid([lə plɛd])
-коврик	le tapis([lə tapi])
-ковёр	le tapis([lə tapi])
-палас	la moquette([la mɔkɛt])
-ламинат	le parquet([lə paʁkɛ])
-паркет	le parquet([lə paʁkɛ])
-плитка	le carrelage([lə kaʁlaʒ])
-линолеум	le linoléum([lə linoleɔm])
-обои	le papier peint([lə papje pɛ̃])
-краска	la peinture([la pɛ̃tyʁ])
-штукатурка	le plâtre([lə platʁ])
-плитка	le carrelage([lə kaʁlaʒ])
-ванна	la baignoire([la bɛɲwaʁ])
-душ	la douche([la duʃ])
-раковина	le lavabo([lə lavabo])
-унитаз	les toilettes([le twalɛt])
-биде	le bidet([lə bide])
-смеситель	le robinet([lə ʁɔbinɛ])
-краны	les robinets([le ʁɔbinɛ])
-душевая кабина	la cabine de douche([la kabin də duʃ])
-ванная комната	la salle de bain([la sal də bɛ̃])
-туалет	les toilettes([le twalɛt])
-полотенце	la serviette([la sɛʁvjɛt])
-полотенце для рук	la serviette de toilette([la sɛʁvjɛt də twalɛt])
-полотенце для тела	la serviette de bain([la sɛʁvjɛt də bɛ̃])
-коврик для ванной	le tapis de bain([lə tapi də bɛ̃])
-занавеска для душа	le rideau de douche([lə ʁido də duʃ])
-зеркало	le miroir([lə miʁwaʁ])
-шкафчик	le placard([lə plakaʁ])
-полка для ванной	l'étagère de salle de bain([letaʒɛʁ də sal də bɛ̃])
-корзина для белья	le panier à linge([lə panje a lɛ̃ʒ])
-стиральная машина	la machine à laver([la maʃin a lave])
-сушильная машина	le sèche-linge([lə sɛʃlɛ̃ʒ])
-гладильная доска	la planche à repasser([la plɑ̃ʃ a ʁəpase])
-утюг	le fer à repasser([lə fɛʁ a ʁəpase])
-пылесос	l'aspirateur([laspiʁatœʁ])
-швабра	la serpillière([la sɛʁpijɛʁ])
-ведро	le seau([lə so])
-тряпка	le chiffon([lə ʃifɔ̃])
-губка	l'éponge([lepɔ̃ʒ])
-моющее средство	le détergent([lə detɛʁʒɑ̃])
-отбеливатель	l'eau de Javel([lo də ʒavɛl])
-кондиционер для белья	l'adoucissant([ladusisɑ̃])
+квартира	l'appartement (m) [lapaʁtəmɑ̃]
+дом	la maison [la mɛzɔ̃]
+комната	la pièce [la pjɛs]
+спальня	la chambre [la ʃɑ̃bʁ]
+ванная комната	la salle de bain [la sal də bɛ̃]
+кухня	la cuisine [la kɥizin]
+холодильник	le réfrigérateur [lə ʁefʁiʒeʁatœʁ]
+холодильник (разг.)	le frigo [lə fʁiɡo]
+морозильник	le congélateur [lə kɔ̃ʒelatœʁ]
+духовка	le four [lə fuʁ]
+микроволновка	le micro-ondes [lə mikʁoɔ̃d]
+чайник (для кипячения воды)	la bouilloire [la bujwaʁ]
+посудомоечная машина	le lave-vaisselle [lə lav vɛsɛl]
+кухонная мойка	l'évier (m) [levje]
+кухонная плита	la cuisinière [la kɥizinjɛʁ]
+кровать	le lit [lə li]
+стул	la chaise [la ʃɛz]
+стол	la table [la tabl]
+дверь	la porte [la pɔʁt]
+окно	la fenêtre [la fənɛtʁ]
+потолок	le plafond [lə plafɔ̃]
+пол	le sol [lə sɔl]
+стена	le mur [lə myʁ]
+крыша	le toit [lə twa]
+двор	la cour [la kuʁ]
+ключ	la clé [la kle]
+дверной замок	la serrure [la seʁyʁ]
+лампа	la lampe [la lɑ̃p]
+розетка	la prise électrique [la pʁiz elɛktʁik]
+выключатель	l'interrupteur (m) [lɛ̃teʁyptœʁ]
+зеркало	le miroir [lə miʁwaʁ]
+ковёр	le tapis [lə tapi]
+подушка для сна	l'oreiller (m) [lɔʁɛje]
+одеяло	la couverture [la kuvɛʁtyʁ]
+ванна	la baignoire [la bɛɲwaʁ]
+душ	la douche [la duʃ]
+туалет	les toilettes (f pl.) [le twalɛt]
+гараж	le garage [lə ɡaʁaʒ]
+подвал	le sous-sol [lə susɔl]
+чердак	le grenier [lə ɡʁənje]
+балкон	le balcon [lə balkɔ̃]
+гостиная	le salon [lə salɔ̃]
+столовая	la salle à manger [la sal a mɑ̃ʒe]
+прихожая	l'entrée (f) [lɑ̃tʁe]
+коридор	le couloir [lə kulwaʁ]
+кабинет, письменный стол	le bureau [lə byʁo]
+кладовка	le débarras [lə debaʁa]
+подсобка	la remise [la ʁəmiz]
+веранда	la véranda [la veʁɑ̃da]
+терраса	la terrasse [la tɛʁas]
+патио	le patio [lə patjo]
+сад	le jardin [lə ʒaʁdɛ̃]
+забор	la clôture [la klotyʁ]
+ворота	le portail [lə pɔʁtaj]
+калитка	le portillon [lə pɔʁtijɔ̃]
+лестница	l'escalier (m) [leskalje]
+лифт	l'ascenseur (m) [lasɑ̃sœʁ]
+эскалатор	l'escalator (m) [leskalatɔʁ]
+диван	le canapé [lə kanape]
+кресло	le fauteuil [lə fotœj]
+пуфик	le pouf [lə puf]
+табурет	le tabouret [lə tabuʁɛ]
+кресло-качалка	le fauteuil à bascule [lə fotœj a baskyl]
+кресло-мешок	le pouf poire [lə puf pwaʁ]
+журнальный столик	la table basse [la tabl bas]
+обеденный стол	la table à manger [la tabl a mɑ̃ʒe]
+тумбочка	la table de chevet [la tabl də ʃəvɛ]
+комод	la commode [la kɔmɔd]
+встроенный шкаф, шкафчик	le placard [lə plakaʁ]
+платяной шкаф	l'armoire (f) [laʁmwaʁ]
+книжный шкаф	la bibliothèque [la bibliɔtɛk]
+сервант	le buffet [lə byfɛ]
+витрина	la vitrine [la vitʁin]
+тумба, низкий шкаф	le meuble bas [lə mœbl bɑ]
+консольный столик	la console [la kɔ̃sɔl]
+полка	l'étagère (f) [letaʒɛʁ]
+вешалка для верхней одежды	le portemanteau [lə pɔʁtəmɑ̃to]
+плечики для одежды	le cintre [lə sɛ̃tʁ]
+крючок	le crochet [lə kʁɔʃɛ]
+двуспальная кровать	le lit double [lə li dubl]
+односпальная кровать	le lit simple [lə li sɛ̃pl]
+диван-кровать	le canapé-lit [lə kanapeli]
+раскладывающийся диван	le canapé convertible [lə kanape kɔ̃vɛʁtibl]
+матрас	le matelas [lə matla]
+пружинный матрас	le matelas à ressorts [lə matla a ʁəsɔʁ]
+диванная, декоративная подушка	le coussin [lə kusɛ̃]
+наволочка	la taie d'oreiller [la tɛ dɔʁɛje]
+простыня	le drap [lə dʁa]
+пододеяльник	la housse de couette [la us də kwɛt]
+стёганое одеяло	la couette [la kwɛt]
+покрывало	le couvre-lit [lə kuvʁəli]
+плед	le plaid [lə plɛd]
+небольшой коврик	le petit tapis [lə pəti tapi]
+ковролин	la moquette [la mɔkɛt]
+ламинат	le sol stratifié [lə sɔl stʁatifje]
+паркет	le parquet [lə paʁkɛ]
+плитка (покрытие)	le carrelage [lə kaʁlaʒ]
+линолеум	le linoléum [lə linoleɔm]
+обои	le papier peint [lə papje pɛ̃]
+краска	la peinture [la pɛ̃tyʁ]
+штукатурка	le plâtre [lə platʁ]
+раковина в ванной	le lavabo [lə lavabo]
+унитаз (чаша)	la cuvette des toilettes [la kyvɛt de twalɛt]
+биде	le bidet [lə bide]
+однорычажный смеситель	le mitigeur [lə mitiʒœʁ]
+кран (для воды)	le robinet [lə ʁɔbinɛ]
+краны	les robinets (m pl.) [le ʁɔbinɛ]
+душевая кабина	la cabine de douche [la kabin də duʃ]
+полотенце	la serviette [la sɛʁvjɛt]
+полотенце для рук	l'essuie-mains (m) [lesɥimɛ̃]
+полотенце для тела	la serviette de bain [la sɛʁvjɛt də bɛ̃]
+коврик для ванной	le tapis de bain [lə tapi də bɛ̃]
+занавеска для душа	le rideau de douche [lə ʁido də duʃ]
+небольшой навесной шкаф	le placard mural [lə plakaʁ myʁal]
+полка для ванной	l'étagère de salle de bain (f) [letaʒɛʁ də sal də bɛ̃]
+корзина для белья	le panier à linge [lə panje a lɛ̃ʒ]
+стиральная машина	la machine à laver [la maʃin a lave]
+сушильная машина	le sèche-linge [lə sɛʃlɛ̃ʒ]
+гладильная доска	la planche à repasser [la plɑ̃ʃ a ʁəpase]
+утюг	le fer à repasser [lə fɛʁ a ʁəpase]
+пылесос	l'aspirateur (m) [laspiʁatœʁ]
+половая тряпка	la serpillière [la sɛʁpijɛʁ]
+швабра с верёвочной насадкой	le balai à franges [lə balɛ a fʁɑ̃ʒ]
+веник, щётка для пола	le balai [lə balɛ]
+ведро	le seau [lə so]
+тряпка	le chiffon [lə ʃifɔ̃]
+губка	l'éponge (f) [lepɔ̃ʒ]
+моющее средство	le détergent [lə detɛʁʒɑ̃]
+хлорный отбеливатель	l'eau de Javel (f) [lo də ʒavɛl]
+кондиционер для белья	l'adoucissant (m) [ladusisɑ̃]

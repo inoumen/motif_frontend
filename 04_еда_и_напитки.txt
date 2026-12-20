@@ -1,118 +1,127 @@
-яблоко	la pomme([la pɔm])
-банан	la banane([la banan])
-хлеб	le pain([lə pɛ̃])
-говядина	le bœuf([lə bœf])
-пиво	la bière([la bjɛʁ])
-напиток	la boisson([la bwasɔ̃])
-торт	le gâteau([lə gato])
-сыр	le fromage([lə fʁɔmaʒ])
-курица	le poulet([lə pule])
-кофе	le café([lə kafe])
-яйцо	l'œuf([lœf])
-еда	la nourriture([la nuʁityʁ])
-фрукт	le fruit([lə fʁɥi])
-мясо	la viande([la vjɑ̃d])
-молоко	le lait([lə lɛ])
-лимон	le citron([lə sitʁɔ̃])
-масло	l'huile([lɥil])
-апельсин	l'orange([lɔʁɑ̃ʒ])
-рис	le riz([lə ʁi])
-соль	le sel([lə sɛl])
-суп	la soupe([la sup])
-чай	le thé([lə te])
-вино	le vin([lə vɛ̃])
-вода	l'eau([lo])
-свинина	le porc([lə pɔʁ])
-сахар	le sucre([lə sykʁ])
-кукуруза	le maïs([lə ma.is])
-завтрак	le petit-déjeuner([lə pəti deʒœne])
-обед	le déjeuner([lə deʒœne])
-ужин	le dîner([lə dine])
-пить	boire([bwaʁ])
-есть	manger([mɑ̃ʒe])
-готовить	cuisiner([kɥizine])
-кормить	nourrir([nuʁiʁ])
-пробовать	goûter([gute])
-груша	la poire([la pwaʁ])
-виноград	le raisin([lə ʁɛzɛ̃])
-клубника	la fraise([la fʁɛz])
-малина	la framboise([la fʁɑ̃bwaz])
-черника	la myrtille([la miʁtij])
-ежевика	la mûre([la myʁ])
-персик	la pêche([la pɛʃ])
-абрикос	l'abricot([labʁiko])
-слива	la prune([la pʁyn])
-вишня	la cerise([la səʁiz])
-черешня	la cerise([la səʁiz])
-арбуз	la pastèque([la pastɛk])
-дыня	le melon([lə məlɔ̃])
-ананас	l'ananas([lananas])
-киви	le kiwi([lə kiwi])
-манго	la mangue([la mɑ̃g])
-папайя	la papaye([la papaj])
-кокос	la noix de coco([la nwa də koko])
-орех	la noix([la nwa])
-миндаль	l'amande([lamɑ̃d])
-фисташки	la pistache([la pistaʃ])
-арахис	la cacahuète([la kakawɛt])
-картофель	la pomme de terre([la pɔm də tɛʁ])
-морковь	la carotte([la kaʁɔt])
-помидор	la tomate([la tɔmat])
-огурец	le concombre([lə kɔ̃kɔ̃bʁ])
-лук	l'oignon([lɔɲɔ̃])
-чеснок	l'ail([laj])
-салат	la salade([la salad])
-капуста	le chou([lə ʃu])
-брокколи	le brocoli([lə bʁɔkɔli])
-цветная капуста	le chou-fleur([lə ʃuflœʁ])
-шпинат	les épinards([le zepinaʁ])
-фасоль	le haricot([lə aʁiko])
-горох	le pois([lə pwa])
-чечевица	la lentille([la lɑ̃tij])
-макароны	les pâtes([le pat])
-спагетти	les spaghettis([le spaɡɛti])
-лапша	les nouilles([le nuj])
-хлеб	le pain([lə pɛ̃])
-багет	la baguette([la baɡɛt])
-круассан	le croissant([lə kʁwasɑ̃])
-булочка	le petit pain([lə pəti pɛ̃])
-печенье	le biscuit([lə biskɥi])
-конфета	le bonbon([lə bɔ̃bɔ̃])
-шоколад	le chocolat([lə ʃɔkɔla])
-мороженое	la glace([la glas])
-йогурт	le yaourt([lə jaʊʁt])
-творог	le fromage blanc([lə fʁɔmaʒ blɑ̃])
-сметана	la crème fraîche([la kʁɛm fʁɛʃ])
-майонез	la mayonnaise([la majɔnɛz])
-кетчуп	le ketchup([lə kɛtʃœp])
-горчица	la moutarde([la mutaʁd])
-перец	le poivre([lə pwavʁ])
-лавровый лист	la feuille de laurier([la fœj də loʁje])
-тимьян	le thym([lə tɛ̃])
-розмарин	le romarin([lə ʁɔmaʁɛ̃])
-базилик	le basilic([lə bazilik])
-орегано	l'origan([lɔʁiɡɑ̃])
-корица	la cannelle([la kanɛl])
-ваниль	la vanille([la vanij])
-имбирь	le gingembre([lə ʒɛ̃ʒɑ̃bʁ])
-чеснок	l'ail([laj])
-укроп	l'aneth([lanɛt])
-петрушка	le persil([lə pɛʁsil])
-укроп	l'aneth([lanɛt])
-сок	le jus([lə ʒy])
-лимонад	la limonade([la limɔnad])
-кока-кола	le coca-cola([lə kɔkakɔla])
-пепси	le pepsi([lə pɛpsi])
-фанта	le fanta([lə fɑ̃ta])
-спрайт	le sprite([lə spʁajt])
-минеральная вода	l'eau minérale([lo mineʁal])
-газированная вода	l'eau gazeuse([lo ɡazøz])
-сок	le jus([lə ʒy])
-апельсиновый сок	le jus d'orange([lə ʒy dɔʁɑ̃ʒ])
-яблочный сок	le jus de pomme([lə ʒy də pɔm])
-виноградный сок	le jus de raisin([lə ʒy də ʁɛzɛ̃])
-томатный сок	le jus de tomate([lə ʒy də tɔmat])
-молочный коктейль	le milk-shake([lə milkʃɛk])
-смузи	le smoothie([lə smuði])
-энергетический напиток	la boisson énergisante([la bwasɔ̃ eneʁʒisɑ̃t])
-изотоник	l'isotonic([lizɔtɔnik])
+яблоко	la pomme [la pɔm]
+банан	la banane [la banan]
+хлеб	le pain [lə pɛ̃]
+говядина	le bœuf [lə bœf]
+пиво	la bière [la bjɛʁ]
+напиток	la boisson [la bwasɔ̃]
+торт	le gâteau [lə ɡato]
+сыр	le fromage [lə fʁɔmaʒ]
+курятина, курица (мясо)	le poulet [lə pule]
+кофе	le café [lə kafe]
+яйцо	l'œuf (m) [lœf]
+яйца	les œufs (m pl.) [lezø]
+еда	la nourriture [la nuʁityʁ]
+фрукт	le fruit [lə fʁɥi]
+мясо	la viande [la vjɑ̃d]
+молоко	le lait [lə lɛ]
+лимон	le citron [lə sitʁɔ̃]
+растительное масло	l'huile (f) [lɥil]
+сливочное масло	le beurre [lə bœʁ]
+апельсин	l'orange (f) [lɔʁɑ̃ʒ]
+рис	le riz [lə ʁi]
+соль	le sel [lə sɛl]
+суп	la soupe [la sup]
+чай	le thé [lə te]
+вино	le vin [lə vɛ̃]
+вода	l'eau (f) [lo]
+свинина	le porc [lə pɔʁ]
+ветчина	le jambon [lə ʒɑ̃bɔ̃]
+колбаска, сосиска	la saucisse [la sosis]
+сухая колбаса	le saucisson sec [lə sosisɔ̃ sɛk]
+сахар	le sucre [lə sykʁ]
+мука	la farine [la faʁin]
+кукуруза	le maïs [lə ma.is]
+завтрак	le petit-déjeuner [lə pəti deʒœne]
+обед	le déjeuner [lə deʒœne]
+ужин	le dîner [lə dine]
+пить	boire [bwaʁ]
+есть (принимать пищу)	manger [mɑ̃ʒe]
+готовить	cuisiner [kɥizine]
+кормить	nourrir [nuʁiʁ]
+пробовать	goûter [ɡute]
+груша	la poire [la pwaʁ]
+виноград	le raisin [lə ʁɛzɛ̃]
+клубника	la fraise [la fʁɛz]
+малина	la framboise [la fʁɑ̃bwaz]
+черника	la myrtille [la miʁtij]
+ежевика	la mûre [la myʁ]
+персик	la pêche [la pɛʃ]
+абрикос	l'abricot (m) [labʁiko]
+слива	la prune [la pʁyn]
+вишня, черешня	la cerise [la səʁiz]
+кислая вишня	la griotte [la ɡʁijɔt]
+арбуз	la pastèque [la pastɛk]
+дыня	le melon [lə məlɔ̃]
+ананас	l'ananas (m) [lananas]
+киви	le kiwi [lə kiwi]
+манго	la mangue [la mɑ̃ɡ]
+папайя	la papaye [la papaj]
+кокос	la noix de coco [la nwa də koko]
+грецкий орех	la noix [la nwa]
+миндаль	l'amande (f) [lamɑ̃d]
+фисташка	la pistache [la pistaʃ]
+арахис	la cacahuète [la kakawɛt]
+картофель	la pomme de terre [la pɔm də tɛʁ]
+морковь	la carotte [la kaʁɔt]
+помидор	la tomate [la tɔmat]
+огурец	le concombre [lə kɔ̃kɔ̃bʁ]
+сладкий перец	le poivron [lə pwavʁɔ̃]
+баклажан	l'aubergine (f) [lobɛʁʒin]
+кабачок	la courgette [la kuʁʒɛt]
+гриб	le champignon [lə ʃɑ̃piɲɔ̃]
+грибы	les champignons (m pl.) [le ʃɑ̃piɲɔ̃]
+лук	l'oignon (m) [lɔɲɔ̃]
+чеснок	l'ail (m) [laj]
+салат	la salade [la salad]
+капуста	le chou [lə ʃu]
+брокколи	le brocoli [lə bʁɔkɔli]
+цветная капуста	le chou-fleur [lə ʃuflœʁ]
+шпинат	les épinards (m pl.) [lezepinaʁ]
+фасоль	le haricot [lə aʁiko]
+горох	le pois [lə pwa]
+зелёный горошек	les petits pois (m pl.) [le pəti pwa]
+чечевица	la lentille [la lɑ̃tij]
+макароны	les pâtes (f pl.) [le pat]
+спагетти	les spaghettis (m pl.) [le spaɡɛti]
+лапша	les nouilles (f pl.) [le nuj]
+багет	la baguette [la baɡɛt]
+круассан	le croissant [lə kʁwasɑ̃]
+булочка	le petit pain [lə pəti pɛ̃]
+печенье	le biscuit [lə biskɥi]
+конфета	le bonbon [lə bɔ̃bɔ̃]
+шоколад	le chocolat [lə ʃɔkɔla]
+мороженое	la glace [la ɡlas]
+йогурт	le yaourt [lə jauʁt]
+мягкий творог (близкий аналог)	le fromage blanc [lə fʁɔmaʒ blɑ̃]
+крем-фреш (аналог сметаны)	la crème fraîche [la kʁɛm fʁɛʃ]
+майонез	la mayonnaise [la majɔnɛz]
+кетчуп	le ketchup [lə kɛtʃœp]
+горчица	la moutarde [la mutaʁd]
+уксус	le vinaigre [lə vinɛɡʁ]
+перец (пряность)	le poivre [lə pwavʁ]
+лавровый лист	la feuille de laurier [la fœj də loʁje]
+тимьян	le thym [lə tɛ̃]
+розмарин	le romarin [lə ʁɔmaʁɛ̃]
+базилик	le basilic [lə bazilik]
+орегано	l'origan (m) [lɔʁiɡɑ̃]
+корица	la cannelle [la kanɛl]
+ваниль	la vanille [la vanij]
+имбирь	le gingembre [lə ʒɛ̃ʒɑ̃bʁ]
+укроп	l'aneth (m) [lanɛt]
+петрушка	le persil [lə pɛʁsil]
+сок	le jus [lə ʒy]
+лимонад	la limonade [la limɔnad]
+кока-кола	le Coca-Cola [lə kɔkakɔla]
+пепси	le Pepsi [lə pɛpsi]
+фанта	le Fanta [lə fɑ̃ta]
+спрайт	le Sprite [lə spʁajt]
+минеральная вода	l'eau minérale (f) [lo mineʁal]
+газированная вода	l'eau gazeuse (f) [lo ɡazøz]
+апельсиновый сок	le jus d'orange [lə ʒy dɔʁɑ̃ʒ]
+яблочный сок	le jus de pomme [lə ʒy də pɔm]
+виноградный сок	le jus de raisin [lə ʒy də ʁɛzɛ̃]
+томатный сок	le jus de tomate [lə ʒy də tɔmat]
+молочный коктейль	le milk-shake [lə milkʃɛk]
+смузи	le smoothie [lə smuti]
+энергетический напиток	la boisson énergisante [la bwasɔ̃ eneʁʒisɑ̃t]
+изотонический напиток	la boisson isotonique [la bwasɔ̃ izɔtɔnik]

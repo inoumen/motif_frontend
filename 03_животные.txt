@@ -1,71 +1,78 @@
-животное	l'animal([lanimal])
-птица	l'oiseau([lwazo])
-собака	le chien([lə ʃjɛ̃])
-кот	le chat([lə ʃa])
-корова	la vache([la vaʃ])
-лошадь	le cheval([lə ʃəval])
-свинья	le cochon([lə kɔʃɔ̃])
-курица	le poulet([lə pule])
-рыба	le poisson([lə pwasɔ̃])
-мышь	la souris([la suʁi])
-живой	vivant([vivɑ̃])
-мёртвый	mort([mɔʁ])
-самец	le mâle([lə mɑl])
-самка	la femelle([la fəmɛl])
-кошка	la chatte([la ʃat])
-котёнок	le chaton([lə ʃatɔ̃])
-щенок	le chiot([lə ʃjo])
-котёнок	le chaton([lə ʃatɔ̃])
-щенок	le chiot([lə ʃjo])
-петух	le coq([lə kɔk])
-цыплёнок	le poussin([lə pusɛ̃])
-утка	le canard([lə kanaʁ])
-гусь	l'oie([lwa])
-индейка	la dinde([la dɛ̃d])
-баран	le mouton([lə mutɔ̃])
-коза	la chèvre([la ʃɛvʁ])
-овца	le mouton([lə mutɔ̃])
-свинья	le cochon([lə kɔʃɔ̃])
-поросёнок	le porcelet([lə pɔʁsəlɛ])
-бык	le taureau([lə toʁo])
-телёнок	le veau([lə vo])
-осёл	l'âne([lan])
-верблюд	le chameau([lə ʃamo])
-слон	l'éléphant([lelefɑ̃])
-жираф	la girafe([la ʒiʁaf])
-лев	le lion([lə ljɔ̃])
-тигр	le tigre([lə tigʁ])
-медведь	l'ours([luʁs])
-волк	le loup([lə lu])
-лиса	le renard([lə ʁənaʁ])
-заяц	le lapin([lə lapɛ̃])
-белка	l'écureuil([lekɥœʁœj])
-олень	le cerf([lə sɛʁf])
-лось	l'élan([lelɑ̃])
-кролик	le lapin([lə lapɛ̃])
-хомяк	le hamster([lə amstɛʁ])
-морская свинка	le cochon d'Inde([lə kɔʃɔ̃ dɛ̃d])
-птица	l'oiseau([lwazo])
-орёл	l'aigle([lɛgl])
-сокол	le faucon([lə fokɔ̃])
-сова	la chouette([la ʃwɛt])
-ворона	la corneille([la kɔʁnɛj])
-воробей	le moineau([lə mwano])
-голубь	le pigeon([lə piʒɔ̃])
-ласточка	l'hirondelle([liʁɔ̃dɛl])
-попугай	le perroquet([lə pɛʁɔkɛ])
-канарейка	le canari([lə kanaʁi])
-змея	le serpent([lə sɛʁpɑ̃])
-ящерица	le lézard([lə lezaʁ])
-черепаха	la tortue([la tɔʁty])
-лягушка	la grenouille([la gʁənuj])
-жаба	le crapaud([lə kʁapo])
-рыба	le poisson([lə pwasɔ̃])
-акула	le requin([lə ʁəkɛ̃])
-дельфин	le dauphin([lə dofɛ̃])
-кит	la baleine([la balɛn])
-морской конёк	l'hippocampe([lipɔkɑ̃p])
-креветка	la crevette([la kʁəvɛt])
-краб	le crabe([lə kʁab])
-осьминог	la pieuvre([la pjøvʁ])
-кальмар	le calmar([lə kalmaʁ])
+животное	l'animal (m) [lanimal]
+животные	les animaux (m pl.) [lezanimo]
+птица	l'oiseau (m) [lwazo]
+собака	le chien [lə ʃjɛ̃]
+кот	le chat [lə ʃa]
+корова	la vache [la vaʃ]
+лошадь	le cheval [lə ʃəval]
+лошади	les chevaux (m pl.) [le ʃəvo]
+свинья	le cochon [lə kɔʃɔ̃]
+курица	la poule [la pul]
+рыба	le poisson [lə pwasɔ̃]
+мышь	la souris [la suʁi]
+живой, живая	vivant / vivante [vivɑ̃ / vivɑ̃t]
+мёртвый, мёртвая	mort / morte [mɔʁ / mɔʁt]
+самец	le mâle [lə mɑl]
+самка	la femelle [la fəmɛl]
+кошка	la chatte [la ʃat]
+котёнок	le chaton [lə ʃatɔ̃]
+щенок	le chiot [lə ʃjo]
+петух	le coq [lə kɔk]
+цыплёнок	le poussin [lə pusɛ̃]
+утка	le canard [lə kanaʁ]
+гусь	l'oie (f) [lwa]
+индейка	la dinde [la dɛ̃d]
+баран	le bélier [lə belje]
+коза	la chèvre [la ʃɛvʁ]
+овца (общее название)	le mouton [lə mutɔ̃]
+овца (самка)	la brebis [la bʁəbi]
+поросёнок	le porcelet [lə pɔʁsəlɛ]
+бык	le taureau [lə toʁo]
+телёнок	le veau [lə vo]
+осёл	l'âne (m) [lan]
+верблюд	le chameau [lə ʃamo]
+слон	l'éléphant (m) [lelefɑ̃]
+жираф	la girafe [la ʒiʁaf]
+лев	le lion [lə ljɔ̃]
+тигр	le tigre [lə tiɡʁ]
+медведь	l'ours (m) [luʁs]
+волк	le loup [lə lu]
+лиса	le renard [lə ʁənaʁ]
+заяц	le lièvre [lə ljɛvʁ]
+белка	l'écureuil (m) [lekyʁœj]
+олень	le cerf [lə sɛʁ]
+лось	l'élan (m) [lelɑ̃]
+кролик	le lapin [lə lapɛ̃]
+хомяк	le hamster [lə amstɛʁ]
+морская свинка	le cochon d'Inde [lə kɔʃɔ̃ dɛ̃d]
+орёл	l'aigle (m) [lɛɡl]
+сокол	le faucon [lə fokɔ̃]
+сова	la chouette [la ʃwɛt]
+ворона	la corneille [la kɔʁnɛj]
+воробей	le moineau [lə mwano]
+голубь	le pigeon [lə piʒɔ̃]
+ласточка	l'hirondelle (f) [liʁɔ̃dɛl]
+попугай	le perroquet [lə pɛʁɔkɛ]
+канарейка	le canari [lə kanaʁi]
+змея	le serpent [lə sɛʁpɑ̃]
+ящерица	le lézard [lə lezaʁ]
+черепаха	la tortue [la tɔʁty]
+лягушка	la grenouille [la ɡʁənuj]
+жаба	le crapaud [lə kʁapo]
+акула	le requin [lə ʁəkɛ̃]
+дельфин	le dauphin [lə dofɛ̃]
+кит	la baleine [la balɛn]
+морской конёк	l'hippocampe (m) [lipɔkɑ̃p]
+креветка	la crevette [la kʁəvɛt]
+краб	le crabe [lə kʁab]
+осьминог	la pieuvre [la pjœvʁ]
+кальмар	le calmar [lə kalmaʁ]
+насекомое	l'insecte (m) [lɛ̃sɛkt]
+комар	le moustique [lə mustik]
+муха	la mouche [la muʃ]
+пчела	l'abeille (f) [labɛj]
+оса	la guêpe [la ɡɛp]
+муравей	la fourmi [la fuʁmi]
+бабочка	le papillon [lə papijɔ̃]
+паук	l'araignée (f) [laʁɛɲe]
+улитка	l'escargot (m) [lɛskaʁɡo]
