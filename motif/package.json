@@ -51,6 +51,7 @@
     },
     "files": [
       "app/*.cjs",
+      "app/examples.json",
       "!app/{setup,art,test}.cjs",
       "dist/**/*",
       "!node_modules/**"

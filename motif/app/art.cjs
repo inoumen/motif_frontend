@@ -65,9 +65,7 @@ for (const w of words) {
   if (fixes[key]) art[w.id] = icons.get(fixes[key]);
 }
 fs.mkdirSync("public/art", { recursive: true });
-for (const c of [
-  ..."👪🫀🦊🥐🏡🧥🚆🌿🎨🔢⏰🎓💼⚽💊🏙🏃😊💻✨🧳🏦🕊🧹🚲🎮🧠📚🚦✂📍",
-]) {
+for (const c of require("./symbols.json")) {
   const n = c.codePointAt(0).toString(16);
   fs.copyFileSync(
     "node_modules/@twemoji/svg/" + n + ".svg",

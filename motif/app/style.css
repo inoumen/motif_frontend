@@ -1,5 +1,33 @@
 @import "tailwindcss" source(none);
 @source './main.tsx';
+.word summary {
+  cursor: pointer;
+  color: var(--blue);
+  font-size: 13px;
+  margin-top: 5px;
+}
+.usage {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  background: var(--soft);
+  color: var(--ink);
+  border-radius: 14px;
+  padding: 10px 14px;
+  margin: 10px auto 0;
+  max-width: 560px;
+  font-size: 15px;
+  line-height: 1.45;
+  cursor: default;
+}
+.usage [lang="fr"] {
+  font-weight: 750;
+}
+.usage [lang="ru"] {
+  font-size: 14px;
+  margin-top: 3px;
+}
 * {
   box-sizing: border-box;
 }
@@ -26,8 +54,13 @@ body {
   --side: 222px;
   line-height: 1.55;
 }
+html:has(.shell.dark) {
+  color-scheme: dark;
+  scrollbar-color: #536687 #101624;
+}
 .dark {
   color-scheme: dark;
+  scrollbar-color: #536687 #101624;
   --bg: #101624;
   --paper: #1a2336;
   --ink: #f3f5ff;
@@ -400,8 +433,30 @@ progress::-webkit-progress-value {
 .back {
   color: var(--sub);
   font-size: 14px;
-  padding: 7px 0;
+  padding: 8px 16px;
   margin-bottom: 15px;
+}
+.shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 24px;
+  color: var(--sub);
+  margin: 4px 0 16px;
+}
+.shortcuts span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.shortcuts kbd {
+  font: inherit;
+  font-weight: 700;
+  padding: 2px 7px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--ink);
 }
 .modes {
   grid-template-columns: repeat(5, 1fr);
@@ -562,19 +617,37 @@ input[type="checkbox"] {
   padding: 4px 10px;
   border-radius: 7px;
 }
-.yes,
-.grades button:nth-child(3) {
+.yes {
   color: var(--green);
   border-color: var(--green) !important;
 }
 .no,
-.alert,
-.grades button:first-child {
+.alert {
   color: var(--red);
   border-color: var(--red) !important;
 }
+.grades button:first-child {
+  --grade: var(--red);
+}
+.grades button:nth-child(2) {
+  --grade: light-dark(#985400, #ffc568);
+}
+.grades button:nth-child(3) {
+  --grade: var(--blue);
+}
+.grades button:last-child {
+  --grade: var(--green);
+}
 .grades button {
   padding: 16px 5px;
+  color: var(--grade);
+  border-color: color-mix(in srgb, var(--grade) 65%, var(--paper));
+  background: color-mix(in srgb, var(--grade) 6%, var(--paper));
+}
+.grades button:hover:not(:disabled) {
+  color: var(--grade);
+  border-color: var(--grade);
+  background: color-mix(in srgb, var(--grade) 14%, var(--paper));
 }
 .feedback {
   margin: 15px 0;

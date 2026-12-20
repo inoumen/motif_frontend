@@ -29,6 +29,7 @@ import {
   Shuffle,
 } from "lucide-react";
 import art from "./art.json";
+import symbols from "./symbols.json";
 import "@fontsource/manrope/500.css";
 import "@fontsource/manrope/700.css";
 import "@fontsource/lora/600.css";
@@ -40,6 +41,7 @@ type Word = {
   ru: string;
   ipa: string;
   example: string;
+  usage?: [string, string];
 };
 type Deck = { code: string; name: string; words: Word[] };
 type RecordData = {
@@ -82,9 +84,6 @@ const filters = [
   "Ошибки",
   "Новые",
 ];
-const symbols = [
-  ..."👪🫀🦊🥐🏡🧥🚆🌿🎨🔢⏰🎓💼⚽💊🏙🏃😊💻✨🧳🏦🕊🧹🚲🎮🧠📚🚦✂📍",
-];
 const labels = ["Снова", "Трудно", "Знаю", "Легко"];
 const articles = ["le", "la", "l'", "les"];
 const clean = (s: string) => s.replace(/\s*\([^)]*\)/g, "").trim();
@@ -104,7 +103,6 @@ function matches(w: Word, value: string, rev: boolean) {
     clean(text),
     ...clean(text).split(rev ? /, | \/ / : / \/ /),
   ];
-  if (rev && w.example) variants.push(w.ru.split(" — ")[0]);
   if (rev && /^\d/.test(w.ru)) variants.push(...w.ru.split(" — "));
   return !!norm(value) && variants.some((x) => norm(x) === norm(value));
 }
@@ -290,6 +288,11 @@ function App({ lib }: { lib: Library }) {
     B(ok);
     rate(ok ? 3 : 1);
   }
+  const canPlayExample =
+    current?.usage && (mode === 0 ? show : result !== null);
+  function speakExample(word: Word) {
+    if (word.usage) speak({ ...word, fr: word.usage[0], example: "" });
+  }
   function speak(w: Word) {
     L(true);
     say(w)
@@ -326,12 +329,18 @@ function App({ lib }: { lib: Library }) {
       if (e.target instanceof HTMLInputElement && result === null) return;
       const i = Number(e.key) - 1;
       if (e.key === "Enter" || e.code === "Space") {
+        if (e.target instanceof Element && e.target.closest(".usage button"))
+          return;
         e.preventDefault();
         if (!mode) R(!show);
         else if (result !== null) next();
         return;
       }
-      if (e.code === "KeyS" && (rev || show || result !== null)) speak(current);
+      if (e.code === "KeyS") {
+        if (e.shiftKey && canPlayExample) speakExample(current);
+        else if (!e.shiftKey && (rev || show || result !== null))
+          speak(current);
+      }
       if (i >= 0 && i < 4) {
         if (!mode && show) {
           rate((i + 1) as Grade);
@@ -379,7 +388,7 @@ function App({ lib }: { lib: Library }) {
   const total = summary(all),
     ds = summary(words);
   const find = (w: Word) =>
-    norm(w.ru + " " + w.fr + " " + w.example).includes(norm(query));
+    norm([w.ru, w.fr, ...(w.usage || [])].join(" ")).includes(norm(query));
   const logo = (
     <div className="brand">
       <b>
@@ -413,9 +422,25 @@ function App({ lib }: { lib: Library }) {
     <>
       {x.fr}
       {prefs.ipa && x.ipa && <em>[{x.ipa}]</em>}
-      {x.example && <small>{x.example}</small>}
     </>
   );
+  const usage = (x: Word) =>
+    x.usage && (
+      <div className="usage" onClick={(e) => e.stopPropagation()}>
+        <button
+          type="button"
+          className="icon"
+          title="Озвучить пример"
+          onClick={() => speakExample(x)}
+        >
+          <Volume2 />
+        </button>
+        <div>
+          <div lang="fr">{x.usage[0]}</div>
+          <div lang="ru">{x.usage[1]}</div>
+        </div>
+      </div>
+    );
   const stat = (n: string | number, t: string) => (
     <div className="stat">
       <strong>{n}</strong>
@@ -793,7 +818,15 @@ function App({ lib }: { lib: Library }) {
                         </small>
                       )}
                     </div>
-                    <div>{french(x)}</div>
+                    <div>
+                      {french(x)}
+                      {x.usage && (
+                        <details>
+                          <summary>Пример</summary>
+                          {usage(x)}
+                        </details>
+                      )}
+                    </div>
                     {vol(x)}
                     {flag(x, "star")}
                     {flag(x, "hard")}
@@ -869,6 +902,12 @@ function App({ lib }: { lib: Library }) {
                           : w.ru}
                     </h2>
                   )}
+                  {rev &&
+                    !show &&
+                    result === null &&
+                    mode !== 3 &&
+                    w.example && <small>{w.example}</small>}
+                  {mode === 0 && show && usage(w)}
                   {mode === 0 && (
                     <small>
                       Нажмите на карточку или пробел, чтобы перевернуть
@@ -974,6 +1013,7 @@ function App({ lib }: { lib: Library }) {
                     <div>
                       {french(w)} — {w.ru}
                     </div>
+                    {usage(w)}
                   </div>
                   <button className="primary" onClick={next}>
                     Дальше
@@ -985,15 +1025,30 @@ function App({ lib }: { lib: Library }) {
                 {check("ipa", "Транскрипция")}
                 {check("pics", "Картинки")}
               </div>
-              <center>
-                <small>
-                  Esc · выйти　{" "}
-                  {mode === 2
-                    ? "Enter · проверить или продолжить"
-                    : "1–4 · выбрать ответ"}
-                  　{mode !== 2 && "S · звук"}
-                </small>
-              </center>
+              <small className="shortcuts">
+                <span>
+                  <kbd>Esc</kbd>выйти
+                </span>
+                {mode === 2 ? (
+                  <span>
+                    <kbd>Enter</kbd>проверить или продолжить
+                  </span>
+                ) : (
+                  <span>
+                    <kbd>1–4</kbd>выбрать ответ
+                  </span>
+                )}
+                {mode !== 2 && (rev || show || result !== null) && (
+                  <span>
+                    <kbd>S</kbd>звук
+                  </span>
+                )}
+                {canPlayExample && (
+                  <span>
+                    <kbd>Shift + S</kbd>пример
+                  </span>
+                )}
+              </small>
             </div>
           )}
           {page === "done" && (

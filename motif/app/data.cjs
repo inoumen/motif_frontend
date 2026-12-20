@@ -1,3 +1,4 @@
+const examples = require("./examples.json");
 const fs = require("node:fs"),
   path = require("node:path");
 function decks(folder) {
@@ -27,7 +28,20 @@ function decks(folder) {
               (example ? "|" + example : "");
           if (seen.has(id)) throw Error(file + " · повтор " + fr);
           seen.add(id);
-          return [{ id, ru, fr, ipa, example }];
+          const separator = example ? ru.indexOf(" — ") : -1;
+          const usage = example
+            ? [example, separator < 0 ? "" : ru.slice(separator + 3)]
+            : examples[id];
+          return [
+            {
+              id,
+              ru: separator < 0 ? ru : ru.slice(0, separator),
+              fr,
+              ipa,
+              example,
+              usage,
+            },
+          ];
         });
       if (!words.length) throw Error(file + " пуст");
       return { name: name[0].toUpperCase() + name.slice(1), code, words };
