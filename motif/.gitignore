@@ -1,0 +1,11 @@
+node_modules/
+dist/
+release/
+voice/
+public/art/
+*.sqlite*
+.test-*/
+.test-*.png
+app/art.json
+*.log
+build/icon.ico
