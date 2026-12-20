@@ -1,91 +1,126 @@
-дерево	l'arbre([laʁbʁ], m.)
-цветок	la fleur([la flœʁ])
-трава	l'herbe([lɛʁb], f.)
-лист	la feuille([la fœj])
-растение	la plante([la plɑ̃t])
-семя	la graine([la gʁɛn])
-лес	la forêt([la fɔʁɛ])
-гора	la montagne([la mɔ̃taɲ])
-холм	la colline([la kɔlin])
-долина	la vallée([la vale])
-река	la rivière([la ʁivjɛʁ])
-озеро	le lac([lə lak])
-море	la mer([la mɛʁ])
-океан	l'océan([lɔseã], m.)
-пляж	la plage([la plaʒ])
-песок	le sable([lə sabl])
-камень	la pierre([la pjɛʁ])
-глина	l'argile([laʁʒil], f.)
-земля	le sol([lə sɔl])
-почва	la terre([la tɛʁ])
-Земля	la Terre([la tɛʁ])
-небо	le ciel([lə sjɛl])
-солнце	le soleil([lə sɔlɛj])
-луна	la lune([la lyn])
-звезда	l'étoile([letwal], f.)
-космос	l'espace([lespas], m.)
-дождь	la pluie([la plɥi])
-снег	la neige([la nɛʒ])
-ветер	le vent([lə vɑ̃])
-огонь	le feu([lə fø])
-дыра	le trou([lə tʁu])
-волна	la vague([la vag])
-пыль	la poussière([la pusjɛʁ])
-грязь	la boue([la bu])
-роса	la rosée([la ʁoze])
-туман	le brouillard([lə bʁujaʁ])
-гроза	l'orage([lɔʁaʒ], m.)
-молния	l'éclair([leklɛʁ], m.)
-гром	le tonnerre([lə tɔnɛʁ])
-дуб	le chêne([lə ʃɛn])
-сосна	le pin([lə pɛ̃])
-берёза	le bouleau([lə bulo])
-ель	le sapin([lə sapɛ̃])
-клён	l'érable([leʁabl], m.)
-липа	le tilleul([lə tijœl])
-ива	le saule([lə sol])
-каштан	le marronnier([lə maʁɔnje])
-роза	la rose([la ʁoz])
-тюльпан	la tulipe([la tylip])
-нарцисс	la jonquille([la ʒɔ̃kij])
-лилия	le lys([lə lis])
-орхидея	l'orchidée([lɔʁkide], f.)
-ромашка	la marguerite([la maʁɡəʁit])
-подсолнух	le tournesol([lə tuʁnəsɔl])
-лаванда	la lavande([la lavɑ̃d])
-жасмин	le jasmin([lə ʒasmɛ̃])
-сирень	le lilas([lə lilɑ])
-погода	le temps([lə tɑ̃])
-климат	le climat([lə klimɑ])
-солнечно	ensoleillé([ɑ̃sɔleje])
-облачно	nuageux([nɥaʒø])
-пасмурно	couvert([kuvɛʁ])
-ясно	clair([klɛʁ])
-туманно	brouillard([bʁujaʁ])
-дождливо	pluvieux([plɥivjø])
-снежно	neigeux([nɛʒø])
-ветрено	venteux([vɑ̃tø])
-жарко	chaud([ʃo])
-холодно	froid([fʁwa])
-тепло	tiède([tjɛd])
-прохладно	frais([fʁɛ])
-влажно	humide([ymid])
-сухо	sec([sɛk])
-мороз	le gel([lə ʒɛl])
-оттепель	le dégel([lə deʒɛl])
-иней	la gelée blanche([la ʒəle blɑ̃ʃ])
-гололёд	le verglas([lə vɛʁɡla])
-град	la grêle([la gʁɛl])
-ливень	la pluie torrentielle([la plɥi tɔʁɑ̃sjɛl])
-ливень	la averse([la avɛʁs])
-буря	la tempête([la tɑ̃pɛt])
-ураган	l'ouragan([luʁaɡɑ̃], m.)
-торнадо	la tornade([la tɔʁnad])
-тайфун	le typhon([lə tifɔ̃])
-циклон	le cyclone([lə siklɔn])
-антициклон	l'anticyclone([lɑ̃tisiklɔn], m.)
-барометр	le baromètre([lə baʁɔmɛtʁ])
-термометр	le thermomètre([lə tɛʁmɔmɛtʁ])
-гигрометр	l'hygromètre([liɡʁɔmɛтʁ], m.)
-метеоролог	le météorologue([lə meteɔʁɔlɔɡ])
-прогноз погоды	la météo([la meteo])
+дерево	l'arbre (m) [laʁbʁ]
+ветка	la branche [la bʁɑ̃ʃ]
+корень	la racine [la ʁasin]
+цветок	la fleur [la flœʁ]
+трава	l'herbe (f) [lɛʁb]
+лист растения	la feuille [la fœj]
+растение	la plante [la plɑ̃t]
+семя	la graine [la ɡʁɛn]
+лес	la forêt [la fɔʁɛ]
+поле	le champ [lə ʃɑ̃]
+луг	le pré [lə pʁe]
+гора	la montagne [la mɔ̃taɲ]
+холм	la colline [la kɔlin]
+долина	la vallée [la vale]
+река (обычно приток)	la rivière [la ʁivjɛʁ]
+река, впадающая в море или океан	le fleuve [lə flœv]
+ручей	le ruisseau [lə ʁɥiso]
+озеро	le lac [lə lak]
+пруд	l'étang (m) [letɑ̃]
+море	la mer [la mɛʁ]
+побережье	la côte [la kot]
+остров	l'île (f) [lil]
+скала у моря, утёс	la falaise [la falɛz]
+прилив	la marée haute [la maʁe ot]
+отлив	la marée basse [la maʁe bas]
+океан	l'océan (m) [lɔseɑ̃]
+пляж	la plage [la plaʒ]
+песок	le sable [lə sabl]
+камень	la pierre [la pjɛʁ]
+глина	l'argile (f) [laʁʒil]
+почва, поверхность земли	le sol [lə sɔl]
+земля (грунт)	la terre [la tɛʁ]
+Земля (планета)	la Terre [la tɛʁ]
+небо	le ciel [lə sjɛl]
+облако	le nuage [lə nɥaʒ]
+радуга	l'arc-en-ciel (m) [laʁk ɑ̃ sjɛl]
+солнце	le soleil [lə sɔlɛj]
+луна	la lune [la lyn]
+звезда	l'étoile (f) [letwal]
+космос	l'espace (m) [lespas]
+дождь	la pluie [la plɥi]
+снег	la neige [la nɛʒ]
+ветер	le vent [lə vɑ̃]
+огонь	le feu [lə fø]
+дыра	le trou [lə tʁu]
+волна	la vague [la vaɡ]
+пыль	la poussière [la pusjɛʁ]
+грязь	la boue [la bu]
+роса	la rosée [la ʁoze]
+туман	le brouillard [lə bʁujaʁ]
+гроза	l'orage (m) [lɔʁaʒ]
+молния	l'éclair (m) [leklɛʁ]
+гром	le tonnerre [lə tɔnɛʁ]
+дуб	le chêne [lə ʃɛn]
+сосна	le pin [lə pɛ̃]
+берёза	le bouleau [lə bulo]
+пихта, рождественская ёлка	le sapin [lə sapɛ̃]
+ель	l'épicéa (m) [lepisea]
+клён	l'érable (m) [leʁabl]
+липа	le tilleul [lə tijœl]
+ива	le saule [lə sol]
+конский каштан	le marronnier [lə maʁɔnje]
+съедобный каштан (дерево)	le châtaignier [lə ʃatɛɲe]
+роза	la rose [la ʁoz]
+тюльпан	la tulipe [la tylip]
+жёлтый нарцисс	la jonquille [la ʒɔ̃kij]
+лилия	le lys [lə lis]
+орхидея	l'orchidée (f) [lɔʁkide]
+нивяник, луговая ромашка	la marguerite [la maʁɡəʁit]
+ромашка аптечная	la camomille [la kamɔmij]
+подсолнух	le tournesol [lə tuʁnəsɔl]
+лаванда	la lavande [la lavɑ̃d]
+жасмин	le jasmin [lə ʒasmɛ̃]
+сирень	le lilas [lə lilɑ]
+погода	le temps [lə tɑ̃]
+Какая погода?	Quel temps fait-il ? [kɛl tɑ̃ fɛtil]
+климат	le climat [lə klimɑ]
+солнечно	il y a du soleil [il ja dy sɔlɛj]
+облачно	il y a des nuages [il ja de nɥaʒ]
+пасмурно	le ciel est couvert [lə sjɛl ɛ kuvɛʁ]
+ясно	le ciel est dégagé [lə sjɛl ɛ deɡaʒe]
+туманно	il y a du brouillard [il ja dy bʁujaʁ]
+идёт дождь	il pleut [il plø]
+идёт снег	il neige [il nɛʒ]
+ветрено	il y a du vent [il ja dy vɑ̃]
+жарко	il fait chaud [il fɛ ʃo]
+холодно	il fait froid [il fɛ fʁwa]
+тепло, мягкая погода	il fait doux [il fɛ du]
+прохладно	il fait frais [il fɛ fʁɛ]
+сыро, влажно	il fait humide [il fɛ ymid]
+сухо	il fait sec [il fɛ sɛk]
+солнечный, солнечная	ensoleillé / ensoleillée [ɑ̃sɔleje]
+облачный, облачная	nuageux / nuageuse [nɥaʒø / nɥaʒøz]
+пасмурный, пасмурная	couvert / couverte [kuvɛʁ / kuvɛʁt]
+ясный, ясная	clair / claire [klɛʁ]
+туманный, туманная	brumeux / brumeuse [bʁymø / bʁymøz]
+дождливый, дождливая	pluvieux / pluvieuse [plɥivjø / plɥivjøz]
+снежный, снежная	neigeux / neigeuse [nɛʒø / nɛʒøz]
+ветреный, ветреная	venteux / venteuse [vɑ̃tø / vɑ̃tøz]
+жаркий, жаркая	chaud / chaude [ʃo / ʃod]
+холодный, холодная	froid / froide [fʁwa / fʁwad]
+чуть тёплый, чуть тёплая	tiède [tjɛd]
+прохладный, прохладная	frais / fraîche [fʁɛ / fʁɛʃ]
+влажный, влажная	humide [ymid]
+сухой, сухая	sec / sèche [sɛk / sɛʃ]
+мороз	le gel [lə ʒɛl]
+морозит	il gèle [il ʒɛl]
+оттепель	le dégel [lə deʒɛl]
+иней	la gelée blanche [la ʒəle blɑ̃ʃ]
+гололёд	le verglas [lə vɛʁɡla]
+град	la grêle [la ɡʁɛl]
+проливной дождь	la pluie torrentielle [la plɥi tɔʁɑ̃sjɛl]
+кратковременный сильный дождь	l'averse (f) [lavɛʁs]
+буря	la tempête [la tɑ̃pɛt]
+ураган	l'ouragan (m) [luʁaɡɑ̃]
+торнадо	la tornade [la tɔʁnad]
+тайфун	le typhon [lə tifɔ̃]
+циклон	le cyclone [lə siklɔn]
+антициклон	l'anticyclone (m) [lɑ̃tisiklɔn]
+барометр	le baromètre [lə baʁɔmɛtʁ]
+термометр	le thermomètre [lə tɛʁmɔmɛtʁ]
+гигрометр	l'hygromètre (m) [liɡʁɔmɛtʁ]
+метеоролог	le météorologue [lə meteɔʁɔlɔɡ]
+метеоролог (женщина)	la météorologue [la meteɔʁɔlɔɡ]
+погода, прогноз погоды	la météo [la meteo]
+прогнозы погоды	les prévisions météo (f pl.) [le pʁevizjɔ̃ meteo]

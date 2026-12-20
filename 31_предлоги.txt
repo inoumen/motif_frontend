@@ -1,31 +1,45 @@
-в	à	(Je vais à la bibliothèque.)
-из/от/о	de	(Je viens de Paris.)
-в	dans	(Le chat est dans la maison.)
-в/на	en	(Je suis en France.)
-на	sur	(Le livre est sur la table.)
-под	sous	(Le chat dort sous la table.)
-перед	devant	(Il est devant la porte.)
-за	derrière	(Le jardin est derrière la maison.)
-между	entre	(La clé est entre les deux livres.)
-среди	parmi	(Elle est parmi ses amis.)
-у/в доме	chez	(Je vais chez ma mère.)
-с	avec	(Je parle avec Paul.)
-без	sans	(Je sors sans parapluie.)
-для/ради	pour	(C’est pour toi.)
-через/по	par	(Il passe par le parc.)
-во время	pendant	(Pendant l’été, nous voyageons.)
-с тех пор как	depuis	(Il travaille ici depuis lundi.)
-в направлении к	vers	(Nous marchons vers le stade.)
-против	contre	(Je suis contre cette idée.)
-согласно	selon	(Selon le professeur, c’est facile.)
-кроме	sauf	(Tout est prêt sauf le dessert.)
-благодаря	grâce à	(Grâce à toi, j’ai réussi.)
-вокруг	autour de	(Il y a des fleurs autour du lac.)
-рядом	à côté de	(La tasse est à côté de l’assiette.)
-над	au-dessus de	(L’oiseau vole au-dessus de la maison.)
-под	au-dessous de	(Le chat se cache au-dessous de la table.)
-рядом	près de	(La gare est près de l’hôtel.)
-через	à travers	(Il regarde à travers la fenêtre.)
-внизу	en bas	(Je descends en bas.)
-вверх	en haut	(Elle monte en haut des escaliers.)
-до	jusqu’à	(Nous marchons jusqu’à la plage.)
+в, к (направление) — Я иду в библиотеку.	à [a] — Je vais à la bibliothèque.
+из, от (исходная точка) — Я еду из Парижа.	de [də] — Je viens de Paris.
+внутри — Кот в доме.	dans [dɑ̃] — Le chat est dans la maison.
+в (страна) — Я во Франции.	en [ɑ̃] — Je suis en France.
+на поверхности — Книга на столе.	sur [syʁ] — Le livre est sur la table.
+под — Кот спит под столом.	sous [su] — Le chat dort sous la table.
+перед (в пространстве) — Он перед дверью.	devant [dəvɑ̃] — Il est devant la porte.
+за, позади — Сад за домом.	derrière [dɛʁjɛʁ] — Le jardin est derrière la maison.
+между — Ключ между двумя книгами.	entre [ɑ̃tʁ] — La clé est entre les deux livres.
+среди — Она среди друзей.	parmi [paʁmi] — Elle est parmi ses amis.
+к кому-либо, у кого-либо — Я иду к маме.	chez [ʃe] — Je vais chez ma mère.
+с кем-либо — Я разговариваю с Полем.	avec [avɛk] — Je parle avec Paul.
+без — Я выхожу без зонта.	sans [sɑ̃] — Je sors sans parapluie.
+для — Это для тебя.	pour [puʁ] — C'est pour toi.
+через, по пути — Он идёт через парк.	par [paʁ] — Il passe par le parc.
+во время — Летом мы путешествуем.	pendant [pɑ̃dɑ̃] — Pendant l'été, nous voyageons.
+с (начало периода) — Он работает здесь с понедельника.	depuis [dəpɥi] — Il travaille ici depuis lundi.
+в сторону — Мы идём к стадиону.	vers [vɛʁ] — Nous marchons vers le stade.
+против — Я против этой идеи.	contre [kɔ̃tʁ] — Je suis contre cette idée.
+по мнению — По словам преподавателя, это легко.	selon [səlɔ̃] — Selon le professeur, c'est facile.
+кроме — Всё готово, кроме десерта.	sauf [sof] — Tout est prêt sauf le dessert.
+благодаря — Благодаря тебе у меня получилось.	grâce à [ɡʁas a] — Grâce à toi, j'ai réussi.
+вокруг — Вокруг озера растут цветы.	autour de [otuʁ də] — Il y a des fleurs autour du lac.
+рядом с, прямо возле — Чашка рядом с тарелкой.	à côté de [a kote də] — La tasse est à côté de l'assiette.
+над, выше — Птица летит над домом.	au-dessus de [o dəsy də] — L'oiseau vole au-dessus de la maison.
+ниже — Температура ниже нуля.	au-dessous de [o dəsu də] — La température est au-dessous de zéro.
+недалеко от — Вокзал недалеко от отеля.	près de [pʁɛ də] — La gare est près de l'hôtel.
+сквозь — Он смотрит сквозь окно.	à travers [a tʁavɛʁ] — Il regarde à travers la fenêtre.
+внизу, у подножия — Я жду тебя внизу у лестницы.	en bas de [ɑ̃ ba də] — Je t'attends en bas de l'escalier.
+наверху — Она наверху лестницы.	en haut de [ɑ̃ o də] — Elle est en haut de l'escalier.
+до (конечная точка) — Мы идём до пляжа.	jusqu'à [ʒyska] — Nous marchons jusqu'à la plage.
+через (сколько времени) — Я вернусь через час.	dans [dɑ̃] — Je reviens dans une heure.
+за (сколько времени) — Я прочитал книгу за два дня.	en [ɑ̃] — J'ai lu le livre en deux jours.
+до (раньше события) — Приходи до ужина.	avant [avɑ̃] — Viens avant le dîner.
+после — Увидимся после работы.	après [apʁɛ] — On se voit après le travail.
+из-за — Поезд опаздывает из-за снега.	à cause de [a koz də] — Le train est en retard à cause de la neige.
+далеко от — Я живу далеко от центра.	loin de [lwɛ̃ də] — J'habite loin du centre.
+напротив — Аптека напротив вокзала.	en face de [ɑ̃ fas də] — La pharmacie est en face de la gare.
+вместо — Я беру чай вместо кофе.	au lieu de [o ljø də] — Je prends du thé au lieu du café.
+о, по поводу — У меня вопрос по поводу твоего проекта.	à propos de [a pʁɔpo də] — J'ai une question à propos de ton projet.
+несмотря на — Мы выходим, несмотря на дождь.	malgré [malɡʁe] — On sort malgré la pluie.
+в, к (à + le) — Я иду на рынок.	au [o] — Je vais au marché.
+в, к (à + les) — Она едет в США.	aux [o] — Elle va aux États-Unis.
+из (de + le) — Я возвращаюсь с рынка.	du [dy] — Je reviens du marché.
+из (de + les) — Они возвращаются из Альп.	des [de] — Ils reviennent des Alpes.

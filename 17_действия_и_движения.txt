@@ -1,61 +1,79 @@
-идти	aller([ale])
-ходить	marcher([maʁʃe])
-бежать	courir([kuʁiʁ])
-прыгать	sauter([sote])
-летать	voler([vɔle])
-плавать	nager([naʒe])
-ехать	aller([ale])
-водить	conduire([kɔ̃dɥiʁ])
-нести	porter([pɔʁte])
-носить	porter([pɔʁte])
-поднимать	soulever([sulve])
-опускать	descendre([desɑ̃dʁ])
-толкать	pousser([puse])
-тянуть	tirer([tiʁe])
-бросать	jeter([ʒəte])
-ловить	attraper([atʁape])
-держать	tenir([təniʁ])
-отпускать	lâcher([laʃe])
-открывать	ouvrir([uvʁiʁ])
-закрывать	fermer([fɛʁme])
-входить	entrer([ɑ̃tʁe])
-выходить	sortir([sɔʁtiʁ])
-садиться	s'asseoir([saswaʁ])
-вставать	se lever([sə ləve])
-лежать	se coucher([sə kuʃe])
-спать	dormir([dɔʁmiʁ])
-просыпаться	se réveiller([sə ʁeveje])
-сидеть	s'asseoir([saswaʁ])
-стоять	se tenir([sə təniʁ])
-падать	tomber([tɔ̃be])
-подниматься	monter([mɔ̃te])
-спускаться	descendre([desɑ̃dʁ])
-поворачивать	tourner([tuʁne])
-останавливать	arrêter([aʁete])
-начинать	commencer([kɔmɑ̃se])
-заканчивать	finir([finiʁ])
-продолжать	continuer([kɔ̃tinɥe])
-ползать	ramper([ʁɑ̃pe])
-карабкаться	grimper([gʁɛ̃pe])
-скользить	glisser([ɡlise])
-кататься	rouler([ʁule])
-кататься на коньках	patiner([patine])
-кататься на лыжах	skier([skje])
-кататься на велосипеде	faire du vélo([fɛʁ dy velo])
-кататься на роликах	faire du roller([fɛʁ dy ʁɔlɛʁ])
-кататься на скейте	faire du skate([fɛʁ dy skɛt])
-кататься на сноуборде	faire du snowboard([fɛʁ dy snobɔʁd])
-кататься на лошади	faire du cheval([fɛʁ dy ʃəval])
-кататься на мотоцикле	faire de la moto([fɛʁ də la moto])
-кататься на машине	faire de la voiture([fɛʁ də la vwatyʁ])
-кататься на автобусе	prendre le bus([pʁɑ̃dʁ lə bys])
-кататься на поезде	prendre le train([pʁɑ̃dʁ lə tʁɛ̃])
-кататься на самолёте	prendre l'avion([pʁɑ̃dʁ lavjɔ̃], m.)
-кататься на корабле	prendre le bateau([pʁɑ̃dʁ lə bato])
-кататься на лодке	prendre la barque([pʁɑ̃dʁ la baʁk])
-кататься на катере	prendre le bateau à moteur([pʁɑ̃dʁ lə bato a mɔtœʁ])
-кататься на яхте	prendre le yacht([pʁɑ̃dʁ lə jɔt])
-кататься на пароме	prendre le ferry([pʁɑ̃dʁ lə fɛʁi])
-кататься на метро	prendre le métro([pʁɑ̃dʁ lə metro])
-кататься на трамвае	prendre le tramway([pʁɑ̃dʁ lə tʁamwɛ])
-кататься на такси	prendre le taxi([pʁɑ̃dʁ lə taksi])
+идти, ехать, направляться	aller [ale]
+приходить, приезжать	venir [vəniʁ]
+уходить, уезжать	partir [paʁtiʁ]
+прибывать	arriver [aʁive]
+возвращаться обратно	revenir [ʁəvəniʁ]
+возвращаться домой	rentrer chez soi [ʁɑ̃tʁe ʃe swa]
+ходить пешком	marcher [maʁʃe]
+бежать	courir [kuʁiʁ]
+прыгать	sauter [sote]
+летать	voler [vɔle]
+плавать	nager [naʒe]
+управлять автомобилем	conduire [kɔ̃dɥiʁ]
+нести, носить	porter [pɔʁte]
+приносить что-либо	apporter quelque chose [apɔʁte kɛlkə ʃoz]
+уносить, брать с собой вещь	emporter quelque chose [ɑ̃pɔʁte kɛlkə ʃoz]
+приводить кого-либо	amener quelqu'un [amne kɛlkœ̃]
+уводить, брать кого-либо с собой	emmener quelqu'un [ɑ̃mne kɛlkœ̃]
+приподнимать	soulever [suləve]
+опускать, понижать	baisser [bese]
+толкать	pousser [puse]
+тянуть	tirer [tiʁe]
+бросать	jeter [ʒəte]
+ловить	attraper [atʁape]
+держать	tenir [təniʁ]
+брать	prendre [pʁɑ̃dʁ]
+класть, ставить	poser [poze]
+подбирать с земли	ramasser [ʁamase]
+передавать кому-либо предмет	passer un objet à quelqu'un [pase œ̃nɔbʒɛ a kɛlkœ̃]
+отпускать	lâcher [laʃe]
+открывать	ouvrir [uvʁiʁ]
+закрывать	fermer [fɛʁme]
+входить	entrer [ɑ̃tʁe]
+выходить	sortir [sɔʁtiʁ]
+садиться	s'asseoir [saswaʁ]
+вставать	se lever [sə ləve]
+ложиться спать	se coucher [sə kuʃe]
+ложиться, вытягиваться	s'allonger [salɔ̃ʒe]
+лежать	être allongé / allongée [ɛtʁ alɔ̃ʒe]
+спать	dormir [dɔʁmiʁ]
+просыпаться	se réveiller [sə ʁeveje]
+сидеть	être assis / assise [ɛtʁ asi / ɛtʁ asiz]
+стоять на ногах	être debout [ɛtʁ dəbu]
+падать	tomber [tɔ̃be]
+подниматься	monter [mɔ̃te]
+спускаться	descendre [desɑ̃dʁ]
+поворачивать	tourner [tuʁne]
+переходить улицу	traverser la rue [tʁavɛʁse la ʁy]
+двигаться вперёд	avancer [avɑ̃se]
+двигаться назад	reculer [ʁəkyle]
+идти за кем-либо	suivre quelqu'un [sɥivʁ kɛlkœ̃]
+останавливать	arrêter [aʁete]
+останавливаться	s'arrêter [saʁete]
+начинать	commencer [kɔmɑ̃se]
+заканчивать	finir [finiʁ]
+продолжать	continuer [kɔ̃tinɥe]
+ползать	ramper [ʁɑ̃pe]
+карабкаться	grimper [ɡʁɛ̃pe]
+скользить	glisser [ɡlise]
+катиться, ехать на колёсах	rouler [ʁule]
+кататься на коньках	patiner [patine]
+кататься на лыжах	skier [skje]
+кататься на велосипеде	faire du vélo [fɛʁ dy velo]
+кататься на роликах	faire du roller [fɛʁ dy ʁɔlɛʁ]
+кататься на скейте	faire du skate [fɛʁ dy skɛjt]
+кататься на сноуборде	faire du snowboard [fɛʁ dy snobɔʁd]
+кататься на лошади	faire du cheval [fɛʁ dy ʃəval]
+кататься на мотоцикле	faire de la moto [fɛʁ də la moto]
+ехать на машине	aller en voiture [ale ɑ̃ vwatyʁ]
+ехать на автобусе	prendre le bus [pʁɑ̃dʁ lə bys]
+ехать на поезде	prendre le train [pʁɑ̃dʁ lə tʁɛ̃]
+лететь на самолёте	prendre l'avion [pʁɑ̃dʁ lavjɔ̃]
+плыть на корабле	prendre le bateau [pʁɑ̃dʁ lə bato]
+кататься на лодке	faire un tour en barque [fɛʁ œ̃ tuʁ ɑ̃ baʁk]
+плыть на моторной лодке	naviguer en bateau à moteur [naviɡe ɑ̃ bato a mɔtœʁ]
+ходить на яхте	naviguer en yacht [naviɡe ɑ̃ jɔt]
+переправляться на пароме	prendre le ferry [pʁɑ̃dʁ lə fɛʁi]
+ехать на метро	prendre le métro [pʁɑ̃dʁ lə metʁo]
+ехать на трамвае	prendre le tramway [pʁɑ̃dʁ lə tʁamwɛ]
+ехать на такси	prendre un taxi [pʁɑ̃dʁ œ̃ taksi]

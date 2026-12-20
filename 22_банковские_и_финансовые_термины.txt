@@ -1,27 +1,56 @@
-банк	la banque([la bɑ̃k])
-банкир	le banquier([lə bɑ̃kje])
-счёт	le compte([lə kɔ̃t])
-банковский счёт	le compte bancaire([lə kɔ̃t bɑ̃kɛʁ])
-кредит	le crédit([lə kʁedi])
-депозит	le dépôt([lə depo])
-вклад	le dépôt([lə depo])
-процент	le pourcentage([lə puʁsɑ̃taʒ])
-процентная ставка	le taux d'intérêt([lə to dɛ̃teʁɛ])
-валюта	la devise([la dəviz])
-обмен валют	le change([lə ʃɑ̃ʒ])
-курс валют	le taux de change([lə to də ʃɑ̃ʒ])
-доллар	le dollar([lə dɔlaʁ])
-евро	l'euro([løʁo], m.)
-франк	le franc([lə fʁɑ̃])
-банкнота	le billet([lə bijɛ])
-монета	la pièce([la pjɛs])
-банкомат	le distributeur([lə distʁibytœʁ])
-перевод	le virement([lə viʁmɑ̃])
-платёж	le paiement([lə pɛmɑ̃])
-чек	le chèque([lə ʃɛk])
-кредитная карта	la carte de crédit([la kaʁt də kʁedi])
-дебетовая карта	la carte de débit([la kaʁt də debi])
-банковская карта	la carte bancaire([la kaʁt bɑ̃kɛʁ])
-PIN-код	le code PIN([lə kɔd pin])
-пароль	le mot de passe([lə mo də pas])
-безопасность	la sécurité([la sekyʁite])
+банк	la banque [la bɑ̃k]
+банкир (мужчина или женщина)	le banquier / la banquière [lə bɑ̃kje / la bɑ̃kjɛʁ]
+банковский консультант	le conseiller bancaire / la conseillère bancaire [lə kɔ̃sɛje bɑ̃kɛʁ / la kɔ̃sɛjɛʁ bɑ̃kɛʁ]
+счёт	le compte [lə kɔ̃t]
+банковский счёт	le compte bancaire [lə kɔ̃t bɑ̃kɛʁ]
+текущий счёт	le compte courant [lə kɔ̃t kuʁɑ̃]
+сберегательный счёт	le compte d'épargne [lə kɔ̃t depaʁɲ]
+открыть счёт	ouvrir un compte [uvʁiʁ œ̃ kɔ̃t]
+закрыть счёт	clôturer un compte [klotyʁe œ̃ kɔ̃t]
+остаток на счёте	le solde du compte [lə sɔld dy kɔ̃t]
+выписка по счёту	le relevé de compte [lə ʁəlve də kɔ̃t]
+документ с банковскими реквизитами	le relevé d'identité bancaire [lə ʁəlve didɑ̃tite bɑ̃kɛʁ]
+банковские реквизиты (сокращение во Франции)	le RIB [lə ʁib]
+международный номер банковского счёта	l'IBAN (m) [liban]
+кредит	le crédit [lə kʁedi]
+заём, ссуда	le prêt [lə pʁɛ]
+жилищный кредит	le prêt immobilier [lə pʁɛ imɔbilje]
+ежемесячный платёж	la mensualité [la mɑ̃sɥalite]
+депозит, внесение средств	le dépôt [lə depo]
+срочный вклад	le dépôt à terme [lə depo a tɛʁm]
+процентное соотношение	le pourcentage [lə puʁsɑ̃taʒ]
+пять процентов	cinq pour cent [sɛ̃k puʁ sɑ̃]
+процентная ставка	le taux d'intérêt [lə to dɛ̃teʁɛ]
+проценты по вкладу или кредиту	les intérêts (m pl.) [lezɛ̃teʁɛ]
+валюта	la devise [la dəviz]
+обмен валют	le change [lə ʃɑ̃ʒ]
+курс валют	le taux de change [lə to də ʃɑ̃ʒ]
+доллар	le dollar [lə dɔlaʁ]
+евро	l'euro (m) [løʁo]
+франк	le franc [lə fʁɑ̃]
+банкнота, купюра	le billet [lə bijɛ]
+монета	la pièce de monnaie [la pjɛs də mɔnɛ]
+банкомат	le distributeur de billets [lə distʁibytœʁ də bijɛ]
+снятие наличных	le retrait d'espèces [lə ʁətʁɛ dɛspɛs]
+снять деньги	retirer de l'argent [ʁətiʁe də laʁʒɑ̃]
+внести наличные	déposer des espèces [depoze dezɛspɛs]
+банковский перевод	le virement [lə viʁmɑ̃]
+сделать перевод	faire un virement [fɛʁ œ̃ viʁmɑ̃]
+получатель перевода	le bénéficiaire [lə benefisjɛʁ]
+автоматическое списание со счёта	le prélèvement automatique [lə pʁelɛvmɑ̃ otomatik]
+платёж	le paiement [lə pɛmɑ̃]
+бесконтактная оплата	le paiement sans contact [lə pɛmɑ̃ sɑ̃ kɔ̃takt]
+банковский чек	le chèque [lə ʃɛk]
+кредитная карта	la carte de crédit [la kaʁt də kʁedi]
+дебетовая карта	la carte de débit [la kaʁt də debi]
+банковская карта	la carte bancaire [la kaʁt bɑ̃kɛʁ]
+лимит платежей	le plafond de paiement [lə plafɔ̃ də pɛmɑ̃]
+банковские комиссии	les frais bancaires (m pl.) [le fʁɛ bɑ̃kɛʁ]
+овердрафт, отрицательный баланс счёта	le découvert [lə dekuvɛʁ]
+заблокировать карту при утрате	faire opposition à sa carte [fɛʁ ɔpozisjɔ̃ a sa kaʁt]
+PIN-код	le code PIN [lə kɔd pin]
+пароль	le mot de passe [lə mo də pas]
+безопасность	la sécurité [la sekyʁite]
+Я хотел бы открыть счёт.	Je voudrais ouvrir un compte. [ʒə vudʁɛ uvʁiʁ œ̃ kɔ̃t]
+Мою карту не приняли.	Ma carte a été refusée. [ma kaʁt a ete ʁəfyze]
+Я не узнаю эту операцию.	Je ne reconnais pas cette opération. [ʒə nə ʁəkɔnɛ pa sɛt ɔpeʁasjɔ̃]

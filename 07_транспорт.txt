@@ -1,51 +1,71 @@
-машина	la voiture([la vwatyʁ])
-автобус	le bus([lə bys])
-велосипед	le vélo([lə velo])
-самолёт	l'avion([lavjɔ̃], m.)
-поезд	le train([lə tʁɛ̃])
-корабль	le navire([lə naviʁ])
-лодка	le bateau([lə bato])
-грузовик	le camion([lə kamjɔ̃])
-мотоцикл	la moto([la moto])
-такси	le taxi([lə taksi])
-метро	le métro([lə metro])
-трамвай	le tramway([lə tʁamwɛ])
-станция	la gare([la gaʁ])
-аэропорт	l'aéroport([laeʁɔpɔʁ], m.)
-дорога	la route([la ʁut])
-улица	la rue([la ʁy])
-мост	le pont([lə pɔ̃])
-транспорт	le transport([lə tʁɑ̃spɔʁ])
-водить	conduire([kɔ̃dɥiʁ])
-ехать	aller([ale])
-летать	voler([vɔle])
-плавать	nager([naʒe])
-гулять	marcher([maʁʃe])
-бежать	courir([kuʁiʁ])
-ходить	marcher([maʁʃe])
-ездить	aller([ale])
-путешествовать	voyager([vwajaʒe])
-скутер	le scooter([lə skutɛʁ])
-мопед	le cyclomoteur([lə siklɔmɔtœʁ])
-электровелосипед	le vélo électrique([lə velo elektʁik])
-самокат	la trottinette([la tʁɔtinɛt])
-ролики	les rollers([le ʁɔlɛʁ])
-коньки	les patins([le patɛ̃])
-лыжи	les skis([le ski])
-сноуборд	le snowboard([lə snobɔʁd])
-вертолёт	l'hélicoptère([lelikɔptɛʁ], m.)
-дирижабль	le dirigeable([lə diʁiʒabl])
-ракета	la fusée([la fyze])
-космический корабль	le vaisseau spatial([lə vɛso spasjal])
-подводная лодка	le sous-marin([lə sumaʁɛ̃])
-яхта	le yacht([lə jɔt])
-катер	le bateau à moteur([lə bato a mɔtœʁ])
-парусник	le voilier([lə vwalje])
-каноэ	le canoë([lə kanɔe])
-байдарка	le kayak([lə kajak])
-лодка с вёслами	la barque([la baʁk])
-паром	le ferry([lə fɛʁi])
-круизный лайнер	le paquebot([lə pakbo])
-грузовой корабль	le cargo([lə kaʁgo])
-танкер	le pétrolier([lə petʁɔlje])
-контейнеровоз	le porte-conteneurs([lə pɔʁtkɔ̃tənœʁ])
+машина	la voiture [la vwatyʁ]
+автобус	le bus [lə bys]
+велосипед	le vélo [lə velo]
+самолёт	l'avion (m) [lavjɔ̃]
+поезд	le train [lə tʁɛ̃]
+корабль	le navire [lə naviʁ]
+лодка, судно	le bateau [lə bato]
+грузовик	le camion [lə kamjɔ̃]
+мотоцикл	la moto [la moto]
+такси	le taxi [lə taksi]
+метро	le métro [lə metʁo]
+трамвай	le tramway [lə tʁamwɛ]
+железнодорожный вокзал, станция	la gare [la ɡaʁ]
+станция метро	la station de métro [la stasjɔ̃ də metʁo]
+автобусная остановка	l'arrêt de bus (m) [laʁɛ də bys]
+платформа, перрон	le quai [lə kɛ]
+железнодорожный путь	la voie [la vwa]
+пересадка	la correspondance [la kɔʁɛspɔ̃dɑ̃s]
+билет на поезд	le billet de train [lə bijɛ də tʁɛ̃]
+билет на автобус	le ticket de bus [lə tikɛ də bys]
+проездной на месяц	l'abonnement mensuel (m) [labɔnmɑ̃ mɑ̃sɥɛl]
+расписание	les horaires (m pl.) [lezɔʁɛʁ]
+задержка, опоздание	le retard [lə ʁətaʁ]
+отправление	le départ [lə depaʁ]
+прибытие	l'arrivée (f) [laʁive]
+аэропорт	l'aéroport (m) [laeʁɔpɔʁ]
+дорога	la route [la ʁut]
+улица	la rue [la ʁy]
+мост	le pont [lə pɔ̃]
+транспорт	le transport [lə tʁɑ̃spɔʁ]
+общественный транспорт	les transports en commun (m pl.) [le tʁɑ̃spɔʁ ɑ̃ kɔmœ̃]
+управлять автомобилем	conduire [kɔ̃dɥiʁ]
+идти, ехать, направляться	aller [ale]
+летать	voler [vɔle]
+плавать	nager [naʒe]
+гулять, прогуливаться	se promener [sə pʁɔmne]
+бежать	courir [kuʁiʁ]
+идти пешком	marcher [maʁʃe]
+ехать на машине	aller en voiture [ale ɑ̃ vwatyʁ]
+ездить на велосипеде	faire du vélo [fɛʁ dy velo]
+ехать на автобусе	prendre le bus [pʁɑ̃dʁ lə bys]
+садиться в поезд	monter dans le train [mɔ̃te dɑ̃ lə tʁɛ̃]
+выходить из автобуса	descendre du bus [desɑ̃dʁ dy bys]
+делать пересадку на другой поезд	changer de train [ʃɑ̃ʒe də tʁɛ̃]
+прокомпостировать билет, отметить его в валидаторе	valider son ticket [valide sɔ̃ tikɛ]
+путешествовать	voyager [vwajaʒe]
+скутер	le scooter [lə skutɛʁ]
+мопед	le cyclomoteur [lə siklɔmɔtœʁ]
+электровелосипед	le vélo électrique [lə velo elektʁik]
+самокат	la trottinette [la tʁɔtinɛt]
+электросамокат	la trottinette électrique [la tʁɔtinɛt elɛktʁik]
+ролики	les rollers (m pl.) [le ʁɔlɛʁ]
+коньки для льда	les patins à glace (m pl.) [le patɛ̃ a ɡlas]
+лыжи	les skis (m pl.) [le ski]
+сноуборд	le snowboard [lə snobɔʁd]
+вертолёт	l'hélicoptère (m) [lelikɔptɛʁ]
+дирижабль	le dirigeable [lə diʁiʒabl]
+ракета	la fusée [la fyze]
+космический корабль	le vaisseau spatial [lə vɛso spasjal]
+подводная лодка	le sous-marin [lə sumaʁɛ̃]
+яхта	le yacht [lə jɔt]
+катер	le bateau à moteur [lə bato a mɔtœʁ]
+парусник	le voilier [lə vwalje]
+каноэ	le canoë [lə kanɔe]
+байдарка	le kayak [lə kajak]
+небольшая лодка	la barque [la baʁk]
+паром	le ferry [lə fɛʁi]
+пассажирский лайнер	le paquebot [lə pakbo]
+грузовой корабль	le cargo [lə kaʁɡo]
+нефтяной танкер	le pétrolier [lə petʁɔlje]
+контейнеровоз	le porte-conteneurs [lə pɔʁtkɔ̃tənœʁ]

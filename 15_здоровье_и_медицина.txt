@@ -1,80 +1,105 @@
-здоровье	la santé([la sɑ̃te])
-здоровый	sain([sɛ̃])
-больной	malade([malad])
-болезнь	la maladie([la maladi])
-доктор	le médecin([lə medsɛ̃])
-врач	le médecin([lə medsɛ̃])
-медицина	la médecine([la medsin])
-больница	l'hôpital([lɔpital])
-лекарство	le médicament([lə medikamɑ̃])
-таблетка	le comprimé([lə kɔ̃pʁime])
-укол	la piqûre([la pikyʁ])
-операция	l'opération([lɔpeʁasjɔ̃])
-травма	la blessure([la blesyʁ])
-боль	la douleur([la dulœʁ])
-температура	la température([la tɑ̃peʁatyʁ])
-жар	la fièvre([la fjɛvʁ])
-кашель	la toux([la tu])
-насморк	le rhume([lə ʁym])
-головная боль	le mal de tête([lə mal də tɛt])
-зубная боль	le mal de dents([lə mal də dɑ̃])
-лечить	soigner([swaɲe])
-лечение	le traitement([lə tʁetmɑ̃])
-выздоравливать	guérir([geʁiʁ])
-умирать	mourir([muʁiʁ])
-смерть	la mort([la mɔʁ])
-живой	vivant([vivɑ̃])
-мёртвый	mort([mɔʁ])
-кровь	le sang([lə sɑ̃])
-сердце	le cœur([lə kœʁ])
-мозг	le cerveau([lə sɛʁvo])
-глаз	l'œil([lœj], m.)
-ухо	l'oreille([lɔʁɛj], f.)
-нос	le nez([lə ne])
-рот	la bouche([la buʃ])
-зуб	la dent([la dɑ̃])
-терапевт	le médecin généraliste([lə medsɛ̃ ʒeneʁalist])
-хирург	le chirurgien([lə ʃiʁyʁʒjɛ̃])
-кардиолог	le cardiologue([lə kaʁdjɔlɔɡ])
-невролог	le neurologue([lə nøʁɔlɔɡ])
-дерматолог	le dermatologue([lə dɛʁmatɔlɔɡ])
-офтальмолог	l'ophtalmologue([lɔftalmɔlɔɡ])
-отоларинголог	l'ORL([lɔʁɛl], m.)
-гинеколог	le gynécologue([lə ʒinekɔlɔɡ])
-педиатр	le pédiatre([lə pedjatʁ])
-стоматолог	le dentiste([lə dɑ̃tist])
-психиатр	le psychiatre([lə psiʃjatʁ])
-психолог	le psychologue([lə psiʃɔlɔɡ])
-физиотерапевт	le kinésithérapeute([lə kineziteʁapøt])
-массажист	le masseur([lə masœʁ])
-аптека	la pharmacie([la faʁmasi])
-фармацевт	le pharmacien([lə faʁmasjɛ̃])
-рецепт	la ordonnance([la ɔʁdɔnɑ̃s])
-сироп	le sirop([lə siʁo])
-мазь	la pommade([la pɔmad])
-крем	la crème([la kʁɛm])
-гель	le gel([lə ʒɛl])
-спрей	le spray([lə spʁɛ])
-капли	les gouttes([le gut])
-инъекция	l'injection([lɛ̃ʒɛksjɔ̃], f.)
-вакцина	le vaccin([lə vaksɛ̃])
-анализ крови	la prise de sang([la pʁiz də sɑ̃])
-анализ мочи	l'analyse d'urine([lanaliz dyʁin], f.)
-рентген	la radiographie([la ʁadjɔgʁafi])
-УЗИ	l'échographie([leʃɔgʁafi], f.)
-МРТ	l'IRM([liɛʁɛm], f.)
-КТ	le scanner([lə skanɛʁ])
-кардиограмма	l'électrocardiogramme([lelektʁɔkaʁdjɔɡʁam])
-эндоскопия	l'endoscopie([lɑ̃dɔskɔpi], f.)
-колоноскопия	la coloscopie([la kɔlɔskɔpi])
-гастроскопия	la gastroscopie([la gastʁɔskɔpi])
-биопсия	la biopsie([la bjɔpsi])
-анализ	les analyses([le zanaliz])
-диагноз	le diagnostic([lə djagnɔstik])
-симптом	le symptôme([lə sɛ̃ptom])
-признак	le signe([lə siɲ])
-профилактика	la prévention([la pʁevɑ̃sjɔ̃])
-реабилитация	la rééducation([la ʁeedykasjɔ̃])
-скорую помощь	les urgences([le zyʁʒɑ̃s])
-скорую помощь	le SAMU([lə samy])
-ambulance	la ambulance([la ɑ̃bylɑ̃s])
+здоровье	la santé [la sɑ̃te]
+здоровый, здоровая (о питании, образе жизни)	sain / saine [sɛ̃ / sɛn]
+быть здоровым	être en bonne santé [ɛtʁ ɑ̃ bɔn sɑ̃te]
+больной, больная	malade [malad]
+болезнь	la maladie [la maladi]
+врач, доктор	le médecin [lə medsɛ̃]
+записаться на приём	prendre rendez-vous [pʁɑ̃dʁ ʁɑ̃de vu]
+У меня запись на десять часов.	J'ai rendez-vous à dix heures. [ʒe ʁɑ̃de vu a dizœʁ]
+врачебный кабинет	le cabinet médical [lə kabinɛ medikal]
+консультация врача	la consultation [la kɔ̃syltasjɔ̃]
+зал ожидания	la salle d'attente [la sal datɑ̃t]
+карта медицинского страхования во Франции	la carte Vitale [la kaʁt vital]
+дополнительная медицинская страховка	la mutuelle [la mytɥɛl]
+больничный (освобождение от работы)	l'arrêt de travail (m) [laʁɛ də tʁavaj]
+медицина	la médecine [la medsin]
+больница	l'hôpital (m) [lɔpital]
+больницы	les hôpitaux (m pl.) [lezopito]
+лекарство	le médicament [lə medikamɑ̃]
+таблетка	le comprimé [lə kɔ̃pʁime]
+укол	la piqûre [la pikyʁ]
+операция	l'opération (f) [lɔpeʁasjɔ̃]
+рана, травма	la blessure [la blesyʁ]
+боль	la douleur [la dulœʁ]
+температура	la température [la tɑ̃peʁatyʁ]
+жар, повышенная температура	la fièvre [la fjɛvʁ]
+кашель	la toux [la tu]
+простуда	le rhume [lə ʁym]
+У меня насморк.	J'ai le nez qui coule. [ʒe lə ne ki kul]
+У меня заложен нос.	J'ai le nez bouché. [ʒe lə ne buʃe]
+головная боль	le mal de tête [lə mal də tɛt]
+зубная боль	le mal de dents [lə mal də dɑ̃]
+У меня болит голова.	J'ai mal à la tête. [ʒe mal a la tɛt]
+У меня болит горло.	J'ai mal à la gorge. [ʒe mal a la ɡɔʁʒ]
+У меня болит живот.	J'ai mal au ventre. [ʒe mal o vɑ̃tʁ]
+У меня болит спина.	J'ai mal au dos. [ʒe mal o do]
+У меня болят зубы.	J'ai mal aux dents. [ʒe mal o dɑ̃]
+У меня температура.	J'ai de la fièvre. [ʒe də la fjɛvʁ]
+Меня тошнит.	J'ai la nausée. [ʒe la noze]
+У меня кружится голова.	J'ai la tête qui tourne. [ʒe la tɛt ki tuʁn]
+У меня аллергия на пенициллин.	Je suis allergique à la pénicilline. [ʒə sɥizalɛʁʒik a la penisilin]
+лечить	soigner [swaɲe]
+лечение	le traitement [lə tʁetmɑ̃]
+выздоравливать	guérir [ɡeʁiʁ]
+умирать	mourir [muʁiʁ]
+смерть	la mort [la mɔʁ]
+живой, живая	vivant / vivante [vivɑ̃ / vivɑ̃t]
+мёртвый, мёртвая	mort / morte [mɔʁ / mɔʁt]
+кровь	le sang [lə sɑ̃]
+сердце	le cœur [lə kœʁ]
+мозг	le cerveau [lə sɛʁvo]
+глаз	l'œil (m) [lœj]
+ухо	l'oreille (f) [lɔʁɛj]
+нос	le nez [lə ne]
+рот	la bouche [la buʃ]
+зуб	la dent [la dɑ̃]
+врач общей практики	le médecin généraliste [lə medsɛ̃ ʒeneʁalist]
+лечащий врач	le médecin traitant [lə medsɛ̃ tʁɛtɑ̃]
+хирург	le chirurgien / la chirurgienne [lə ʃiʁyʁʒjɛ̃ / la ʃiʁyʁʒjɛn]
+кардиолог	le cardiologue [lə kaʁdjɔlɔɡ]
+невролог	le neurologue [lə nøʁɔlɔɡ]
+дерматолог	le dermatologue [lə dɛʁmatɔlɔɡ]
+офтальмолог	l'ophtalmologue (m/f) [lɔftalmɔlɔɡ]
+ЛОР-врач	l'ORL (m/f) [lo ɛʁ ɛl]
+гинеколог	le gynécologue [lə ʒinekɔlɔɡ]
+педиатр	le pédiatre [lə pedjatʁ]
+стоматолог	le dentiste [lə dɑ̃tist]
+психиатр	le psychiatre [lə psikjatʁ]
+психолог	le psychologue [lə psikɔlɔɡ]
+специалист по физической реабилитации	le kinésithérapeute [lə kineziteʁapøt]
+массажист, массажистка	le masseur / la masseuse [lə masœʁ / la masøz]
+аптека	la pharmacie [la faʁmasi]
+фармацевт	le pharmacien / la pharmacienne [lə faʁmasjɛ̃ / la faʁmasjɛn]
+рецепт врача	l'ordonnance (f) [lɔʁdɔnɑ̃s]
+без рецепта	sans ordonnance [sɑ̃zɔʁdɔnɑ̃s]
+по рецепту	sur ordonnance [syʁ ɔʁdɔnɑ̃s]
+сироп	le sirop [lə siʁo]
+мазь	la pommade [la pɔmad]
+крем	la crème [la kʁɛm]
+гель	le gel [lə ʒɛl]
+спрей	le spray [lə spʁɛ]
+капли	les gouttes (f pl.) [le ɡut]
+инъекция	l'injection (f) [lɛ̃ʒɛksjɔ̃]
+вакцина	le vaccin [lə vaksɛ̃]
+забор крови	la prise de sang [la pʁiz də sɑ̃]
+анализ крови	l'analyse de sang (f) [lanaliz də sɑ̃]
+анализ мочи	l'analyse d'urine (f) [lanaliz dyʁin]
+рентгенография, рентгеновский снимок	la radiographie [la ʁadjɔɡʁafi]
+УЗИ	l'échographie (f) [lekoɡʁafi]
+МРТ	l'IRM (f) [li ɛʁ ɛm]
+КТ	le scanner [lə skanɛʁ]
+кардиограмма	l'électrocardiogramme (m) [lelektʁɔkaʁdjɔɡʁam]
+эндоскопия	l'endoscopie (f) [lɑ̃dɔskɔpi]
+колоноскопия	la coloscopie [la kɔlɔskɔpi]
+гастроскопия	la gastroscopie [la ɡastʁɔskɔpi]
+биопсия	la biopsie [la bjɔpsi]
+анализы	les analyses (f pl.) [lezanaliz]
+диагноз	le diagnostic [lə djaɡnɔstik]
+симптом	le symptôme [lə sɛ̃ptom]
+признак	le signe [lə siɲ]
+профилактика	la prévention [la pʁevɑ̃sjɔ̃]
+реабилитация	la rééducation [la ʁeedykasjɔ̃]
+отделение неотложной помощи	les urgences (f pl.) [lezyʁʒɑ̃s]
+служба экстренной медицинской помощи во Франции	le SAMU [lə samy]
+машина скорой помощи	l'ambulance (f) [lɑ̃bylɑ̃s]
+Вызовите скорую помощь!	Appelez une ambulance ! [aple yn ɑ̃bylɑ̃s]

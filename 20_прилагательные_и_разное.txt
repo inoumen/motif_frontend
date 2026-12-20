@@ -1,113 +1,121 @@
-большой	grand([gʁɑ̃])
-маленький	petit([pəti])
-высокий	haut([o])
-низкий	bas([ba])
-длинный	long([lɔ̃])
-короткий	court([kuʁ])
-широкий	large([laʁʒ])
-узкий	étroit([etʁwa])
-толстый	épais([epɛ])
-тонкий	mince([mɛ̃s])
-тяжёлый	lourd([luʁ])
-лёгкий	léger([leʒe])
-быстрый	rapide([ʁapid])
-медленный	lent([lɑ̃])
-сильный	fort([fɔʁ])
-слабый	faible([fɛbl])
-твёрдый	dur([dyʁ])
-мягкий	doux([du])
-гладкий	lisse([lis])
-шершавый	rugueux([ʁygø])
-чистый	propre([pʁɔpʁ])
-грязный	sale([sal])
-сухой	sec([sɛk])
-мокрый	mouillé([muje])
-горячий	chaud([ʃo])
-холодный	froid([fʁwa])
-тёплый	chaud([ʃo])
-прохладный	frais([fʁɛ])
-светлый	clair([klɛʁ])
-тёмный	sombre([sɔ̃bʁ])
-громкий	fort([fɔʁ])
-тихий	silencieux([silɑ̃sjø])
-дорогой	cher([ʃɛʁ])
-дешёвый	bon marché([bɔ̃ maʁʃe])
-новый	nouveau([nuvo])
-старый	vieux([vjø])
-молодой	jeune([ʒœn])
-пожилой	âgé([aʒe])
-известный	célèbre([selebʁ])
-важный	important([ɛ̃pɔʁtɑ̃])
-легко	facile([fasil])
-сложно	difficile([difisil])
-правильно	correct([kɔʁɛkt])
-неправильно	incorrect([ɛ̃kɔʁɛkt])
-да	oui([wi])
-нет	non([nɔ̃])
-может-быть	peut-être([pøtɛtʁ])
-всегда	toujours([tuʒuʁ])
-никогда	jamais([ʒamɛ])
-иногда	parfois([paʁfwa])
-часто	souvent([suvɑ̃])
-редко	rarement([ʁaʁmɑ̃])
-очень	très([tʁɛ])
-немного	un peu([œ̃ pø])
-много	beaucoup([boku])
-мало	peu([pø])
-достаточно	assez([ase])
-слишком	trop([tʁo])
-красивый	beau([bo])
-уродливый	laid([lɛ])
-привлекательный	attrayant([atʁɛjɑ̃])
-отталкивающий	repoussant([ʁəpusɑ̃])
-элегантный	élégant([eleɡɑ̃])
-стильный	chic([ʃik])
-модный	à la mode([a la mɔd])
-старомодный	démodé([demode])
-современный	moderne([mɔdɛʁn])
-устаревший	dépassé([depase])
-актуальный	actuel([aktɥɛl])
-популярный	populaire([pɔpylɛʁ])
-неизвестный	inconnu([ɛ̃kɔny])
-знаменитый	fameux([famø])
-прославленный	renommé([ʁənɔme])
-известный	connu([kɔny])
-неизвестный	inconnu([ɛ̃kɔny])
-популярный	populaire([pɔpylɛʁ])
-непопулярный	impopulaire([ɛ̃pɔpylɛʁ])
-успешный	réussi([ʁeysi])
-неудачный	raté([ʁate])
-удачный	réussi([ʁeysi])
-неуспешный	échoué([eʃwe])
-профессиональный	professionnel([pʁɔfesjɔnɛl])
-любительский	amateur([amatœʁ])
-экспертный	expert([ɛkspɛʁ])
-начинающий	débutant([debytɑ̃])
-опытный	expérimenté([ɛkspeʁimɑ̃te])
-новичок	novice([nɔvis])
-мастер	maître([mɛtʁ])
-специалист	spécialiste([spesjalist])
-профессионал	professionnel([pʁɔfesjɔnɛl])
-покупка	l'achat([laʃa], m.)
-продажа	la vente([la vɑ̃t])
-цена	le prix([lə pʁi])
-стоимость	le coût([lə ku])
-скидка	la remise([la ʁəmiz])
-распродажа	les soldes([le sɔld])
-акция	la promotion([la pʁɔmɔsjɔ̃])
-касса	la caisse([la kɛs])
-чек	le ticket de caisse([lə tikɛ də kɛs])
-счёт	la facture([la faktyʁ])
-наличные	l'argent liquide([laʁʒɑ̃ likid], m.)
-кредитная карта	la carte de crédit([la kaʁt də kʁedi])
-банковская карта	la carte bancaire([la kaʁt bɑ̃kɛʁ])
-сдача	la monnaie([la mɔnɛ])
-кошелёк	le portefeuille([lə pɔʁtəfœj])
-сумка	le sac([lə sak])
-корзина	le panier([lə panje])
-товар	le produit([lə pʁɔdɥi])
-услуга	le service([lə sɛʁvis])
-покупатель	le client([lə kliɑ̃])
-продавец	le vendeur([lə vɑ̃dœʁ])
-кассир	le caissier([lə kesje])
-менеджер по продажам	le commercial([lə kɔmɛʁsjal])
+большой, большая	grand / grande [ɡʁɑ̃ / ɡʁɑ̃d]
+маленький, маленькая	petit / petite [pəti / pətit]
+высокий, высокая (о предмете)	haut / haute [o / ot]
+низкий, низкая	bas / basse [ba / bas]
+длинный, длинная	long / longue [lɔ̃ / lɔ̃ɡ]
+короткий, короткая	court / courte [kuʁ / kuʁt]
+широкий, широкая	large [laʁʒ]
+узкий, узкая	étroit / étroite [etʁwa / etʁwat]
+толстый, толстая (о слое, книге)	épais / épaisse [epɛ / epɛs]
+тонкий, тонкая	mince [mɛ̃s]
+тяжёлый, тяжёлая	lourd / lourde [luʁ / luʁd]
+лёгкий, лёгкая (по весу)	léger / légère [leʒe / leʒɛʁ]
+быстрый, быстрая	rapide [ʁapid]
+медленный, медленная	lent / lente [lɑ̃ / lɑ̃t]
+сильный, сильная	fort / forte [fɔʁ / fɔʁt]
+слабый, слабая	faible [fɛbl]
+твёрдый, твёрдая	dur / dure [dyʁ]
+мягкий, мягкая (на ощупь)	doux / douce [du / dus]
+мягкий, мягкая (не твёрдый)	mou / molle [mu / mɔl]
+гладкий, гладкая	lisse [lis]
+шершавый, шершавая	rugueux / rugueuse [ʁyɡø / ʁyɡøz]
+чистый, чистая	propre [pʁɔpʁ]
+грязный, грязная	sale [sal]
+сухой, сухая	sec / sèche [sɛk / sɛʃ]
+мокрый, мокрая	mouillé / mouillée [muje]
+горячий, горячая	chaud / chaude [ʃo / ʃod]
+холодный, холодная	froid / froide [fʁwa / fʁwad]
+чуть тёплый, чуть тёплая	tiède [tjɛd]
+прохладный, прохладная	frais / fraîche [fʁɛ / fʁɛʃ]
+светлый, светлая	clair / claire [klɛʁ]
+тёмный, тёмная	sombre [sɔ̃bʁ]
+громкий звук	un son fort [œ̃ sɔ̃ fɔʁ]
+тихий, тихая (бесшумный)	silencieux / silencieuse [silɑ̃sjø / silɑ̃sjøz]
+дорогой, дорогая	cher / chère [ʃɛʁ]
+дешёвый, дешёвая	bon marché (inv.) [bɔ̃ maʁʃe]
+новый, новая	nouveau / nouvelle [nuvo / nuvɛl]
+новый (перед гласной или немым h)	nouvel [nuvɛl]
+старый, старая	vieux / vieille [vjø / vjɛj]
+старый (перед гласной или немым h)	vieil [vjɛj]
+молодой, молодая	jeune [ʒœn]
+пожилой, пожилая	âgé / âgée [aʒe]
+знаменитый, знаменитая	célèbre [selebʁ]
+важный, важная	important / importante [ɛ̃pɔʁtɑ̃ / ɛ̃pɔʁtɑ̃t]
+лёгкий, лёгкая (несложный)	facile [fasil]
+сложный, сложная	difficile [difisil]
+правильный, правильная	correct / correcte [kɔʁɛkt]
+неправильный, неправильная	incorrect / incorrecte [ɛ̃kɔʁɛkt]
+да	oui [wi]
+нет	non [nɔ̃]
+может быть, возможно	peut-être [pøtɛtʁ]
+всегда	toujours [tuʒuʁ]
+никогда	ne … jamais [nə ʒamɛ]
+иногда	parfois [paʁfwa]
+часто	souvent [suvɑ̃]
+редко	rarement [ʁaʁmɑ̃]
+очень	très [tʁɛ]
+немного	un peu [œ̃ pø]
+много	beaucoup [boku]
+мало	peu [pø]
+достаточно	assez [ase]
+слишком	trop [tʁo]
+красивый, красивая	beau / belle [bo / bɛl]
+красивый (перед гласной или немым h)	bel [bɛl]
+некрасивый, некрасивая	laid / laide [lɛ / lɛd]
+привлекательный, привлекательная	attrayant / attrayante [atʁɛjɑ̃ / atʁɛjɑ̃t]
+отталкивающий, отталкивающая	repoussant / repoussante [ʁəpusɑ̃ / ʁəpusɑ̃t]
+элегантный, элегантная	élégant / élégante [eleɡɑ̃ / eleɡɑ̃t]
+стильный, стильная	chic [ʃik]
+модный, модная	à la mode [a la mɔd]
+старомодный, старомодная	démodé / démodée [demode]
+современный, современная	moderne [mɔdɛʁn]
+устаревший, устаревшая	dépassé / dépassée [depase]
+нынешний, нынешняя	actuel / actuelle [aktɥɛl]
+актуальный вопрос	une question d'actualité [yn kɛstjɔ̃ daktyalite]
+уместный, уместная (по существу)	pertinent / pertinente [pɛʁtinɑ̃ / pɛʁtinɑ̃t]
+популярный, популярная	populaire [pɔpylɛʁ]
+неизвестный, неизвестная	inconnu / inconnue [ɛ̃kɔny]
+пресловутый, пресловутая (тот самый)	fameux / fameuse [famø / famøz]
+прославленный, прославленная	renommé / renommée [ʁənɔme]
+известный, известная	connu / connue [kɔny]
+непопулярный, непопулярная	impopulaire [ɛ̃pɔpylɛʁ]
+удачный, удачная	réussi / réussie [ʁeysi]
+неудачный, неудачная	raté / ratée [ʁate]
+потерпеть неудачу	échouer [eʃwe]
+профессиональный, профессиональная	professionnel / professionnelle [pʁɔfɛsjɔnɛl]
+любительский спорт	le sport amateur [lə spɔʁ amatœʁ]
+эксперт	l'expert (m) / l'experte (f) [lɛkspɛʁ / lɛkspɛʁt]
+начинающий, начинающая	débutant / débutante [debytɑ̃ / debytɑ̃t]
+опытный, опытная	expérimenté / expérimentée [ɛkspeʁimɑ̃te]
+новичок	le novice / la novice [lə nɔvis / la nɔvis]
+мастер своего дела	un maître dans son domaine [œ̃ mɛtʁ dɑ̃ sɔ̃ dɔmɛn]
+специалист	le spécialiste / la spécialiste [lə spesjalist / la spesjalist]
+профессионал	le professionnel / la professionnelle [lə pʁɔfɛsjɔnɛl / la pʁɔfɛsjɔnɛl]
+покупка	l'achat (m) [laʃa]
+продажа	la vente [la vɑ̃t]
+цена	le prix [lə pʁi]
+стоимость	le coût [lə ku]
+скидка	la remise [la ʁəmiz]
+сезонная распродажа	les soldes (m pl.) [le sɔld]
+акция в магазине	la promotion [la pʁɔmɔsjɔ̃]
+касса	la caisse [la kɛs]
+чек	le ticket de caisse [lə tikɛ də kɛs]
+счёт на оплату	la facture [la faktyʁ]
+наличные	l'argent liquide (m) [laʁʒɑ̃ likid]
+кредитная карта	la carte de crédit [la kaʁt də kʁedi]
+банковская карта	la carte bancaire [la kaʁt bɑ̃kɛʁ]
+сдача, мелочь	la monnaie [la mɔnɛ]
+кошелёк	le portefeuille [lə pɔʁtəfœj]
+сумка	le sac [lə sak]
+корзина	le panier [lə panje]
+товар	le produit [lə pʁɔdɥi]
+услуга	le service [lə sɛʁvis]
+покупатель, покупательница	le client / la cliente [lə klijɑ̃ / la klijɑ̃t]
+продавец, продавщица	le vendeur / la vendeuse [lə vɑ̃dœʁ / la vɑ̃døz]
+кассир	le caissier / la caissière [lə kɛsje / la kɛsjɛʁ]
+специалист по продажам	le commercial / la commerciale [lə kɔmɛʁsjal / la kɔmɛʁsjal]
+Сколько это стоит?	Ça coûte combien ? [sa kut kɔ̃bjɛ̃]
+Можно оплатить картой?	Je peux payer par carte ? [ʒə pø peje paʁ kaʁt]
+Я просто смотрю, спасибо.	Je regarde juste, merci. [ʒə ʁəɡaʁd ʒyst mɛʁsi]
+Можно обменять этот товар?	Je peux échanger cet article ? [ʒə pø eʃɑ̃ʒe sɛt aʁtikl]
+возврат денег	le remboursement [lə ʁɑ̃buʁsəmɑ̃]

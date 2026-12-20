@@ -1,51 +1,81 @@
-время	le temps([lə tɑ̃])
-час	l'heure([lœʁ], f.)
-минута	la minute([la minyt])
-секунда	la seconde([la səgɔ̃d])
-день	le jour([lə ʒuʁ])
-ночь	la nuit([la nɥi])
-утро	le matin([lə matɛ̃])
-вечер	le soir([lə swaʁ])
-полдень	l'après-midi([laprɛmidi], f.)
-неделя	la semaine([la səmɛn])
-месяц	le mois([lə mwa])
-год	l'année([lanə], f.)
-понедельник	le lundi([lə lœ̃di])
-вторник	le mardi([lə maʁdi])
-среда	le mercredi([lə mɛʁkʁədi])
-четверг	le jeudi([lə ʒødi])
-пятница	le vendredi([lə vɑ̃dʁədi])
-суббота	le samedi([lə samdi])
-воскресенье	le dimanche([lə dimɑ̃ʃ])
-январь	janvier([ʒɑ̃vje])
-февраль	février([fevʁije])
-март	mars([maʁs])
-апрель	avril([avʁil])
-май	mai([mɛ])
-июнь	juin([ʒɥɛ̃])
-июль	juillet([ʒɥijɛ])
-август	août([u])
-сентябрь	septembre([sɛptɑ̃bʁ])
-октябрь	octobre([ɔktɔbʁ])
-ноябрь	novembre([nɔvɑ̃bʁ])
-декабрь	décembre([desɑ̃bʁ])
-весна	le printemps([lə pʁɛ̃tɑ̃])
-лето	l'été([lete], m.)
-осень	l'automne([lɔtɔn], m.)
-зима	l'hiver([livɛʁ], m.)
-время года	la saison([la sɛzɔ̃])
-дата	la date([la dat])
-рассвет	l'aube([lob], f.)
-закат	le coucher de soleil([lə kuʃe də sɔlɛj])
-полночь	minuit([minɥi])
-полдень	midi([midi])
-раннее утро	tôt le matin([to lə matɛ̃])
-поздний вечер	tard le soir([taʁ lə swaʁ])
-вчера	hier([jɛʁ])
-сегодня	aujourd'hui([oʒuʁdɥi])
-завтра	demain([dəmɛ̃])
-послезавтра	après-demain([apʁɛdəmɛ̃])
-позавчера	avant-hier([avɑ̃tjɛʁ])
-рано	tôt([to])
-поздно	tard([taʁ])
-рано утром	tôt le matin([to lə matɛ̃])
+время	le temps [lə tɑ̃]
+час	l'heure (f) [lœʁ]
+минута	la minute [la minyt]
+секунда	la seconde [la səɡɔ̃d]
+день	le jour [lə ʒuʁ]
+день (продолжительность)	la journée [la ʒuʁne]
+ночь	la nuit [la nɥi]
+утро	le matin [lə matɛ̃]
+первая половина дня, утренние часы	la matinée [la matine]
+вечер	le soir [lə swaʁ]
+вечер (продолжительность), вечеринка	la soirée [la swaʁe]
+вторая половина дня	l'après-midi (m/f) [lapʁɛmidi]
+неделя	la semaine [la səmɛn]
+выходные	le week-end [lə wikɛnd]
+месяц	le mois [lə mwa]
+год (период, события года)	l'année (f) [lane]
+год (при счёте лет)	l'an (m) [lɑ̃]
+понедельник	le lundi [lə lœ̃di]
+в понедельник	lundi [lœ̃di]
+по понедельникам	tous les lundis [tu le lœ̃di]
+вторник	le mardi [lə maʁdi]
+среда	le mercredi [lə mɛʁkʁədi]
+четверг	le jeudi [lə ʒødi]
+пятница	le vendredi [lə vɑ̃dʁədi]
+суббота	le samedi [lə samdi]
+воскресенье	le dimanche [lə dimɑ̃ʃ]
+январь	janvier [ʒɑ̃vje]
+февраль	février [fevʁije]
+март	mars [maʁs]
+апрель	avril [avʁil]
+май	mai [mɛ]
+июнь	juin [ʒɥɛ̃]
+июль	juillet [ʒɥijɛ]
+август	août [u]
+сентябрь	septembre [sɛptɑ̃bʁ]
+октябрь	octobre [ɔktɔbʁ]
+ноябрь	novembre [nɔvɑ̃bʁ]
+декабрь	décembre [desɑ̃bʁ]
+весна	le printemps [lə pʁɛ̃tɑ̃]
+лето	l'été (m) [lete]
+осень	l'automne (m) [lɔtɔn]
+зима	l'hiver (m) [livɛʁ]
+время года	la saison [la sɛzɔ̃]
+дата	la date [la dat]
+рассвет	l'aube (f) [lob]
+закат	le coucher de soleil [lə kuʃe də sɔlɛj]
+полночь	minuit [minɥi]
+полдень	midi [midi]
+рано утром	tôt le matin [to lə matɛ̃]
+поздно вечером	tard le soir [taʁ lə swaʁ]
+вчера	hier [jɛʁ]
+сегодня	aujourd'hui [oʒuʁdɥi]
+завтра	demain [dəmɛ̃]
+послезавтра	après-demain [apʁɛdəmɛ̃]
+позавчера	avant-hier [avɑ̃tjɛʁ]
+рано	tôt [to]
+поздно	tard [taʁ]
+сейчас	maintenant [mɛ̃tnɑ̃]
+скоро	bientôt [bjɛ̃to]
+уже	déjà [deʒa]
+ещё не	pas encore [pa ɑ̃kɔʁ]
+всегда	toujours [tuʒuʁ]
+часто	souvent [suvɑ̃]
+иногда	parfois [paʁfwa]
+редко	rarement [ʁaʁmɑ̃]
+никогда	ne … jamais [nə ʒamɛ]
+на прошлой неделе	la semaine dernière [la səmɛn dɛʁnjɛʁ]
+на следующей неделе	la semaine prochaine [la səmɛn pʁɔʃɛn]
+два дня назад	il y a deux jours [il ja dø ʒuʁ]
+через два дня	dans deux jours [dɑ̃ dø ʒuʁ]
+уже два дня (до сих пор)	depuis deux jours [dəpɥi dø ʒuʁ]
+в течение двух дней	pendant deux jours [pɑ̃dɑ̃ dø ʒuʁ]
+Который час?	Quelle heure est-il ? [kɛl œʁ ɛtil]
+Во сколько?	À quelle heure ? [a kɛl œʁ]
+Сейчас час дня.	Il est une heure de l'après-midi. [il ɛt yn œʁ də lapʁɛmidi]
+Сейчас четверть третьего.	Il est deux heures et quart. [il ɛ døzœʁ e kaʁ]
+Сейчас половина третьего.	Il est deux heures et demie. [il ɛ døzœʁ e dəmi]
+Сейчас без четверти три.	Il est trois heures moins le quart. [il ɛ tʁwazœʁ mwɛ̃ lə kaʁ]
+вовремя	à l'heure [a lœʁ]
+с опозданием	en retard [ɑ̃ ʁətaʁ]
+раньше назначенного времени	en avance [ɑ̃ navɑ̃s]

@@ -1,141 +1,161 @@
-компьютер	l'ordinateur([lɔʁdinatœʁ], m.)
-ноутбук	l'ordinateur portable([lɔʁdinatœʁ pɔʁtabl], m.)
-телефон	le téléphone([lə telefɔn])
-мобильный телефон	le téléphone portable([lə telefɔn pɔʁtabl])
-телевидение	la télévision([la televizjɔ̃])
-радио	la radio([la ʁadjo])
-камера	l'appareil photo([lapaʁɛj fɔto], m.)
-фотография	la photographie([la fɔtɔgʁafi])
-интернет	internet([ɛ̃tɛʁnɛt])
-сайт	le site([lə sit])
-электронная почта	l'email([limɛl], m.)
-сообщение	le message([lə mesaʒ])
-программа	le programme([lə pʁɔgʁam])
-приложение	l'application([laplikasjɔ̃], f.)
-игра	le jeu([lə ʒø])
-видеоигра	le jeu vidéo([lə ʒø video])
-музыка	la musique([la myzik])
-плеер	le lecteur([lə lɛktœʁ])
-наушники	les écouteurs([le zekutœʁ])
-динамик	le haut-parleur([lə opaʁlœʁ])
-микрофон	le microphone([lə mikʁɔfɔn])
-камера	la caméra([la kameʁa])
-видео	la vidéo([la video])
-аудио	l'audio([lodjo], m.)
-файл	le fichier([lə fiʃje])
-папка	le dossier([lə dosje])
-экран	l'écran([lekʁɑ̃], m.)
-клавиатура	le clavier([lə klavje])
-мышь	la souris([la suʁi])
-принтер	l'imprimante([lɛ̃pʁimɑ̃t], f.)
-сканер	le scanner([lə skanɛʁ])
-блютуз	bluetooth([blutut])
-вай-фай	wifi([wifi])
-батарея	la batterie([la batʁi])
-зарядка	le chargeur([lə ʃaʁʒœʁ])
-кабель	le câble([lə kabl])
-монитор	le moniteur([lə mɔnitœʁ])
-процессор	le processeur([lə pʁɔsesœʁ])
-оперативная память	la mémoire vive([la memwaʁ viv])
-жёсткий диск	le disque dur([lə disk dyʁ])
-SSD	le SSD([lə ɛsɛsde])
-видеокарта	la carte graphique([la kaʁt gʁafik])
-материнская плата	la carte mère([la kaʁt mɛʁ])
-блок питания	l'alimentation([lalimɑ̃tasjɔ̃], f.)
-охлаждение	le refroidissement([lə ʁəfwadismɑ̃])
-вентилятор	le ventilateur([lə vɑ̃tilatœʁ])
-кулер	le refroidisseur([lə ʁəfwadisœʁ])
-корпус	le boîtier([lə bwatje])
-USB	USB([yɛsbe])
-HDMI	HDMI([aʃdeɛmi])
-разъём	la prise([la pʁiz])
-порт	le port([lə pɔʁ])
-джойстик	le joystick([lə dʒɔjstik])
-геймпад	la manette([la manɛt])
-веб-камера	la webcam([la wɛbkam])
-микрофон	le micro([lə mikʁo])
-колонки	les haut-parleurs([le zopaʁlœʁ])
-наушники	le casque([lə kask])
-гарнитура	le casque-micro([lə kaskmikʁo])
-роутер	le routeur([lə ʁutœʁ])
-модем	le modem([lə mɔdɛm])
-сетевая карта	la carte réseau([la kaʁt ʁezo])
-сеть	le réseau([lə ʁezo])
-локальная сеть	le réseau local([lə ʁezo lɔkal])
-интернет-провайдер	le fournisseur d'accès([lə fuʁnisœʁ dakse)
-IP-адрес	l'adresse IP([ladʁɛs ipi], f.)
-домен	le domaine([lə dɔmɛn])
-хостинг	l'hébergement([lebeʁʒəmɑ̃], m.)
-сервер	le serveur([lə sɛʁvœʁ])
-облако	le cloud([lə klaʊd])
-резервное копирование	la sauvegarde([la sovɡaʁd)
-backup	la sauvegarde([la sovɡaʁd])
-восстановление	la restauration([la ʁɛstɔʁasjɔ̃])
-форматирование	le formatage([lə fɔʁmataʒ])
-установка	l'installation([lɛ̃stalasjɔ̃], f.)
-удаление	la suppression([la sypʁɛsjɔ̃])
-обновление	la mise à jour([la miz a ʒuʁ])
-патч	le correctif([lə kɔʁɛktif])
-баг	le bug([lə bœɡ])
-ошибка	l'erreur([lɛʁœʁ], f.)
-отладка	le débogage([lə debɔɡaʒ])
-тестирование	les tests([le tɛst])
-разработка	le développement([lə devlɔpmɑ̃])
-код	le code([lə kɔd])
-программирование	la programmation([la pʁɔɡʁamasjɔ̃])
-алгоритм	l'algorithme([lalɡɔʁitm], m.)
-функция	la fonction([la fɔ̃ksjɔ̃])
-переменная	la variable([la vaʁjabl])
-массив	le tableau([lə tablo])
-объект	l'objet([lɔbʒɛ], m.)
-класс	la classe([la klas])
-метод	la méthode([la metɔd])
-интерфейс	l'interface([lɛ̃tɛʁfas], f.)
-API	l'API([lapi], f.)
-база данных	la base de données([la baz də dɔne])
-SQL	SQL([ɛskyl])
-запрос	la requête([la ʁəkɛt])
-таблица	la table([la tabl])
-запись	l'enregistrement([lɑ̃ʁəʒistʁəmɑ̃], m.)
-поле	le champ([lə ʃɑ̃])
-ключ	la clé([la kle])
-индекс	l'index([lɛ̃dɛks], m.)
-связь	la relation([la ʁəlasjɔ̃])
-схема	le schéma([lə ʃema])
-модель	le modèle([lə mɔdɛl])
-архитектура	l'architecture([laʁʃitɛktyʁ], f.)
-фреймворк	le framework([lə fʁɛmwœʁk])
-библиотека	la bibliothèque([la bibliɔtɛk])
-зависимость	la dépendance([la depɑ̃dɑ̃s])
-пакет	le package([lə pakadʒ])
-модуль	le module([lə mɔdyl])
-компонент	le composant([lə kɔ̃pɔzɑ̃])
-плагин	le plugin([lə plœɡin])
-расширение	l'extension([lɛkstɑ̃sjɔ̃], f.)
-версия	la version([la vɛʁsjɔ̃])
-релиз	la release([la ʁilis])
-деплой	le déploiement([lə deplwamɑ̃])
-CI/CD	CI/CD([si aj si di])
-Git	Git([dʒit])
-GitHub	GitHub([dʒitœb])
-репозиторий	le dépôt([lə depo])
-ветка	la branche([la bʁɑ̃ʃ])
-коммит	le commit([lə kɔmit])
-мерж	le merge([lə mɛʁdʒ])
-пулл-реквест	la pull request([la pul ʁəkɛst])
-форк	le fork([lə fɔʁk])
-клон	le clone([lə klɔn])
-push	le push([lə puʃ])
-pull	le pull([lə pul])
-fetch	le fetch([lə fɛtʃ])
-rebase	le rebase([lə ʁəbas])
-cherry-pick	le cherry-pick([lə ʃɛʁipik])
-stash	le stash([lə staʃ])
-tag	le tag([lə taɡ])
-HEAD	HEAD([ɛd])
-master	la branche principale([la bʁɑ̃ʃ pʁɛ̃sipal])
-main	la branche principale([la bʁɑ̃ʃ pʁɛ̃sipal])
-develop	la branche de développement([la bʁɑ̃ʃ də devlɔpmɑ̃])
-feature	la branche de fonctionnalité([la bʁɑ̃ʃ də fɔ̃ksjɔnalite])
-hotfix	la branche de correction([la bʁɑ̃ʃ də kɔʁɛksjɔ̃])
-release	la branche de version([la bʁɑ̃ʃ də vɛʁsjɔ̃])
+компьютер	l'ordinateur (m) [lɔʁdinatœʁ]
+ноутбук	l'ordinateur portable (m) [lɔʁdinatœʁ pɔʁtabl]
+телефон	le téléphone [lə telefɔn]
+мобильный телефон	le téléphone portable [lə telefɔn pɔʁtabl]
+телевидение, телевизор	la télévision [la televizjɔ̃]
+радио	la radio [la ʁadjo]
+фотоаппарат	l'appareil photo (m) [lapaʁɛj fɔto]
+фотография	la photographie [la fɔtɔɡʁafi]
+интернет	internet [ɛ̃tɛʁnɛt]
+веб-сайт	le site web [lə sit wɛb]
+электронное письмо	l'e-mail (m) [limɛl]
+электронная почта (сервис)	la messagerie électronique [la mesaʒʁi elɛktʁɔnik]
+вложение в письмо	la pièce jointe [la pjɛs ʒwɛ̃t]
+адрес электронной почты	l'adresse mail (f) [ladʁɛs mɛl]
+сообщение	le message [lə mesaʒ]
+программа	le programme [lə pʁɔɡʁam]
+программное обеспечение, отдельная программа	le logiciel [lə lɔʒisjɛl]
+приложение	l'application (f) [laplikasjɔ̃]
+игра	le jeu [lə ʒø]
+видеоигра	le jeu vidéo [lə ʒø video]
+музыка	la musique [la myzik]
+проигрыватель, устройство чтения	le lecteur [lə lɛktœʁ]
+вставные наушники	les écouteurs (m pl.) [lezekutœʁ]
+динамик	le haut-parleur [lə opaʁlœʁ]
+микрофон	le microphone [lə mikʁɔfɔn]
+видеокамера	la caméra [la kameʁa]
+видео	la vidéo [la video]
+аудио	l'audio (m) [lodjo]
+файл	le fichier [lə fiʃje]
+папка	le dossier [lə dosje]
+сохранять файл	enregistrer un fichier [ɑ̃ʁəʒistʁe œ̃ fiʃje]
+скачивать	télécharger [teleʃaʁʒe]
+загружать файл на сервер	envoyer un fichier sur le serveur [ɑ̃vwaje œ̃ fiʃje syʁ lə sɛʁvœʁ]
+копировать и вставлять	copier-coller [kɔpje kɔle]
+экран	l'écran (m) [lekʁɑ̃]
+клавиатура	le clavier [lə klavje]
+мышь	la souris [la suʁi]
+принтер	l'imprimante (f) [lɛ̃pʁimɑ̃t]
+сканер	le scanner [lə skanɛʁ]
+блютуз	le Bluetooth [lə blutut]
+вай-фай	le Wi-Fi [lə wifi]
+аккумулятор	la batterie [la batʁi]
+зарядное устройство	le chargeur [lə ʃaʁʒœʁ]
+кабель	le câble [lə kabl]
+монитор	le moniteur [lə mɔnitœʁ]
+процессор	le processeur [lə pʁɔsesœʁ]
+оперативная память	la mémoire vive [la memwaʁ viv]
+жёсткий диск	le disque dur [lə disk dyʁ]
+твердотельный накопитель (SSD)	le disque SSD [lə disk ɛs ɛs de]
+видеокарта	la carte graphique [la kaʁt ɡʁafik]
+материнская плата	la carte mère [la kaʁt mɛʁ]
+блок питания	le bloc d'alimentation [lə blɔk dalimɑ̃tasjɔ̃]
+охлаждение	le refroidissement [lə ʁəfwadismɑ̃]
+вентилятор	le ventilateur [lə vɑ̃tilatœʁ]
+кулер	le refroidisseur [lə ʁəfwadisœʁ]
+корпус	le boîtier [lə bwatje]
+порт USB	le port USB [lə pɔʁ y ɛs be]
+кабель HDMI	le câble HDMI [lə kabl aʃ de ɛm i]
+разъём	la prise [la pʁiz]
+порт	le port [lə pɔʁ]
+джойстик	le joystick [lə dʒɔjstik]
+геймпад	la manette [la manɛt]
+веб-камера	la webcam [la wɛbkam]
+микрофон (сокращённо)	le micro [lə mikʁo]
+колонки, динамики	les haut-parleurs (m pl.) [le opaʁlœʁ]
+накладные или полноразмерные наушники	le casque [lə kask]
+гарнитура	le casque-micro [lə kaskmikʁo]
+роутер	le routeur [lə ʁutœʁ]
+модем	le modem [lə mɔdɛm]
+сетевая карта	la carte réseau [la kaʁt ʁezo]
+сеть	le réseau [lə ʁezo]
+подключение к интернету	la connexion Internet [la kɔnɛksjɔ̃ ɛ̃tɛʁnɛt]
+пароль	le mot de passe [lə mo də pas]
+учётная запись	le compte [lə kɔ̃t]
+войти в систему	se connecter [sə kɔnɛkte]
+выйти из системы	se déconnecter [sə dekɔnɛkte]
+браузер	le navigateur [lə naviɡatœʁ]
+вкладка браузера	l'onglet (m) [lɔ̃ɡlɛ]
+ссылка	le lien [lə ljɛ̃]
+снимок экрана	la capture d'écran [la kaptyʁ dekʁɑ̃]
+локальная сеть	le réseau local [lə ʁezo lɔkal]
+интернет-провайдер	le fournisseur d'accès à Internet [lə fuʁnisœʁ daksɛ a ɛ̃tɛʁnɛt]
+IP-адрес	l'adresse IP (f) [ladʁɛs i pe]
+домен	le domaine [lə dɔmɛn]
+хостинг	l'hébergement (m) [lebeʁʒəmɑ̃]
+сервер	le serveur [lə sɛʁvœʁ]
+облако (облачные сервисы)	le cloud [lə klawd]
+резервное копирование, резервная копия	la sauvegarde [la sovɡaʁd]
+восстановление	la restauration [la ʁɛstɔʁasjɔ̃]
+форматирование	le formatage [lə fɔʁmataʒ]
+установка	l'installation (f) [lɛ̃stalasjɔ̃]
+удаление	la suppression [la sypʁɛsjɔ̃]
+обновление	la mise à jour [la miz a ʒuʁ]
+патч	le correctif [lə kɔʁɛktif]
+баг	le bug [lə bœɡ]
+ошибка	l'erreur (f) [lɛʁœʁ]
+отладка	le débogage [lə debɔɡaʒ]
+тесты	les tests (m pl.) [le tɛst]
+разработка	le développement [lə devlɔpmɑ̃]
+код	le code [lə kɔd]
+программирование	la programmation [la pʁɔɡʁamasjɔ̃]
+алгоритм	l'algorithme (m) [lalɡɔʁitm]
+функция	la fonction [la fɔ̃ksjɔ̃]
+переменная	la variable [la vaʁjabl]
+массив	le tableau [lə tablo]
+объект	l'objet (m) [lɔbʒɛ]
+класс	la classe [la klas]
+метод	la méthode [la metɔd]
+интерфейс	l'interface (f) [lɛ̃tɛʁfas]
+программный интерфейс (API)	l'API (f) [la pe i]
+база данных	la base de données [la baz də dɔne]
+язык запросов SQL	le SQL [lə ɛs ky ɛl]
+запрос	la requête [la ʁəkɛt]
+таблица	la table [la tabl]
+запись	l'enregistrement (m) [lɑ̃ʁəʒistʁəmɑ̃]
+поле	le champ [lə ʃɑ̃]
+ключ	la clé [la kle]
+индекс	l'index (m) [lɛ̃dɛks]
+связь	la relation [la ʁəlasjɔ̃]
+схема	le schéma [lə ʃema]
+модель	le modèle [lə mɔdɛl]
+архитектура	l'architecture (f) [laʁʃitɛktyʁ]
+фреймворк	le framework [lə fʁɛmwœʁk]
+библиотека	la bibliothèque [la bibliɔtɛk]
+зависимость	la dépendance [la depɑ̃dɑ̃s]
+программный пакет	le paquet [lə pakɛ]
+модуль	le module [lə mɔdyl]
+компонент	le composant [lə kɔ̃pɔzɑ̃]
+плагин	le plugin [lə plœɡin]
+расширение	l'extension (f) [lɛkstɑ̃sjɔ̃]
+версия	la version [la vɛʁsjɔ̃]
+выпуск новой версии	la sortie d'une nouvelle version [la sɔʁti dyn nuvɛl vɛʁsjɔ̃]
+развёртывание (деплой)	le déploiement [lə deplwamɑ̃]
+непрерывная интеграция и доставка (CI/CD)	la CI/CD [la se i se de]
+Git	Git [ɡit]
+GitHub	GitHub [ɡitœb]
+репозиторий	le dépôt [lə depo]
+ветка	la branche [la bʁɑ̃ʃ]
+коммит	le commit [lə kɔmit]
+слияние веток	la fusion de branches [la fyzjɔ̃ də bʁɑ̃ʃ]
+запрос на слияние (пул-реквест)	la pull request [la pul ʁikwɛst]
+форк	le fork [lə fɔʁk]
+клон	le clone [lə klɔn]
+отправка коммитов в удалённый репозиторий (push)	le push [lə puʃ]
+получение и интеграция изменений (pull)	le pull [lə pul]
+получение изменений без слияния (fetch)	le fetch [lə fɛtʃ]
+перенос коммитов на другую базу (rebase)	le rebase [lə ʁibɛjz]
+применение выбранного коммита (cherry-pick)	le cherry-pick [lə ʃɛʁipik]
+временное сохранение изменений (stash)	le stash [lə staʃ]
+метка Git (тег)	le tag [lə taɡ]
+ссылка на текущую позицию в Git (HEAD)	HEAD [ɛd]
+основная ветка (например, main или master)	la branche principale [la bʁɑ̃ʃ pʁɛ̃sipal]
+ветка разработки	la branche de développement [la bʁɑ̃ʃ də devlɔpmɑ̃]
+ветка для новой функции	la branche de fonctionnalité [la bʁɑ̃ʃ də fɔ̃ksjɔnalite]
+ветка для срочного исправления	la branche de correctif urgent [la bʁɑ̃ʃ də kɔʁɛktif yʁʒɑ̃]
+ветка подготовки релиза	la branche de préparation de version [la bʁɑ̃ʃ də pʁepaʁasjɔ̃ də vɛʁsjɔ̃]
+Я покажу свой экран.	Je vais partager mon écran. [ʒə vɛ paʁtaʒe mɔ̃nekʁɑ̃]
+У тебя выключен микрофон.	Ton micro est coupé. [tɔ̃ mikʁo ɛ kupe]
+Мне удалось воспроизвести ошибку.	J'ai pu reproduire le bug. [ʒe py ʁəpʁɔdɥiʁ lə bœɡ]
+У меня всё работает локально.	Ça marche en local chez moi. [sa maʁʃ ɑ̃ lɔkal ʃe mwa]
+Можешь проверить мой код?	Tu peux relire mon code ? [ty pø ʁəliʁ mɔ̃ kɔd]

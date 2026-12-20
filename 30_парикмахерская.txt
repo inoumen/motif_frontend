@@ -1,45 +1,61 @@
-парикмахер	le coiffeur([lə kwafœʁ])
-парикмахерская	le salon de coiffure([lə salɔ̃ də kwafyʁ])
-стрижка	la coupe([la kup])
-волосы	les cheveux([le ʃəvø])
-длинные волосы	les cheveux longs([le ʃəvø lɔ̃])
-короткие волосы	les cheveux courts([le ʃəvø kuʁ])
-блондин	blond([blɔ̃])
-брюнет	brun([bʁœ̃])
-рыжий	roux([ʁu])
-седой	gris([ɡʁi])
-прямые волосы	les cheveux raides([le ʃəvø ʁɛd])
-волнистые волосы	les cheveux ondulés([le ʃəvø ɔ̃dyle])
-кудрявые волосы	les cheveux bouclés([le ʃəvø bukle])
-мыть	laver([lave])
-шампунь	le shampooing([lə ʃɑ̃pwɛ̃])
-красить	teindre([tɛ̃dʁ])
-краска	la teinture([la tɛ̃tyʁ])
-фен	le sèche-cheveux([lə sɛʃ ʃəvø])
-расчёска	le peigne([lə pɛɲ])
-ножницы	les ciseaux([le sizo])
-челка	la frange([la fʁɑ̃ʒ])
-борода	la barbe([la baʁb])
-брить	raser([ʁaze])
-записаться	prendre rendez-vous([pʁɑ̃dʁ ʁɑ̃devu])
-запись	le rendez-vous([lə ʁɑ̃devu])
-время	le créneau([lə kʁeno])
-завтра	demain([dəmɛ̃])
-сегодня	aujourd'hui([oʒuʁdɥi])
-сколько стоит	combien ça coûte([kɔ̃bjɛ̃ sa kut])
-цена	le prix([lə pʁi])
-платить	payer([peje])
-чаевые	le pourboire([lə puʁbwaʁ])
-коротко	court([kuʁ])
-длинно	long([lɔ̃])
-немного	un peu([œ̃ pø])
-каре	au carré([o kaʁe])
-модная	à la mode([a la mɔd])
-красивая	belle([bɛl])
-отлично	parfait([paʁfɛ])
-хорошо	bien([bjɛ̃])
-мне нравится	j'aime([ʒɛm])
-подходит	ça va([sa va])
-стричься	se faire couper([sə fɛʁ kupe])
-покраситься	se faire teindre([sə fɛʁ tɛ̃dʁ])
-клиент	le client([lə kliɑ̃])
+парикмахер	le coiffeur / la coiffeuse [lə kwafœʁ / la kwaføz]
+парикмахерская	le salon de coiffure [lə salɔ̃ də kwafyʁ]
+стрижка	la coupe [la kup]
+плавный переход длины, фейд	le dégradé [lə deɡʁade]
+пробор	la raie [la ʁɛ]
+кончики волос	les pointes (f pl.) [le pwɛ̃t]
+затылок у линии роста волос	la nuque [la nyk]
+волосы	les cheveux (m pl.) [le ʃəvø]
+длинные волосы	les cheveux longs (m pl.) [le ʃəvø lɔ̃]
+короткие волосы	les cheveux courts (m pl.) [le ʃəvø kuʁ]
+светловолосый, светловолосая	blond / blonde [blɔ̃ / blɔ̃d]
+темноволосый, темноволосая	brun / brune [bʁœ̃ / bʁyn]
+рыжий, рыжая	roux / rousse [ʁu / ʁus]
+седые волосы (с проседью)	les cheveux gris (m pl.) [le ʃəvø ɡʁi]
+прямые волосы	les cheveux raides (m pl.) [le ʃəvø ʁɛd]
+волнистые волосы	les cheveux ondulés (m pl.) [le ʃəvø ɔ̃dyle]
+кудрявые волосы	les cheveux bouclés (m pl.) [le ʃəvø bukle]
+мыть голову	se laver les cheveux [sə lave le ʃəvø]
+шампунь	le shampooing [lə ʃɑ̃pwɛ̃]
+красить волосы	teindre les cheveux [tɛ̃dʁ le ʃəvø]
+краска для волос	la teinture [la tɛ̃tyʁ]
+фен	le sèche-cheveux [lə sɛʃ ʃəvø]
+расчёска	le peigne [lə pɛɲ]
+ножницы	les ciseaux (m pl.) [le sizo]
+машинка для стрижки	la tondeuse [la tɔ̃døz]
+насадка для машинки	le sabot [lə sabo]
+чёлка	la frange [la fʁɑ̃ʒ]
+борода	la barbe [la baʁb]
+брить	raser [ʁaze]
+подровнять бороду	tailler la barbe [taje la baʁb]
+записаться	prendre rendez-vous [pʁɑ̃dʁ ʁɑ̃de vu]
+запись	le rendez-vous [lə ʁɑ̃de vu]
+промежуток времени для записи	le créneau [lə kʁeno]
+завтра	demain [dəmɛ̃]
+сегодня	aujourd'hui [oʒuʁdɥi]
+Сколько это стоит?	Combien ça coûte ? [kɔ̃bjɛ̃ sa kut]
+цена	le prix [lə pʁi]
+платить	payer [peje]
+чаевые	le pourboire [lə puʁbwaʁ]
+подстричь коротко	couper court [kupe kuʁ]
+оставить длину	garder la longueur [ɡaʁde la lɔ̃ɡœʁ]
+немного	un peu [œ̃ pø]
+стрижка каре	la coupe au carré [la kup o kaʁe]
+модный, модная	à la mode [a la mɔd]
+красивый, красивая	beau / belle [bo / bɛl]
+Отлично!	Parfait ! [paʁfɛ]
+хорошо	bien [bjɛ̃]
+Мне нравится.	Ça me plaît. [sa mə plɛ]
+Мне подходит.	Ça me convient. [sa mə kɔ̃vjɛ̃]
+подстричься у парикмахера	se faire couper les cheveux [sə fɛʁ kupe le ʃəvø]
+покрасить волосы в салоне	se faire teindre les cheveux [sə fɛʁ tɛ̃dʁ le ʃəvø]
+клиент, клиентка	le client / la cliente [lə klijɑ̃ / la klijɑ̃t]
+У вас есть свободное время сегодня?	Vous avez une place aujourd'hui ? [vuzave yn plas oʒuʁdɥi]
+Можно без записи?	C'est possible sans rendez-vous ? [sɛ pɔsibl sɑ̃ ʁɑ̃de vu]
+Только подровнять кончики, пожалуйста.	Juste les pointes, s'il vous plaît. [ʒyst le pwɛ̃t sil vu plɛ]
+Не слишком коротко, пожалуйста.	Pas trop court, s'il vous plaît. [pa tʁo kuʁ sil vu plɛ]
+Покороче по бокам.	Plus court sur les côtés. [ply kuʁ syʁ le kote]
+Сверху оставьте немного длины.	Gardez un peu de longueur sur le dessus. [ɡaʁde œ̃ pø də lɔ̃ɡœʁ syʁ lə dəsy]
+Машинкой или ножницами?	À la tondeuse ou aux ciseaux ? [a la tɔ̃døz u o sizo]
+Можно убрать два сантиметра?	Vous pouvez couper deux centimètres ? [vu puve kupe dø sɑ̃timɛtʁ]
+Покажите, пожалуйста, как сзади.	Vous pouvez me montrer derrière ? [vu puve mə mɔ̃tʁe dɛʁjɛʁ]

@@ -1,199 +1,76 @@
-чёрный	noir([nwaʁ])
-чёрная	noire([nwaʁ])
-чёрные	noirs([nwaʁ])
-белый	blanc([blɑ̃])
-белая	blanche([blɑ̃ʃ])
-белые	blancs([blɑ̃])
-красный	rouge([ʁuʒ])
-красная	rouge([ʁuʒ])
-красные	rouges([ʁuʒ])
-синий	bleu([blø])
-синяя	bleue([blø])
-синие	bleus([blø])
-зелёный	vert([vɛʁ])
-зелёная	verte([vɛʁt])
-зелёные	verts([vɛʁ])
-жёлтый	jaune([ʒon])
-жёлтая	jaune([ʒon])
-жёлтые	jaunes([ʒon])
-оранжевый	orange([ɔʁɑ̃ʒ])
-оранжевая	orange([ɔʁɑ̃ʒ])
-оранжевые	orange([ɔʁɑ̃ʒ])
-фиолетовый	violet([vjolɛ])
-фиолетовая	violette([vjolɛt])
-фиолетовые	violets([vjolɛ])
-розовый	rose([ʁoz])
-розовая	rose([ʁoz])
-розовые	roses([ʁoz])
-серый	gris([gʁi])
-серая	grise([gʁiz])
-серые	gris([gʁi])
-коричневый	marron([maʁɔ̃])
-коричневая	marron([maʁɔ̃])
-коричневые	marron([maʁɔ̃])
-бежевый	beige([bɛʒ])
-бежевая	beige([bɛʒ])
-бежевые	beiges([bɛʒ])
-лиловый	mauve([mov])
-лиловая	mauve([mov])
-лиловые	mauves([mov])
-голубой	bleu ciel([blø sjɛl])
-голубая	bleu ciel([blø sjɛl])
-голубые	bleu ciel([blø sjɛl])
-тёмно-синий	bleu marine([blø maʁin])
-тёмно-синяя	bleu marine([blø maʁin])
-тёмно-синие	bleu marine([blø maʁin])
-бирюзовый	turquoise([tyʁkwaz])
-бирюзовая	turquoise([tyʁkwaz])
-бирюзовые	turquoises([tyʁkwaz])
-бордовый	bordeaux([bɔʁdo])
-бордовая	bordeaux([bɔʁdo])
-бордовые	bordeaux([bɔʁdo])
-кремовый	crème([kʁɛm])
-кремовая	crème([kʁɛm])
-кремовые	crème([kʁɛm])
-золотой	doré([dɔʁe])
-золотая	dorée([dɔʁe])
-золотые	dorés([dɔʁe])
-серебряный	argenté([aʁʒɑ̃te])
-серебряная	argentée([aʁʒɑ̃te])
-серебряные	argentés([aʁʒɑ̃te])
-медный	cuivré([kɥivʁe])
-медная	cuivrée([kɥivʁe])
-медные	cuivrés([kɥivʁe])
-жемчужный	perlé([pɛʁle])
-жемчужная	perlée([pɛʁle])
-жемчужные	perlés([pɛʁle])
-перламутровый	nacré([nakʁe])
-перламутровая	nacrée([nakʁe])
-перламутровые	nacrés([nakʁe])
-бронзовый	bronze([bʁɔ̃z])
-бронзовая	bronze([bʁɔ̃z])
-бронзовые	bronze([bʁɔ̃z])
-металлический	métallique([metalik])
-металлическая	métallique([metalik])
-металлические	métalliques([metalik])
-прозрачный	transparent([tʁɑ̃spaʁɑ̃])
-прозрачная	transparente([tʁɑ̃spaʁɑ̃t])
-прозрачные	transparents([tʁɑ̃spaʁɑ̃])
-алый	écarlate([ekaʁlat])
-алая	écarlate([ekaʁlat])
-алые	écarlates([ekaʁlat])
-пурпурный	pourpre([puʁpʁ])
-пурпурная	pourpre([puʁpʁ])
-пурпурные	pourpres([puʁpʁ])
-рыжий	roux([ʁu])
-рыжая	rousse([ʁus])
-рыжие	roux([ʁu])
-каштановый	châtain([ʃatɛ̃])
-каштановая	châtaine([ʃatɛn])
-каштановые	châtains([ʃatɛ̃])
-коралловый	corail([kɔʁaj])
-коралловая	corail([kɔʁaj])
-коралловые	corail([kɔʁaj])
-сиреневый	lilas([lila])
-сиреневая	lilas([lila])
-сиреневые	lilas([lila])
-лавандовый	lavande([lavɑ̃d])
-лавандовая	lavande([lavɑ̃d])
-лавандовые	lavande([lavɑ̃d])
-горчичный	moutarde([mutaʁd])
-горчичная	moutarde([mutaʁd])
-горчичные	moutarde([mutaʁd])
-оливковый	olive([ɔliv])
-оливковая	olive([ɔliv])
-оливковые	olive([ɔliv])
-малиновый	framboise([fʁɑ̃bwaz])
-малиновая	framboise([fʁɑ̃bwaz])
-малиновые	framboise([fʁɑ̃bwaz])
-яркий	vif([vif])
-яркая	vive([viv])
-яркие	vifs([vif])
-светлый	clair([klɛʁ])
-светлая	claire([klɛʁ])
-светлые	clairs([klɛʁ])
-тёмный	sombre([sɔ̃bʁ])
-тёмная	sombre([sɔ̃bʁ])
-тёмные	sombres([sɔ̃bʁ])
-матовый	mat([mat])
-матовая	mate([mat])
-матовые	mats([mat])
-блестящий	brillant([bʁijɑ̃])
-блестящая	brillante([bʁijɑ̃t])
-блестящие	brillants([bʁijɑ̃])
-пастельный	pastel([pastɛl])
-пастельная	pastel([pastɛl])
-пастельные	pastel([pastɛl])
-светло-зелёный	vert clair([vɛʁ klɛʁ])
-светло-зелёная	vert clair([vɛʁ klɛʁ])
-светло-зелёные	vert clair([vɛʁ klɛʁ])
-тёмно-зелёный	vert foncé([vɛʁ fɔ̃se])
-тёмно-зелёная	vert foncé([vɛʁ fɔ̃se])
-тёмно-зелёные	vert foncé([vɛʁ fɔ̃se])
-светло-розовый	rose clair([ʁoz klɛʁ])
-светло-розовая	rose clair([ʁoz klɛʁ])
-светло-розовые	rose clair([ʁoz klɛʁ])
-тёмно-красный	rouge foncé([ʁuʒ fɔ̃se])
-тёмно-красная	rouge foncé([ʁuʒ fɔ̃se])
-тёмно-красные	rouge foncé([ʁuʒ fɔ̃se])
-цвет	la couleur([la kulœʁ])
-индиго	indigo([ɛ̃diɡo])
-индиго	indigo([ɛ̃diɡo])
-индиго	indigo([ɛ̃diɡo])
-хаки	kaki([kaki])
-хаки	kaki([kaki])
-хаки	kaki([kaki])
-фуксия	fuchsia([fyksia])
-фуксия	fuchsia([fyksia])
-фуксия	fuchsia([fyksia])
-магента	magenta([maʒɑ̃ta])
-магента	magenta([maʒɑ̃ta])
-магента	magenta([maʒɑ̃ta])
-терракотовый	terre cuite([tɛʁ kɥit])
-терракотовая	terre cuite([tɛʁ kɥit])
-терракотовые	terre cuite([tɛʁ kɥit])
-сливовый	prune([pʁyn])
-сливовая	prune([pʁyn])
-сливовые	prune([pʁyn])
-шампанский	champagne([ʃɑ̃paɲ])
-шампанская	champagne([ʃɑ̃paɲ])
-шампанские	champagne([ʃɑ̃paɲ])
-шоколадный	chocolat([ʃɔkɔla])
-шоколадная	chocolat([ʃɔkɔla])
-шоколадные	chocolat([ʃɔkɔla])
-изумрудный	émeraude([emʁod])
-изумрудная	émeraude([emʁod])
-изумрудные	émeraude([emʁod])
-баклажановый	aubergine([obɛʁʒin])
-баклажановая	aubergine([obɛʁʒin])
-баклажановые	aubergine([obɛʁʒin])
-абрикосовый	abricot([abʁiko])
-абрикосовая	abricot([abʁiko])
-абрикосовые	abricot([abʁiko])
-мятный	menthe([mɑ̃t])
-мятная	menthe([mɑ̃t])
-мятные	menthe([mɑ̃t])
-карминный	cramoisi([kʁamwazi])
-карминная	cramoisie([kʁamwazi])
-карминные	cramoisis([kʁamwazi])
-светло-синий	bleu clair([blø klɛʁ])
-светло-синяя	bleu clair([blø klɛʁ])
-светло-синие	bleu clair([blø klɛʁ])
-светло-голубой	bleu pale([blø pal])
-светло-голубая	bleu pale([blø pal])
-светло-голубые	bleu pale([blø pal])
-тёмно-серый	gris fonce([gʁi fɔ̃se])
-тёмно-серая	gris fonce([gʁi fɔ̃se])
-тёмно-серые	gris fonce([gʁi fɔ̃se])
-тёмно-коричневый	brun fonce([bʁœ̃ fɔ̃se])
-тёмно-коричневая	brun fonce([bʁœ̃ fɔ̃se])
-тёмно-коричневые	brun fonce([bʁœ̃ fɔ̃se])
-светло-жёлтый	jaune pale([ʒon pal])
-светло-жёлтая	jaune pale([ʒon pal])
-светло-жёлтые	jaune pale([ʒon pal])
-лаймовый	vert citron([vɛʁ sitʁɔ̃])
-лаймовая	vert citron([vɛʁ sitʁɔ̃])
-лаймовые	vert citron([vɛʁ sitʁɔ̃])
-лазурный	azur([azyʁ])
-лазурная	azur([azyʁ])
-лазурные	azur([azyʁ])
+чёрный, чёрная	noir / noire [nwaʁ]
+белый, белая	blanc / blanche [blɑ̃ / blɑ̃ʃ]
+красный, красная	rouge [ʁuʒ]
+синий, синяя	bleu / bleue [blø]
+зелёный, зелёная	vert / verte [vɛʁ / vɛʁt]
+жёлтый, жёлтая	jaune [ʒon]
+оранжевый, оранжевая	orange (inv.) [ɔʁɑ̃ʒ]
+фиолетовый, фиолетовая	violet / violette [vjolɛ / vjolɛt]
+розовый, розовая	rose [ʁoz]
+серый, серая	gris / grise [ɡʁi / ɡʁiz]
+коричневый, коричневая	marron (inv.) [maʁɔ̃]
+бежевый, бежевая	beige [bɛʒ]
+лиловый, лиловая	mauve [mov]
+небесно-голубой, небесно-голубая	bleu ciel (inv.) [blø sjɛl]
+тёмно-синий, тёмно-синяя	bleu marine (inv.) [blø maʁin]
+бирюзовый, бирюзовая	turquoise (inv.) [tyʁkwaz]
+бордовый, бордовая	bordeaux (inv.) [bɔʁdo]
+кремовый, кремовая	crème (inv.) [kʁɛm]
+золотистый, золотистая	doré / dorée [dɔʁe]
+серебристый, серебристая	argenté / argentée [aʁʒɑ̃te]
+медный, медная	cuivré / cuivrée [kɥivʁe]
+жемчужно-серый, жемчужно-серая	gris perle (inv.) [ɡʁi pɛʁl]
+перламутровый, перламутровая	nacré / nacrée [nakʁe]
+бронзовый, бронзовая	bronze (inv.) [bʁɔ̃z]
+металлический, металлическая	métallique [metalik]
+прозрачный, прозрачная	transparent / transparente [tʁɑ̃spaʁɑ̃ / tʁɑ̃spaʁɑ̃t]
+алый, алая	écarlate [ekaʁlat]
+пурпурный, пурпурная	pourpre [puʁpʁ]
+рыжий, рыжая	roux / rousse [ʁu / ʁus]
+каштановый, каштановая	châtain / châtaine [ʃatɛ̃ / ʃatɛn]
+коралловый, коралловая	corail (inv.) [kɔʁaj]
+сиреневый, сиреневая	lilas (inv.) [lila]
+лавандовый, лавандовая	lavande (inv.) [lavɑ̃d]
+горчичный, горчичная	moutarde (inv.) [mutaʁd]
+оливковый, оливковая	olive (inv.) [ɔliv]
+малиновый, малиновая	framboise (inv.) [fʁɑ̃bwaz]
+яркий, яркая	vif / vive [vif / viv]
+светлый, светлая	clair / claire [klɛʁ]
+тёмный, тёмная (мрачный тон)	sombre [sɔ̃bʁ]
+тёмный, тёмная (оттенок)	foncé / foncée [fɔ̃se]
+матовый, матовая	mat / mate [mat]
+блестящий, блестящая	brillant / brillante [bʁijɑ̃ / bʁijɑ̃t]
+пастельный, пастельная	pastel (inv.) [pastɛl]
+светло-зелёный, светло-зелёная	vert clair (inv.) [vɛʁ klɛʁ]
+тёмно-зелёный, тёмно-зелёная	vert foncé (inv.) [vɛʁ fɔ̃se]
+светло-розовый, светло-розовая	rose clair (inv.) [ʁoz klɛʁ]
+тёмно-красный, тёмно-красная	rouge foncé (inv.) [ʁuʒ fɔ̃se]
+цвет	la couleur [la kulœʁ]
+оттенок	la nuance [la nɥɑ̃s]
+Какого это цвета?	C'est de quelle couleur ? [sɛ də kɛl kulœʁ]
+индиго	indigo (inv.) [ɛ̃diɡo]
+хаки	kaki (inv.) [kaki]
+цвет фуксии	fuchsia (inv.) [fyksja]
+магента	magenta (inv.) [maʒɑ̃ta]
+терракотовый, терракотовая	terre cuite (inv.) [tɛʁ kɥit]
+сливовый, сливовая	prune (inv.) [pʁyn]
+цвета шампанского	champagne (inv.) [ʃɑ̃paɲ]
+шоколадный, шоколадная	chocolat (inv.) [ʃɔkɔla]
+изумрудный, изумрудная	émeraude (inv.) [emʁod]
+баклажановый, баклажановая	aubergine (inv.) [obɛʁʒin]
+абрикосовый, абрикосовая	abricot (inv.) [abʁiko]
+мятный, мятная	menthe (inv.) [mɑ̃t]
+багровый, багровая	cramoisi / cramoisie [kʁamwazi]
+карминный, карминная	carmin (inv.) [kaʁmɛ̃]
+светло-синий, светло-синяя	bleu clair (inv.) [blø klɛʁ]
+бледно-голубой, бледно-голубая	bleu pâle (inv.) [blø pal]
+тёмно-серый, тёмно-серая	gris foncé (inv.) [ɡʁi fɔ̃se]
+тёмно-коричневый, тёмно-коричневая	brun foncé (inv.) [bʁœ̃ fɔ̃se]
+бледно-жёлтый, бледно-жёлтая	jaune pâle (inv.) [ʒon pal]
+лаймовый, лаймовая	vert citron (inv.) [vɛʁ sitʁɔ̃]
+лазурный, лазурная	azur (inv.) [azyʁ]
+белые рубашки	des chemises blanches [de ʃəmiz blɑ̃ʃ]
+зелёные юбки	des jupes vertes [de ʒyp vɛʁt]
+коричневые туфли	des chaussures marron [de ʃosyʁ maʁɔ̃]
+оранжевые платья	des robes orange [de ʁɔb ɔʁɑ̃ʒ]
+светло-синие брюки	des pantalons bleu clair [de pɑ̃talɔ̃ blø klɛʁ]

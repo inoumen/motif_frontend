@@ -1,45 +1,73 @@
-спорт	le sport([lə spɔʁ])
-игра	le jeu([lə ʒø])
-играть	jouer([ʒwe])
-игрок	le joueur([lə ʒwœʁ])
-футбол	le football([lə futbol])
-баскетбол	le basketball([lə basketbɔl])
-теннис	le tennis([lə tenis])
-плавание	la natation([la natasjɔ̃])
-бег	la course([la kuʁs])
-велоспорт	le cyclisme([lə siklism])
-лыжи	le ski([lə ski])
-коньки	le patinage([lə patinaʒ])
-бокс	la boxe([la bɔks])
-борьба	la lutte([la lyt])
-гимнастика	la gymnastique([la ʒimnastik])
-музыка	la musique([la myzik])
-музыкальная группа	le groupe de musique([lə gʁup də myzik])
-песня	la chanson([la ʃɑ̃sɔ̃])
-петь	chanter([ʃɑ̃te])
-танцевать	danser([dɑ̃se])
-танец	la danse([la dɑ̃s])
-концерт	le concert([lə kɔ̃sɛʁ])
-театр	le théâtre([lə teatʁ])
-фильм	le film([lə film])
-кино	le cinéma([lə sinema])
-телевидение	la télévision([la televizjɔ̃])
-радио	la radio([la ʁadjo])
-книга	le livre([lə livʁ])
-чтение	la lecture([la lɛktyʁ])
-рисование	le dessin([lə desɛ̃])
-фотография	la photographie([la fɔtɔgʁafi])
-камера	l'appareil photo([lapaʁɛj fɔto], m.)
-парк	le parc([lə paʁk])
-сад	le jardin([lə ʒaʁdɛ̃])
-отпуск	les vacances([le vakɑ̃s])
-путешествие	le voyage([lə vwajaʒ])
-волейбол	le volley-ball([lə vɔlɛbɔl])
-хоккей	le hockey([lə ɔkɛ])
-гольф	le golf([lə gɔlf])
-бадминтон	le badminton([lə badmintɔ̃])
-бег трусцой	le jogging([lə dʒɔɡiŋ])
-йога	le yoga([lə jɔɡa])
-пилатес	le pilates([lə pilatɛs])
-аэробика	l'aérobic([laeʁɔbik], f.)
-отпуск	les vacances([le vakɑ̃s])
+спорт	le sport [lə spɔʁ]
+заниматься спортом	faire du sport [fɛʁ dy spɔʁ]
+досуг, увлечения	les loisirs (m pl.) [le lwaziʁ]
+игра	le jeu [lə ʒø]
+игры	les jeux (m pl.) [le ʒø]
+настольная игра	le jeu de société [lə ʒø də sɔsjete]
+настольные игры	les jeux de société (m pl.) [le ʒø də sɔsjete]
+партия (в игре)	la partie [la paʁti]
+правила игры	les règles du jeu (f pl.) [le ʁɛɡl dy ʒø]
+бросать кости	lancer les dés [lɑ̃se le de]
+тянуть карту	piocher une carte [pjɔʃe yn kaʁt]
+Твой ход!	C'est à toi de jouer ! [sɛt a twa də ʒwe]
+Сыграем партию?	On fait une partie ? [ɔ̃ fɛ yn paʁti]
+играть	jouer [ʒwe]
+играть в шахматы	jouer aux échecs [ʒwe ozɛʃɛk]
+играть в карты	jouer aux cartes [ʒwe o kaʁt]
+играть на гитаре	jouer de la guitare [ʒwe də la ɡitaʁ]
+игрок	le joueur / la joueuse [lə ʒwœʁ / la ʒwøz]
+футбол	le football [lə futbol]
+играть в футбол	jouer au foot [ʒwe o fut]
+баскетбол	le basket-ball [lə baskɛtbɔl]
+теннис	le tennis [lə tenis]
+плавание	la natation [la natasjɔ̃]
+бег как вид спорта	la course à pied [la kuʁs a pje]
+велоспорт	le cyclisme [lə siklism]
+лыжный спорт	le ski [lə ski]
+катание на коньках	le patinage [lə patinaʒ]
+бокс	la boxe [la bɔks]
+борьба	la lutte [la lyt]
+гимнастика	la gymnastique [la ʒimnastik]
+тренировка	l'entraînement (m) [lɑ̃tʁɛnmɑ̃]
+тренироваться	s'entraîner [sɑ̃tʁene]
+спортзал	la salle de sport [la sal də spɔʁ]
+бассейн	la piscine [la pisin]
+стадион	le stade [lə stad]
+матч	le match [lə matʃ]
+соревнование	la compétition [la kɔ̃petisjɔ̃]
+победить, выиграть	gagner [ɡaɲe]
+проиграть	perdre [pɛʁdʁ]
+ничья	le match nul [lə matʃ nyl]
+пеший поход	la randonnée [la ʁɑ̃dɔne]
+музыка	la musique [la myzik]
+музыкальная группа	le groupe de musique [lə ɡʁup də myzik]
+песня	la chanson [la ʃɑ̃sɔ̃]
+петь	chanter [ʃɑ̃te]
+танцевать	danser [dɑ̃se]
+танец	la danse [la dɑ̃s]
+концерт	le concert [lə kɔ̃sɛʁ]
+театр	le théâtre [lə teatʁ]
+фильм	le film [lə film]
+кино	le cinéma [lə sinema]
+идти в кино	aller au cinéma [ale o sinema]
+сеанс	la séance [la seɑ̃s]
+сериал	la série [la seʁi]
+телевидение	la télévision [la televizjɔ̃]
+радио	la radio [la ʁadjo]
+книга	le livre [lə livʁ]
+чтение	la lecture [la lɛktyʁ]
+рисование	le dessin [lə desɛ̃]
+фотография	la photographie [la fɔtɔɡʁafi]
+фотоаппарат	l'appareil photo (m) [lapaʁɛj fɔto]
+парк	le parc [lə paʁk]
+сад	le jardin [lə ʒaʁdɛ̃]
+отпуск, каникулы	les vacances (f pl.) [le vakɑ̃s]
+путешествие	le voyage [lə vwajaʒ]
+волейбол	le volley-ball [lə vɔlɛbɔl]
+хоккей	le hockey [lə ɔkɛ]
+гольф	le golf [lə ɡɔlf]
+бадминтон	le badminton [lə badmintɔn]
+бег трусцой	le jogging [lə dʒɔɡiŋ]
+йога	le yoga [lə jɔɡa]
+пилатес	le Pilates [lə pilatɛs]
+аэробика	l'aérobic (m) [laeʁɔbik]

@@ -1,62 +1,89 @@
-город	la ville([la vil])
-городок	la petite ville([la pətit vil])
-страна	le pays([lə pɛ.i])
-мир	le monde([lə mɔ̃d])
-улица	la rue([la ʁy])
-дорога	la route([la ʁut])
-площадь	la place([la plas])
-парк	le parc([lə paʁk])
-сад	le jardin([lə ʒaʁdɛ̃])
-лес	la forêt([la fɔʁɛ])
-гора	la montagne([la mɔ̃taɲ])
-река	la rivière([la ʁivjɛʁ])
-озеро	le lac([lə lak])
-море	la mer([la mɛʁ])
-пляж	la plage([la plaʒ])
-отель	l'hôtel([lɔtɛl], m.)
-ресторан	le restaurant([lə ʁɛstɔʁɑ̃])
-кафе	le café([lə kafe])
-бар	le bar([lə baʁ])
-магазин	le magasin([lə magazɛ̃])
-рынок	le marché([lə maʁʃe])
-банк	la banque([la bɑ̃k])
-почта	la poste([la pɔst])
-полиция	la police([la pɔlis])
-больница	l'hôpital([lɔpital])
-школа	l'école([lekɔl], f.)
-университет	l'université([lynivɛʁsite], f.)
-библиотека	la bibliothèque([la bibliɔtɛk])
-музей	le musée([lə myze])
-театр	le théâtre([lə teatʁ])
-кино	le cinéma([lə sinema])
-церковь	l'église([legliz])
-стадион	le stade([lə stad])
-аэропорт	l'aéroport([laeʁɔpɔʁ], m.)
-станция	la gare([la gaʁ])
-остановка	l'arrêt([laʁɛ], m.)
-мост	le pont([lə pɔ̃])
-туннель	le tunnel([lə tynɛl])
-столица	la capitale([la kapital])
-провинция	la province([la pʁɔvɛ̃s])
-регион	la région([la ʁeʒjɔ̃])
-район	le quartier([lə kaʁtje])
-центр	le centre([lə sɑ̃tʁ])
-периферия	la périphérie([la peʁifeʁi])
-пригород	la banlieue([la bɑ̃ljø])
-деревня	le village([lə vilaʒ])
-посёлок	le hameau([lə amo])
-хутор	la ferme isolée([la fɛʁm izɔle])
-остров	l'île([lil], f.)
-полуостров	la péninsule([la penisyl])
-континент	le continent([lə kɔ̃tinɑ̃])
-граница	la frontière([la fʁɔ̃tjɛʁ])
-таможня	la douane([la dwan])
-порт	le port([lə pɔʁ])
-гавань	le havre([lə avʁ])
-бухта	la baie([la bɛ])
-залив	le golfe([lə gɔlf])
-пролив	le détroit([lə detʁwa])
-мыс	le cap([lə kap])
-скала	la falaise([la falɛz])
-пещера	la grotte([la gʁɔt])
-водопад	la cascade([la kaskad])
+город	la ville [la vil]
+центр города	le centre-ville [lə sɑ̃tʁə vil]
+мэрия	la mairie [la mɛʁi]
+здание мэрии, ратуша	l'hôtel de ville (m) [lotɛl də vil]
+префектура	la préfecture [la pʁefɛktyʁ]
+городок	la petite ville [la pətit vil]
+страна	le pays [lə pɛ.i]
+мир (планета, общество)	le monde [lə mɔ̃d]
+улица	la rue [la ʁy]
+проспект	l'avenue (f) [lavny]
+бульвар	le boulevard [lə bulvaʁ]
+переулок	la ruelle [la ʁɥɛl]
+тротуар	le trottoir [lə tʁɔtwaʁ]
+перекрёсток	le carrefour [lə kaʁfuʁ]
+пешеходный переход	le passage piéton [lə pasaʒ pjetɔ̃]
+светофор	le feu tricolore [lə fø tʁikɔlɔʁ]
+парковка	le parking [lə paʁkiŋ]
+дорога	la route [la ʁut]
+площадь	la place [la plas]
+парк	le parc [lə paʁk]
+сад	le jardin [lə ʒaʁdɛ̃]
+лес	la forêt [la fɔʁɛ]
+гора	la montagne [la mɔ̃taɲ]
+река	la rivière [la ʁivjɛʁ]
+река, впадающая в море или океан	le fleuve [lə flœv]
+озеро	le lac [lə lak]
+море	la mer [la mɛʁ]
+пляж	la plage [la plaʒ]
+отель	l'hôtel (m) [lotɛl]
+ресторан	le restaurant [lə ʁɛstɔʁɑ̃]
+кафе	le café [lə kafe]
+бар	le bar [lə baʁ]
+магазин	le magasin [lə maɡazɛ̃]
+супермаркет	le supermarché [lə sypɛʁmaʁʃe]
+торговый центр	le centre commercial [lə sɑ̃tʁ kɔmɛʁsjal]
+булочная	la boulangerie [la bulɑ̃ʒʁi]
+продуктовая лавка	l'épicerie (f) [lepisʁi]
+книжный магазин	la librairie [la libʁɛʁi]
+рынок	le marché [lə maʁʃe]
+банк	la banque [la bɑ̃k]
+банкомат	le distributeur de billets [lə distʁibytœʁ də bijɛ]
+почтовое отделение	le bureau de poste [lə byʁo də pɔst]
+полицейский участок	le commissariat [lə kɔmisaʁja]
+больница	l'hôpital (m) [lɔpital]
+аптека	la pharmacie [la faʁmasi]
+школа	l'école (f) [lekɔl]
+университет	l'université (f) [lynivɛʁsite]
+библиотека	la bibliothèque [la bibliɔtɛk]
+музей	le musée [lə myze]
+театр	le théâtre [lə teatʁ]
+кинотеатр	le cinéma [lə sinema]
+церковь	l'église (f) [leɡliz]
+стадион	le stade [lə stad]
+аэропорт	l'aéroport (m) [laeʁɔpɔʁ]
+вокзал, железнодорожная станция	la gare [la ɡaʁ]
+остановка транспорта	l'arrêt (m) [laʁɛ]
+мост	le pont [lə pɔ̃]
+туннель	le tunnel [lə tynɛl]
+столица	la capitale [la kapital]
+провинция	la province [la pʁɔvɛ̃s]
+регион	la région [la ʁeʒjɔ̃]
+район	le quartier [lə kaʁtje]
+центр (середина)	le centre [lə sɑ̃tʁ]
+периферия	la périphérie [la peʁifeʁi]
+пригород	la banlieue [la bɑ̃ljø]
+деревня	le village [lə vilaʒ]
+небольшая деревушка	le hameau [lə amo]
+хутор	la ferme isolée [la fɛʁm izɔle]
+остров	l'île (f) [lil]
+полуостров	la péninsule [la penɛ̃syl]
+континент	le continent [lə kɔ̃tinɑ̃]
+граница	la frontière [la fʁɔ̃tjɛʁ]
+таможня	la douane [la dwan]
+порт	le port [lə pɔʁ]
+гавань	le havre [lə avʁ]
+бухта	la baie [la bɛ]
+залив	le golfe [lə ɡɔlf]
+пролив	le détroit [lə detʁwa]
+мыс	le cap [lə kap]
+утёс, отвесная скала	la falaise [la falɛz]
+пещера	la grotte [la ɡʁɔt]
+водопад	la cascade [la kaskad]
+Как пройти к вокзалу?	Comment aller à la gare ? [kɔmɑ̃ ale a la ɡaʁ]
+Это далеко отсюда?	C'est loin d'ici ? [sɛ lwɛ̃ disi]
+Идите прямо.	Allez tout droit. [ale tu dʁwa]
+Поверните налево.	Tournez à gauche. [tuʁne a ɡoʃ]
+Поверните направо.	Tournez à droite. [tuʁne a dʁwat]
+напротив мэрии	en face de la mairie [ɑ̃ fas də la mɛʁi]
+рядом с рынком	à côté du marché [a kote dy maʁʃe]

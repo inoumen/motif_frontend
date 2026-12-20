@@ -1,53 +1,81 @@
-велосипед	le vélo([lə velo])
-велосипедист	le cycliste([lə siklist])
-велосипедистка	la cycliste([la siklist])
-велоспорт	le cyclisme([lə siklism])
-шоссейный велосипед	le vélo de route([lə velo də ʁut])
-горный велосипед	le VTT([lə vete])
-горный велосипед	le vélo tout-terrain([lə velo tutɛʁɛ̃])
-BMX	le BMX([lə beɛmɛks])
-трековый велосипед	le vélo de piste([lə velo də pist])
-туристический велосипед	le vélo de tourisme([lə velo də tuʁism])
-электровелосипед	le vélo électrique([lə velo elektʁik])
-рама	le cadre([lə kadʁ])
-вилка	la fourche([la fuʁʃ])
-руль	le guidon([lə ɡidɔ̃])
-седло	la selle([la sɛl])
-педали	les pédales([le pedal])
-цепь	la chaîne([la ʃɛn])
-звёздочка	le pignon([lə piɲɔ̃])
-кассета	la cassette([la kasɛt])
-переключатель	le dérailleur([lə deʁajœʁ])
-тормоз	le frein([lə fʁɛ̃])
-тормозной рычаг	la poignée de frein([la pwaɲe də fʁɛ̃])
-колесо	la roue([la ʁu])
-шина	le pneu([lə pnø])
-камера	la chambre à air([la ʃɑ̃bʁ a ɛʁ])
-спицы	les rayons([le ʁɛjɔ̃])
-обод	la jante([la ʒɑ̃t])
-втулка	le moyeu([lə mwajø])
-подшипник	le roulement([lə ʁulmɑ̃])
-передняя втулка	le moyeu avant([lə mwajø avɑ̃])
-задняя втулка	le moyeu arrière([lə mwajø aʁjɛʁ])
-каретка	le pédalier([lə pedalje])
-шатуны	les manivelles([le manivɛl])
-система	le plateau([lə plato])
-натяжитель цепи	le tendeur de chaîne([lə tɑ̃dœʁ də ʃɛn])
-рубашка	la gaine([la ɡɛn])
-трос	le câble([lə kabl])
-рубашка троса	la gaine de câble([la ɡɛn də kabl])
-грипсы	les poignées([le pwaɲe])
-грипсы	les grips([le ɡʁip])
-вынос руля	la potence([la pɔtɑ̃s])
-подседельный штырь	la tige de selle([la tiʒ də sɛl])
-подседельный зажим	le collier de selle([lə kɔlje də sɛl])
-контактные педали	les pédales automatiques([le pedal otomatik])
-шипы	les cales([le kal])
-велотуфли	les chaussures de vélo([le ʃosyʁ də velo])
-шлем	le casque([lə kask])
-очки	les lunettes([le lynɛt])
-перчатки	les gants([le ɡɑ̃])
-велоформа	le maillot([lə majo])
-велошорты	le cuissard([lə kɥisaʁ])
-велоштаны	le cuissard long([lə kɥisaʁ lɔ̃])
-велофутболка	le maillot([lə majo])
+велосипед	le vélo [lə velo]
+велосипедист, велосипедистка	le cycliste / la cycliste [lə siklist / la siklist]
+велоспорт	le cyclisme [lə siklism]
+шоссейный велосипед	le vélo de route [lə velo də ʁut]
+горный велосипед	le VTT / le vélo tout-terrain [lə ve te te / lə velo tu tɛʁɛ̃]
+велосипед BMX	le BMX [lə be ɛm iks]
+трековый велосипед	le vélo de piste [lə velo də pist]
+туристический велосипед	le vélo de tourisme [lə velo də tuʁism]
+электровелосипед	le vélo électrique [lə velo elektʁik]
+велосипед с электроподдержкой	le vélo à assistance électrique [lə velo a asistɑ̃s elɛktʁik]
+гравийный велосипед	le vélo gravel [lə velo ɡʁavɛl]
+рама	le cadre [lə kadʁ]
+вилка	la fourche [la fuʁʃ]
+руль	le guidon [lə ɡidɔ̃]
+седло	la selle [la sɛl]
+педали	les pédales (f pl.) [le pedal]
+цепь	la chaîne [la ʃɛn]
+задняя звезда	le pignon [lə piɲɔ̃]
+кассета	la cassette [la kasɛt]
+переключатель передач	le dérailleur [lə deʁajœʁ]
+тормоз	le frein [lə fʁɛ̃]
+дисковый тормоз	le frein à disque [lə fʁɛ̃ a disk]
+колодки дискового тормоза	les plaquettes de frein (f pl.) [le plakɛt də fʁɛ̃]
+тормозная ручка	le levier de frein [lə ləvje də fʁɛ̃]
+колесо	la roue [la ʁu]
+покрышка, шина	le pneu [lə pnø]
+велосипедная камера	la chambre à air [la ʃɑ̃bʁ a ɛʁ]
+спицы	les rayons (m pl.) [le ʁɛjɔ̃]
+обод	la jante [la ʒɑ̃t]
+втулка	le moyeu [lə mwajø]
+подшипник	le roulement [lə ʁulmɑ̃]
+передняя втулка	le moyeu avant [lə mwajø avɑ̃]
+задняя втулка	le moyeu arrière [lə mwajø aʁjɛʁ]
+каретка	le boîtier de pédalier [lə bwatje də pedalje]
+система шатунов с передними звёздами	le pédalier [lə pedalje]
+шатуны	les manivelles (f pl.) [le manivɛl]
+передняя звезда	le plateau [lə plato]
+натяжитель цепи	le tendeur de chaîne [lə tɑ̃dœʁ də ʃɛn]
+тросик	le câble [lə kabl]
+рубашка троса	la gaine de câble [la ɡɛn də kabl]
+грипсы, рукоятки руля	les poignées (f pl.) / les grips (m pl.) [le pwaɲe / le ɡʁip]
+вынос руля	la potence [la pɔtɑ̃s]
+подседельный штырь	la tige de selle [la tiʒ də sɛl]
+подседельный зажим	le collier de selle [lə kɔlje də sɛl]
+контактные педали	les pédales automatiques (f pl.) [le pedal otomatik]
+шипы для контактных педалей	les cales (f pl.) [le kal]
+велотуфли	les chaussures de vélo (f pl.) [le ʃosyʁ də velo]
+шлем	le casque [lə kask]
+очки	les lunettes (f pl.) [le lynɛt]
+перчатки	les gants (m pl.) [le ɡɑ̃]
+велоформа (комплект)	la tenue de cyclisme [la təny də siklism]
+велошорты	le cuissard [lə kɥisaʁ]
+велоштаны	le cuissard long [lə kɥisaʁ lɔ̃]
+веломайка, джерси	le maillot [lə majo]
+велосипедный насос	la pompe à vélo [la pɔ̃p a velo]
+заплатка для камеры	la rustine [la ʁystin]
+монтажная лопатка для покрышки	le démonte-pneu [lə demɔ̃t pnø]
+велозамок	l'antivol (m) [lɑ̃tivɔl]
+велофляга	le bidon [lə bidɔ̃]
+флягодержатель	le porte-bidon [lə pɔʁt bidɔ̃]
+велосипедная дорожка	la piste cyclable [la pist siklabl]
+велополоса на проезжей части	la bande cyclable [la bɑ̃d siklabl]
+велопрогулка	la balade à vélo [la balad a velo]
+групповая велопоездка	la sortie en groupe [la sɔʁti ɑ̃ ɡʁup]
+маршрут (трасса)	le parcours [lə paʁkuʁ]
+суммарный набор высоты	le dénivelé positif [lə denivle pozitif]
+подъём в гору	la montée [la mɔ̃te]
+спуск	la descente [la desɑ̃t]
+встречный ветер	le vent de face [lə vɑ̃ də fas]
+попутный ветер	le vent de dos [lə vɑ̃ də do]
+крутить педали	pédaler [pedale]
+переключать передачи	changer de vitesse [ʃɑ̃ʒe də vitɛs]
+тормозить	freiner [fʁene]
+накачать шины	gonfler les pneus [ɡɔ̃fle le pnø]
+смазать цепь	lubrifier la chaîne [lybʁifje la ʃɛn]
+прокол шины	la crevaison [la kʁəvɛzɔ̃]
+У меня прокол.	J'ai crevé. [ʒe kʁəve]
+У меня слетела цепь.	J'ai déraillé. [ʒe deʁaje]
+У меня скрипят тормоза.	Mes freins grincent. [me fʁɛ̃ ɡʁɛ̃s]
+Можно одолжить насос?	Je peux emprunter une pompe ? [ʒə pø ɑ̃pʁœ̃te yn pɔ̃p]
+Едем по одному друг за другом.	On roule en file indienne. [ɔ̃ ʁul ɑ̃ fil ɛ̃djɛn]

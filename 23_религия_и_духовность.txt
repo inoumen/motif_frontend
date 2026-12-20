@@ -1,36 +1,64 @@
-религия	la religion([la ʁəliʒjɔ̃])
-вера	la foi([la fwa])
-Бог	Dieu([djø])
-Иисус	Jésus([ʒezy])
-Христос	le Christ([lə kʁist])
-Мария	Marie([maʁi])
-священник	le prêtre([lə pʁɛtʁ])
-пастор	le pasteur([lə pastœʁ])
-священник	le curé([lə kyʁe])
-монастырь	le monastère([lə mɔnastɛʁ])
-монах	le moine([lə mwan])
-монахиня	la religieuse([la ʁəliʒjøz])
-церковь	l'église([legliz], f.)
-собор	la cathédrale([la katedʁal])
-часовня	la chapelle([la ʃapɛl])
-алтарь	l'autel([lotɛl], m.)
-икона	l'icône([likɔn], f.)
-крест	la croix([la kʁwa])
-молитва	la prière([la pʁijɛʁ])
-молиться	prier([pʁije])
-месса	la messe([la mɛs])
-служба	le service([lə sɛʁvis])
-праздник	la fête([la fɛt])
-Рождество	Noël([nɔɛl])
-Пасха	Pâques([pak])
-крещение	le baptême([lə batɛm])
-венчание	le mariage([lə maʁjaʒ])
-похороны	les funérailles([le fyneʁaj])
-душа	l'âme([lam], f.)
-дух	le esprit([lə ɛspʁi])
-грех	le péché([lə peʃe])
-спасение	le salut([lə saly])
-рай	le paradis([lə paʁadi])
-ад	l'enfer([lɑ̃fɛʁ], m.)
-ангел	l'ange([lɑ̃ʒ], m.)
-дьявол	le diable([lə djabl])
+религия	la religion [la ʁəliʒjɔ̃]
+духовность	la spiritualité [la spiʁitɥalite]
+вера	la foi [la fwa]
+верить в Бога	croire en Dieu [kʁwaʁ ɑ̃ djø]
+верующий, верующая	un croyant / une croyante [œ̃ kʁwajɑ̃ / yn kʁwajɑ̃t]
+неверующий, неверующая	un non-croyant / une non-croyante [œ̃ nɔ̃ kʁwajɑ̃ / yn nɔ̃ kʁwajɑ̃t]
+атеист, атеистка	un athée / une athée [œ̃nate / yn ate]
+светский характер государства, принцип светскости	la laïcité [la laisite]
+христианство	le christianisme [lə kʁistjanism]
+католицизм	le catholicisme [lə katɔlisism]
+православие (христианство)	l'orthodoxie chrétienne (f) [lɔʁtɔdɔksi kʁetjɛn]
+протестантизм	le protestantisme [lə pʁɔtɛstɑ̃tism]
+ислам	l'islam (m) [lislam]
+иудаизм	le judaïsme [lə ʒydaism]
+буддизм	le bouddhisme [lə budism]
+индуизм	l'hindouisme (m) [lɛ̃duism]
+Бог	Dieu [djø]
+Иисус	Jésus [ʒezy]
+Христос	le Christ [lə kʁist]
+Мария (имя)	Marie [maʁi]
+Дева Мария	la Vierge Marie [la vjɛʁʒ maʁi]
+священник	le prêtre [lə pʁɛtʁ]
+пастор	le pasteur [lə pastœʁ]
+католический приходской священник	le curé [lə kyʁe]
+приход	la paroisse [la paʁwas]
+имам	l'imam (m) [limam]
+раввин	le rabbin [lə ʁabɛ̃]
+монастырь	le monastère [lə mɔnastɛʁ]
+монах	le moine [lə mwan]
+монахиня	la religieuse [la ʁəliʒjøz]
+церковь (здание)	l'église (f) [leɡliz]
+мечеть	la mosquée [la mɔske]
+синагога	la synagogue [la sinaɡɔɡ]
+храм	le temple [lə tɑ̃pl]
+собор	la cathédrale [la katedʁal]
+часовня	la chapelle [la ʃapɛl]
+алтарь	l'autel (m) [lotɛl]
+икона	l'icône (f) [likɔn]
+крест	la croix [la kʁwa]
+Библия	la Bible [la bibl]
+Коран	le Coran [lə kɔʁɑ̃]
+Тора	la Torah [la tɔʁa]
+молитва	la prière [la pʁijɛʁ]
+молиться	prier [pʁije]
+медитация	la méditation [la meditasjɔ̃]
+медитировать	méditer [medite]
+месса	la messe [la mɛs]
+богослужение	l'office religieux (m) [lɔfis ʁəliʒjø]
+религиозный праздник	la fête religieuse [la fɛt ʁəliʒøz]
+Рождество	Noël [nɔɛl]
+Пасха	Pâques [pak]
+Рамадан	le ramadan [lə ʁamadan]
+пост (воздержание от пищи)	le jeûne [lə ʒøn]
+крещение	le baptême [lə batɛm]
+венчание, церковный брак	le mariage religieux [lə maʁjaʒ ʁəliʒjø]
+похороны	les funérailles (f pl.) [le fyneʁaj]
+душа	l'âme (f) [lam]
+дух	l'esprit (m) [lɛspʁi]
+грех	le péché [lə peʃe]
+спасение души	le salut [lə saly]
+рай	le paradis [lə paʁadi]
+ад	l'enfer (m) [lɑ̃fɛʁ]
+ангел	l'ange (m) [lɑ̃ʒ]
+дьявол	le diable [lə djabl]

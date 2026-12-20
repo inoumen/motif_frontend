@@ -1,108 +1,79 @@
-работа	le travail([lə tʁavaj])
-работать	travailler([tʁavaje])
-профессия	la profession([la pʁɔfesjɔ̃])
-профессионал	le professionnel([lə pʁɔfesjɔnɛl])
-менеджер	le directeur([lə diʁɛktœʁ])
-менеджер	la directrice([la diʁɛktʁis])
-директор	le directeur([lə diʁɛktœʁ])
-директор	la directrice([la diʁɛktʁis])
-секретарь	le secrétaire([lə səkʁetɛʁ])
-секретарь	la secrétaire([la səkʁetɛʁ])
-доктор	le médecin([lə medsɛ̃])
-врач	le médecin([lə medsɛ̃])
-медсестра	l'infirmière([lɛ̃fiʁmjɛʁ], f.)
-полицейский	le policier([lə pɔlisje])
-полицейский	la policière([la pɔlisjɛʁ])
-полиция	la police([la pɔlis])
-адвокат	l'avocat([lavɔka], m.)
-адвокат	l'avocate([lavɔkat], f.)
-судья	le juge([lə ʒyʒ])
-судья	la juge([la ʒyʒ])
-суд	le tribunal([lə tʁibynal])
-повар	le cuisinier([lə kɥizinje])
-повар	la cuisinière([la kɥizinjɛʁ])
-официант	le serveur([lə sɛʁvœʁ])
-официант	la serveuse([la sɛʁvøz])
-водитель	le conducteur([lə kɔ̃dyktœʁ])
-водитель	la conductrice([la kɔ̃dyktʁis])
-пилот	le pilote([lə pilot])
-пилот	la pilote([la pilot])
-инженер	l'ingénieur([lɛ̃ʒenjœʁ], m.)
-инженер	l'ingénieure([lɛ̃ʒenjœʁ], f.)
-архитектор	l'architecte([laʁʃitɛkt], m.)
-архитектор	l'architecte([laʁʃitɛkt], f.)
-художник	l'artiste([laʁtist], m.)
-художник	l'artiste([laʁtist], f.)
-музыкант	le musicien([lə myzisjɛ̃])
-музыкант	la musicienne([la myzisjɛn])
-актёр	l'acteur([laktœʁ], m.)
-актёр	l'actrice([laktʁis], f.)
-репортёр	le reporter([lə ʁəpɔʁtɛʁ])
-репортёр	la reporter([la ʁəpɔʁtɛʁ])
-журналист	le journaliste([lə ʒuʁnalist])
-журналист	la journaliste([la ʒuʁnalist])
-фотограф	le photographe([lə fɔtɔgʁaf])
-фотограф	la photographe([la fɔtɔgʁaf])
-парикмахер	le coiffeur([lə kwafœʁ])
-парикмахер	la coiffeuse([la kwaføz])
-продавец	le vendeur([lə vɑ̃dœʁ])
-продавец	la vendeuse([la vɑ̃døz])
-кассир	le caissier([lə kesje])
-кассир	la caissière([la kesjɛʁ])
-банкир	le banquier([lə bɑ̃kje])
-банкир	la banquière([la bɑ̃kjɛʁ])
-фермер	le fermier([lə fɛʁmje])
-фермер	la fermière([la fɛʁmjɛʁ])
-солдат	le soldat([lə sɔlda])
-солдат	la soldate([la sɔldat])
-пожарный	le pompier([lə pɔ̃pje])
-пожарный	la pompière([la pɔ̃pjɛʁ])
-почтальон	le facteur([lə faktœʁ])
-почтальон	la factrice([la faktʁis])
-водитель такси	le chauffeur de taxi([lə ʃofœʁ də taksi])
-водитель такси	la chauffeuse de taxi([la ʃoføz də taksi])
-программист	le programmeur([lə pʁɔgʁamœʁ])
-программист	la programmeuse([la pʁɔgʁamøz])
-разработчик	le développeur([lə devlɔpœʁ])
-разработчик	la développeuse([la devlɔpøz])
-веб-дизайнер	le web designer([lə wɛb dizajnœʁ])
-веб-дизайнер	la web designer([la wɛb dizajnœʁ])
-системный администратор	l'administrateur système([ladministʁatœʁ sistem], m.)
-системный администратор	l'administratrice système([ladministʁatʁis sistem], f.)
-аналитик данных	le data analyst([lə data analist])
-аналитик данных	la data analyst([la data analist])
-кибербезопасник	le spécialiste en cybersécurité([lə spesjalist ɑ̃ sibɛʁsekyʁite])
-кибербезопасник	la spécialiste en cybersécurité([la spesjalist ɑ̃ sibɛʁsekyʁite])
-DevOps инженер	le DevOps engineer([lə devɔps ɛ̃ʒenjœʁ])
-DevOps инженер	la DevOps engineer([la devɔps ɛ̃ʒenjœʁ])
-продукт-менеджер	le product manager([lə pʁɔdœkt manadʒœʁ])
-продукт-менеджер	la product manager([la pʁɔdœkt manadʒœʁ])
-UX/UI дизайнер	le designer UX/UI([lə dizajnœʁ yks uj])
-UX/UI дизайнер	la designer UX/UI([la dizajnœʁ yks uj])
-тестировщик	le testeur([lə tɛstœʁ])
-тестировщик	la testeuse([la tɛstøz])
-архитектор ПО	l'architecte logiciel([laʁʃitɛkt lɔʒisjɛl])
-министр	le ministre([lə ministʁ])
-министр	la ministre([la ministʁ])
-депутат	le député([lə depyte])
-депутат	la députée([la depyte])
-мэр	le maire([lə mɛʁ])
-мэр	la maire([la mɛʁ])
-губернатор	le gouverneur([lə guvɛʁnœʁ])
-губернатор	la gouverneure([la guvɛʁnœʁ])
-президент	le président([lə pʁezidɑ̃])
-президент	la présidente([la pʁezidɑ̃t])
-сенатор	le sénateur([lə senatœʁ])
-сенатор	la sénatrice([la senatʁis])
-чиновник	le fonctionnaire([lə fɔ̃ksjɔnɛʁ])
-чиновник	la fonctionnaire([la fɔ̃ksjɔnɛʁ])
-государственный служащий	l'agent public([laʒɑ̃ pyblik], m.)
-государственный служащий	l'agente publique([laʒɑ̃t pyblik], f.)
-налоговый инспектор	l'inspecteur des impôts([lɛ̃spɛktœʁ de zɛ̃po], m.)
-налоговый инспектор	l'inspectrice des impôts([lɛ̃spɛktʁis de zɛ̃po], f.)
-таможенник	le douanier([lə dwanje])
-таможенник	la douanière([la dwanjɛʁ])
-дипломат	le diplomate([lə diplomat])
-дипломат	la diplomate([la diplomat])
-посол	l'ambassadeur([lɑ̃basadœʁ], m.)
-посол	l'ambassadrice([lɑ̃basadʁis], f.)
+работа	le travail [lə tʁavaj]
+рабочее место, должность	le poste [lə pɔst]
+работа, занятость	l'emploi (m) [lɑ̃plwa]
+компания, предприятие	l'entreprise (f) [lɑ̃tʁəpʁiz]
+вакансия	l'offre d'emploi (f) [lɔfʁ dɑ̃plwa]
+резюме	le CV [lə se ve]
+сопроводительное письмо	la lettre de motivation [la lɛtʁ də motivasjɔ̃]
+откликаться на вакансию	postuler à une offre [pɔstyle a yn ɔfʁ]
+собеседование при приёме на работу	l'entretien d'embauche (m) [lɑ̃tʁətjɛ̃ dɑ̃boʃ]
+трудовой договор	le contrat de travail [lə kɔ̃tʁa də tʁavaj]
+зарплата	le salaire [lə salɛʁ]
+стажировка	le stage [lə staʒ]
+удалённая работа	le télétravail [lə teletʁavaj]
+полная занятость	le temps plein [lə tɑ̃ plɛ̃]
+неполная занятость	le temps partiel [lə tɑ̃ paʁsjɛl]
+коллега	le collègue / la collègue [lə kɔlɛɡ / la kɔlɛɡ]
+команда	l'équipe (f) [lekip]
+совещание	la réunion [la ʁeynjɔ̃]
+крайний срок	la date limite [la dat limit]
+оплачиваемый отпуск	les congés payés (m pl.) [le kɔ̃ʒe peje]
+работать	travailler [tʁavaje]
+профессия	la profession [la pʁɔfesjɔ̃]
+профессия, ремесло	le métier [lə metje]
+профессионал	le professionnel / la professionnelle [lə pʁɔfɛsjɔnɛl / la pʁɔfɛsjɔnɛl]
+менеджер, руководитель команды	le responsable d'équipe / la responsable d'équipe [lə ʁɛspɔ̃sabl dekip / la ʁɛspɔ̃sabl dekip]
+директор	le directeur / la directrice [lə diʁɛktœʁ / la diʁɛktʁis]
+секретарь	le secrétaire / la secrétaire [lə səkʁetɛʁ / la səkʁetɛʁ]
+врач, доктор	le médecin / la médecin [lə medsɛ̃ / la medsɛ̃]
+медбрат, медсестра	l'infirmier (m) / l'infirmière (f) [lɛ̃fiʁmje / lɛ̃fiʁmjɛʁ]
+полицейский	le policier / la policière [lə pɔlisje / la pɔlisjɛʁ]
+полиция	la police [la pɔlis]
+адвокат	l'avocat (m) / l'avocate (f) [lavɔka / lavɔkat]
+судья	le juge / la juge [lə ʒyʒ / la ʒyʒ]
+суд	le tribunal [lə tʁibynal]
+повар	le cuisinier / la cuisinière [lə kɥizinje / la kɥizinjɛʁ]
+официант, официантка	le serveur / la serveuse [lə sɛʁvœʁ / la sɛʁvøz]
+водитель	le conducteur / la conductrice [lə kɔ̃dyktœʁ / la kɔ̃dyktʁis]
+пилот	le pilote / la pilote [lə pilot / la pilot]
+инженер	l'ingénieur (m) / l'ingénieure (f) [lɛ̃ʒenjœʁ]
+архитектор	l'architecte (m/f) [laʁʃitɛkt]
+артист, деятель искусства	l'artiste (m/f) [laʁtist]
+художник-живописец	l'artiste peintre (m/f) [laʁtist pɛ̃tʁ]
+музыкант	le musicien / la musicienne [lə myzisjɛ̃ / la myzisjɛn]
+актёр, актриса	l'acteur (m) / l'actrice (f) [laktœʁ / laktʁis]
+репортёр	le reporter / la reporter [lə ʁəpɔʁtɛʁ / la ʁəpɔʁtɛʁ]
+журналист, журналистка	le journaliste / la journaliste [lə ʒuʁnalist / la ʒuʁnalist]
+фотограф	le photographe / la photographe [lə fɔtɔɡʁaf / la fɔtɔɡʁaf]
+парикмахер	le coiffeur / la coiffeuse [lə kwafœʁ / la kwaføz]
+продавец, продавщица	le vendeur / la vendeuse [lə vɑ̃dœʁ / la vɑ̃døz]
+кассир	le caissier / la caissière [lə kɛsje / la kɛsjɛʁ]
+банкир	le banquier / la banquière [lə bɑ̃kje / la bɑ̃kjɛʁ]
+фермер	le fermier / la fermière [lə fɛʁmje / la fɛʁmjɛʁ]
+солдат	le soldat / la soldate [lə sɔlda / la sɔldat]
+пожарный	le pompier / la pompière [lə pɔ̃pje / la pɔ̃pjɛʁ]
+почтальон	le facteur / la factrice [lə faktœʁ / la faktʁis]
+водитель такси	le chauffeur de taxi / la chauffeuse de taxi [lə ʃofœʁ də taksi / la ʃoføz də taksi]
+программист	le programmeur / la programmeuse [lə pʁɔɡʁamœʁ / la pʁɔɡʁamøz]
+разработчик, разработчица	le développeur / la développeuse [lə devlɔpœʁ / la devlɔpøz]
+веб-дизайнер	le webdesigner / la webdesigner [lə wɛb dizajnœʁ / la wɛb dizajnœʁ]
+системный администратор	l'administrateur système (m) / l'administratrice système (f) [ladministʁatœʁ sistem / ladministʁatʁis sistem]
+аналитик данных	l'analyste de données (m/f) [lanalist də dɔne]
+специалист по кибербезопасности	le spécialiste en cybersécurité / la spécialiste en cybersécurité [lə spesjalist ɑ̃ sibɛʁsekyʁite / la spesjalist ɑ̃ sibɛʁsekyʁite]
+DevOps-инженер	l'ingénieur DevOps (m) / l'ingénieure DevOps (f) [lɛ̃ʒenjœʁ dɛvɔps]
+менеджер продукта	le chef de produit / la cheffe de produit [lə ʃɛf də pʁɔdɥi / la ʃɛf də pʁɔdɥi]
+дизайнер UX/UI	le designer UX/UI / la designer UX/UI [lə dizajnœʁ y iks y i / la dizajnœʁ y iks y i]
+тестировщик	le testeur / la testeuse [lə tɛstœʁ / la tɛstøz]
+архитектор программного обеспечения	l'architecte logiciel (m/f) [laʁʃitɛkt lɔʒisjɛl]
+министр	le ministre / la ministre [lə ministʁ / la ministʁ]
+депутат	le député / la députée [lə depyte / la depyte]
+мэр	le maire / la maire [lə mɛʁ / la mɛʁ]
+губернатор	le gouverneur / la gouverneure [lə ɡuvɛʁnœʁ / la ɡuvɛʁnœʁ]
+президент	le président / la présidente [lə pʁezidɑ̃ / la pʁezidɑ̃t]
+сенатор	le sénateur / la sénatrice [lə senatœʁ / la senatʁis]
+госслужащий с особым правовым статусом	le fonctionnaire / la fonctionnaire [lə fɔ̃ksjɔnɛʁ / la fɔ̃ksjɔnɛʁ]
+работник государственного сектора	l'agent public (m) / l'agente publique (f) [laʒɑ̃ pyblik / laʒɑ̃t pyblik]
+налоговый инспектор	l'inspecteur des impôts (m) / l'inspectrice des impôts (f) [lɛ̃spɛktœʁ dezɛ̃po / lɛ̃spɛktʁis dezɛ̃po]
+таможенник	le douanier / la douanière [lə dwanje / la dwanjɛʁ]
+дипломат	le diplomate / la diplomate [lə diplomat / la diplomat]
+посол	l'ambassadeur (m) / l'ambassadrice (f) [lɑ̃basadœʁ / lɑ̃basadʁis]

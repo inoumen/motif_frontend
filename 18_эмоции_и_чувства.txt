@@ -1,102 +1,118 @@
-счастливый	heureux([œʁø])
-грустный	triste([tʁist])
-злой	méchant([meʃɑ̃])
-добрый	gentil([ʒɑ̃ti])
-любезный	gentil([ʒɑ̃ti])
-хороший	bon([bɔ̃])
-плохой	mauvais([movɛ])
-красивый	beau([bo])
-уродливый	laid([lɛ])
-любить	aimer([ɛme])
-ненавидеть	détester([deteste])
-бояться	avoir peur([avwaʁ pœʁ])
-радоваться	se réjouir([sə ʁeʒwiʁ])
-плакать	pleurer([plœʁe])
-смеяться	rire([ʁiʁ])
-улыбаться	sourire([suʁiʁ])
-злиться	se fâcher([sə faʃe])
-удивляться	s'étonner([setɔne])
-волноваться	s'inquiéter([sɛ̃kjete])
-успокаиваться	se calmer([sə kalme])
-надеяться	espérer([espeʁe])
-верить	croire([kʁwaʁ])
-сомневаться	douter([dute])
-понимать	comprendre([kɔ̃pʁɑ̃dʁ])
-знать	savoir([savwaʁ])
-думать	penser([pɑ̃se])
-помнить	se souvenir([sə suvəniʁ])
-забывать	oublier([ublije])
-чувствовать	sentir([sɑ̃tiʁ])
-слушать	écouter([ekute])
-слышать	entendre([ɑ̃tɑ̃dʁ])
-видеть	voir([vwaʁ])
-смотреть	regarder([ʁəgaʁde])
-нюхать	sentir([sɑ̃tiʁ])
-пробовать	goûter([gute])
-трогать	toucher([tuʃe])
-радость	la joie([la ʒwa])
-печаль	la tristesse([la tʁistɛs])
-гнев	la colère([la kɔlɛʁ])
-страх	la peur([la pœʁ])
-удивление	la surprise([la syʁpʁiz])
-любовь	l'amour([lamuʁ], m.)
-ненависть	la haine([la ɛn])
-ревность	la jalousie([la ʒaluzi])
-зависть	l'envie([lɑ̃vi], f.)
-гордость	la fierté([la fjɛʁte])
-стыд	la honte([la ɔ̃t])
-вина	la culpabilité([la kylpabilite])
-смущение	l'embarras([lɑ̃baʁa], m.)
-волнение	l'émotion([lemɔsjɔ̃], f.)
-спокойствие	la tranquillité([la tʁɑ̃kilite])
-беспокойство	l'inquiétude([lɛ̃kjetyd], f.)
-стресс	le stress([lə stʁɛs])
-депрессия	la dépression([la depʁɛsjɔ̃])
-счастье	le bonheur([lə bɔnœʁ])
-несчастье	le malheur([lə malœʁ])
-надежда	l'espoir([lespwaʁ], m.)
-отчаяние	le désespoir([lə dezɛspwaʁ])
-восторг	l'enthousiasme([lɑ̃tuzjasm], m.)
-восхищение	l'admiration([ladmiʁasjɔ̃], f.)
-уважение	le respect([lə ʁɛspɛkt])
-презрение	le mépris([lə mepʁi])
-сочувствие	la compassion([la kɔ̃pasjɔ̃])
-жалость	la pitié([la pitje])
-милосердие	la miséricorde([la mizeʁikɔʁd])
-терпение	la patience([la pasjɑ̃s])
-нетерпение	l'impatience([lɛ̃pasjɑ̃s], f.)
-мужество	le courage([lə kuʁaʒ])
-трусость	la lâcheté([la laʃte])
-честность	l'honnêteté([lɔnɛtte], f.)
-лживость	la malhonnêteté([la malɔnɛtte])
-щедрость	la générosité([la ʒeneʁɔzite])
-жадность	la cupidité([la kypidite])
-скромность	la modestie([la mɔdɛsti])
-гордыня	l'orgueil([lɔʁgœj], m.)
-дружелюбие	la convivialité([la kɔ̃vivjalite])
-враждебность	l'hostilité([lɔstilite], f.)
-открытость	l'ouverture([luvɛʁtyʁ], f.)
-закрытость	la fermeture([la fɛʁmətyʁ])
-оптимизм	l'optimisme([lɔptimism], m.)
-пессимизм	le pessimisme([lə pesimism])
-энтузиазм	l'enthousiasme([lɑ̃tuzjasm], m.)
-апатия	l'apathie([lapati], f.)
-активность	l'activité([laktivite], f.)
-пассивность	la passivité([la pasivite])
-уверенность	la confiance([la kɔ̃fjɑ̃s])
-неуверенность	l'incertitude([lɛ̃sɛʁtyd], f.)
-решительность	la détermination([la deteʁminasjɔ̃])
-нерешительность	l'indécision([lɛ̃desizjɔ̃], f.)
-самоуверенность	l'arrogance([laʁɔɡɑ̃s], f.)
-скромность	la modestie([la mɔdɛsti])
-застенчивость	la timidité([la timidite])
-общительность	la sociabilité([la sɔsjabilite])
-замкнутость	la réserve([la ʁezɛʁv])
-добродушие	la bonhomie([la bɔnɔmi])
-злобность	la méchanceté([la meʃɑ̃ste])
-справедливость	la justice([la ʒystis])
-несправедливость	l'injustice([lɛ̃ʒystis], f.)
-верность	la fidélité([la fidelite])
-неверность	l'infidélité([lɛ̃fidelite], f.)
-верность	la loyauté([la lwajote])
-предательство	la trahison([la tʁaizɔ̃])
+счастливый, счастливая	heureux / heureuse [œʁø / œʁøz]
+грустный, грустная	triste [tʁist]
+злой, злая (недобрый характер)	méchant / méchante [meʃɑ̃ / meʃɑ̃t]
+добрый, добрая	gentil / gentille [ʒɑ̃ti / ʒɑ̃tij]
+любезный, любезная	aimable [ɛmabl]
+хороший, хорошая	bon / bonne [bɔ̃ / bɔn]
+плохой, плохая	mauvais / mauvaise [movɛ / movɛz]
+красивый, красивая	beau / belle [bo / bɛl]
+некрасивый, некрасивая	laid / laide [lɛ / lɛd]
+довольный, довольная	content / contente [kɔ̃tɑ̃ / kɔ̃tɑ̃t]
+разочарованный, разочарованная	déçu / déçue [desy]
+обеспокоенный, обеспокоенная	inquiet / inquiète [ɛ̃kjɛ / ɛ̃kjɛt]
+уставший, уставшая	fatigué / fatiguée [fatiɡe]
+удивлённый, удивлённая	surpris / surprise [syʁpʁi / syʁpʁiz]
+гордый, гордая	fier / fière [fjɛʁ]
+влюблённый, влюблённая	amoureux / amoureuse [amuʁø / amuʁøz]
+любить, испытывать симпатию	aimer [ɛme]
+ненавидеть, терпеть не мочь	détester [deteste]
+бояться	avoir peur [avwaʁ pœʁ]
+радоваться	se réjouir [sə ʁeʒwiʁ]
+плакать	pleurer [plœʁe]
+смеяться	rire [ʁiʁ]
+улыбаться	sourire [suʁiʁ]
+рассердиться	se fâcher [sə faʃe]
+злиться, быть в гневе	être en colère [ɛtʁ ɑ̃ kɔlɛʁ]
+удивляться	s'étonner [setɔne]
+волноваться	s'inquiéter [sɛ̃kjete]
+успокаиваться	se calmer [sə kalme]
+надеяться	espérer [ɛspeʁe]
+верить	croire [kʁwaʁ]
+сомневаться	douter [dute]
+понимать	comprendre [kɔ̃pʁɑ̃dʁ]
+знать факт, уметь	savoir [savwaʁ]
+знать человека, быть знакомым с чем-либо	connaître [kɔnɛtʁ]
+думать	penser [pɑ̃se]
+помнить о чём-либо	se souvenir de quelque chose [sə suvəniʁ də kɛlkə ʃoz]
+забывать	oublier [ublije]
+чувствовать, ощущать запах	sentir [sɑ̃tiʁ]
+чувствовать себя	se sentir [sə sɑ̃tiʁ]
+слушать	écouter [ekute]
+слышать	entendre [ɑ̃tɑ̃dʁ]
+видеть	voir [vwaʁ]
+смотреть	regarder [ʁəɡaʁde]
+нюхать цветок	sentir une fleur [sɑ̃tiʁ yn flœʁ]
+пробовать на вкус	goûter [ɡute]
+трогать	toucher [tuʃe]
+радость	la joie [la ʒwa]
+печаль	la tristesse [la tʁistɛs]
+гнев	la colère [la kɔlɛʁ]
+страх	la peur [la pœʁ]
+удивление	la surprise [la syʁpʁiz]
+любовь	l'amour (m) [lamuʁ]
+ненависть	la haine [la ɛn]
+ревность	la jalousie [la ʒaluzi]
+желание, зависть	l'envie (f) [lɑ̃vi]
+гордость	la fierté [la fjɛʁte]
+стыд	la honte [la ɔ̃t]
+чувство вины	la culpabilité [la kylpabilite]
+смущение	l'embarras (m) [lɑ̃baʁa]
+эмоция, волнение	l'émotion (f) [lemɔsjɔ̃]
+спокойствие	la tranquillité [la tʁɑ̃kilite]
+беспокойство	l'inquiétude (f) [lɛ̃kjetyd]
+стресс	le stress [lə stʁɛs]
+депрессия	la dépression [la depʁɛsjɔ̃]
+счастье	le bonheur [lə bɔnœʁ]
+несчастье	le malheur [lə malœʁ]
+надежда	l'espoir (m) [lespwaʁ]
+отчаяние	le désespoir [lə dezɛspwaʁ]
+восторг, энтузиазм	l'enthousiasme (m) [lɑ̃tuzjasm]
+восхищение	l'admiration (f) [ladmiʁasjɔ̃]
+уважение	le respect [lə ʁɛspɛ]
+презрение	le mépris [lə mepʁi]
+сочувствие	la compassion [la kɔ̃pasjɔ̃]
+жалость	la pitié [la pitje]
+милосердие	la miséricorde [la mizeʁikɔʁd]
+терпение	la patience [la pasjɑ̃s]
+нетерпение	l'impatience (f) [lɛ̃pasjɑ̃s]
+мужество	le courage [lə kuʁaʒ]
+трусость	la lâcheté [la laʃte]
+честность	l'honnêteté (f) [lɔnɛtəte]
+нечестность	la malhonnêteté [la malɔnɛtəte]
+щедрость	la générosité [la ʒeneʁɔzite]
+алчность, жажда наживы	la cupidité [la kypidite]
+скромность	la modestie [la mɔdɛsti]
+гордыня	l'orgueil (m) [lɔʁɡœj]
+дружеская атмосфера	la convivialité [la kɔ̃vivjalite]
+враждебность	l'hostilité (f) [lɔstilite]
+широта взглядов	l'ouverture d'esprit (f) [luvɛʁtyʁ dɛspʁi]
+узость взглядов	l'étroitesse d'esprit (f) [letʁwatɛs dɛspʁi]
+оптимизм	l'optimisme (m) [lɔptimism]
+пессимизм	le pessimisme [lə pesimism]
+апатия	l'apathie (f) [lapati]
+активность	l'activité (f) [laktivite]
+пассивность	la passivité [la pasivite]
+доверие, уверенность	la confiance [la kɔ̃fjɑ̃s]
+уверенность в себе	la confiance en soi [la kɔ̃fjɑ̃s ɑ̃ swa]
+неопределённость, неуверенность	l'incertitude (f) [lɛ̃sɛʁtyd]
+решительность	la détermination [la deteʁminasjɔ̃]
+нерешительность	l'indécision (f) [lɛ̃desizjɔ̃]
+высокомерие	l'arrogance (f) [laʁɔɡɑ̃s]
+застенчивость	la timidité [la timidite]
+общительность	la sociabilité [la sɔsjabilite]
+сдержанность	la réserve [la ʁezɛʁv]
+добродушие	la bonhomie [la bɔnɔmi]
+злобность	la méchanceté [la meʃɑ̃ste]
+справедливость	la justice [la ʒystis]
+несправедливость	l'injustice (f) [lɛ̃ʒystis]
+верность	la fidélité [la fidelite]
+неверность	l'infidélité (f) [lɛ̃fidelite]
+преданность, лояльность	la loyauté [la lwajote]
+предательство	la trahison [la tʁaizɔ̃]
+Я скучаю по тебе.	Tu me manques. [ty mə mɑ̃k]
+Мне страшно.	J'ai peur. [ʒe pœʁ]
+Мне стыдно.	J'ai honte. [ʒe ɔ̃t]
+Мне скучно.	Je m'ennuie. [ʒə mɑ̃nɥi]
+Мне это приятно.	Ça me fait plaisir. [sa mə fɛ pleziʁ]
+Я с нетерпением жду выходных.	J'ai hâte d'être en week-end. [ʒe at dɛtʁ ɑ̃ wikɛnd]
+Мне стало легче.	Je me sens mieux. [ʒə mə sɑ̃ mjø]

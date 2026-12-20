@@ -1,36 +1,61 @@
-уборка	le nettoyage([lə nɛtwajaʒ])
-убирать	nettoyer([nɛtwaje])
-пылесосить	passer l'aspirateur([pase laspiʁatœʁ])
-мыть	laver([lave])
-вытирать	essuyer([esɥije])
-стирка	la lessive([la lɛsiv])
-стирать	laver([lave])
-глажка	le repassage([lə ʁəpasaʒ])
-гладить	repasser([ʁəpase])
-готовка	la cuisine([la kɥizin])
-готовить	cuisiner([kɥizine])
-варить	faire bouillir([fɛʁ bujiʁ])
-жарить	frire([fʁiʁ])
-печь	cuire au four([kɥiʁ o fuʁ])
-рецепт	la recette([la ʁəsɛt])
-ремонт	la réparation([la ʁepaʁasjɔ̃])
-чинить	réparer([ʁepaʁe])
-садоводство	le jardinage([lə ʒaʁdinaʒ])
-садовод	le jardinier([lə ʒaʁdinje])
-сажать	planter([plɑ̃te])
-поливать	arroser([aʁoze])
-косить	tondre([tɔ̃dʁ])
-стричь	tailler([taje])
-уборка пыли	épousseter([epustəte])
-выносить мусор	sortir les poubelles([sɔʁtiʁ le pubɛl])
-мыть посуду	faire la vaisselle([fɛʁ la vɛsɛl])
-посудомоечная машина	le lave-vaisselle([lə lav vɛsɛl])
-пылесос	l'aspirateur([laspiʁatœʁ], m.)
-швабра	la serpillière([la sɛʁpijɛʁ])
-тряпка	le chiffon([lə ʃifɔ̃])
-моющее средство	le détergent([lə detɛʁʒɑ̃])
-отбеливатель	l'eau de Javel([lo də ʒavɛl], f.)
-кондиционер для белья	l'adoucissant([ladusɑ̃], m.)
-сушилка	le sèche-linge([lə sɛʃ lɛ̃ʒ])
-утюг	le fer à repasser([lə fɛʁ a ʁəpase])
-гладильная доска	la planche à repasser([la plɑ̃ʃ a ʁəpase])
+чистка, очистка	le nettoyage [lə nɛtwajaʒ]
+домашние дела	les tâches ménagères (f pl.) [le taʃ menaʒɛʁ]
+уборка дома	le ménage [lə menaʒ]
+делать уборку	faire le ménage [fɛʁ lə menaʒ]
+чистить, отмывать	nettoyer [nɛtwaje]
+убирать вещи на место	ranger ses affaires [ʁɑ̃ʒe sezafɛʁ]
+заправлять кровать	faire son lit [fɛʁ sɔ̃ li]
+менять постельное бельё	changer les draps [ʃɑ̃ʒe le dʁa]
+проветривать комнату	aérer la pièce [aeʁe la pjɛs]
+подметать	balayer [balɛje]
+мыть пол шваброй или тряпкой	passer la serpillière [pase la sɛʁpijɛʁ]
+пылесосить	passer l'aspirateur [pase laspiʁatœʁ]
+мыть	laver [lave]
+вытирать, протирать	essuyer [esɥije]
+стирка, средство для стирки	la lessive [la lɛsiv]
+стирать бельё	faire la lessive [fɛʁ la lɛsiv]
+запускать стирку	lancer une machine [lɑ̃se yn maʃin]
+развешивать бельё	étendre le linge [etɑ̃dʁ lə lɛ̃ʒ]
+складывать бельё	plier le linge [plije lə lɛ̃ʒ]
+глажка	le repassage [lə ʁəpasaʒ]
+гладить бельё	repasser le linge [ʁəpase lə lɛ̃ʒ]
+готовка	la cuisine [la kɥizin]
+готовить	cuisiner [kɥizine]
+накрывать на стол	mettre la table [mɛtʁ la tabl]
+убирать со стола	débarrasser la table [debaʁase la tabl]
+ходить за продуктами	faire les courses [fɛʁ le kuʁs]
+кипятить, доводить до кипения	faire bouillir [fɛʁ bujiʁ]
+варить в воде	faire cuire à l'eau [fɛʁ kɥiʁ a lo]
+жарить в масле, во фритюре	frire [fʁiʁ]
+жарить на сковороде	faire cuire à la poêle [fɛʁ kɥiʁ a la pwal]
+запекать в духовке	faire cuire au four [fɛʁ kɥiʁ o fuʁ]
+кулинарный рецепт	la recette [la ʁəsɛt]
+ремонт, починка вещи	la réparation [la ʁepaʁasjɔ̃]
+мелкий ремонт своими руками	le bricolage [lə bʁikɔlaʒ]
+чинить	réparer [ʁepaʁe]
+садоводство	le jardinage [lə ʒaʁdinaʒ]
+садовник, садовница	le jardinier / la jardinière [lə ʒaʁdinje / la ʒaʁdinjɛʁ]
+сажать растения	planter [plɑ̃te]
+поливать	arroser [aʁoze]
+косить газон	tondre la pelouse [tɔ̃dʁ la pəluz]
+подстригать живую изгородь	tailler la haie [taje la ɛ]
+смахивать пыль	épousseter [epuste]
+выносить мусор	sortir les poubelles [sɔʁtiʁ le pubɛl]
+сортировать отходы	trier les déchets [tʁije le deʃɛ]
+мыть посуду	faire la vaisselle [fɛʁ la vɛsɛl]
+загружать посудомоечную машину	remplir le lave-vaisselle [ʁɑ̃pliʁ lə lav vɛsɛl]
+разгружать посудомоечную машину	vider le lave-vaisselle [vide lə lav vɛsɛl]
+посудомоечная машина	le lave-vaisselle [lə lav vɛsɛl]
+пылесос	l'aspirateur (m) [laspiʁatœʁ]
+половая тряпка	la serpillière [la sɛʁpijɛʁ]
+швабра с верёвочной насадкой	le balai à franges [lə balɛ a fʁɑ̃ʒ]
+тряпка	le chiffon [lə ʃifɔ̃]
+моющее средство	le détergent [lə detɛʁʒɑ̃]
+хлорный отбеливатель	l'eau de Javel (f) [lo də ʒavɛl]
+кондиционер для белья	l'adoucissant (m) [ladusisɑ̃]
+сушильная машина	le sèche-linge [lə sɛʃlɛ̃ʒ]
+складная сушилка для белья	l'étendoir à linge (m) [letɑ̃dwaʁ a lɛ̃ʒ]
+утюг	le fer à repasser [lə fɛʁ a ʁəpase]
+гладильная доска	la planche à repasser [la plɑ̃ʃ a ʁəpase]
+Чья очередь мыть посуду?	C'est à qui de faire la vaisselle ? [sɛt a ki də fɛʁ la vɛsɛl]
+Я этим займусь.	Je m'en occupe. [ʒə mɑ̃nɔkyp]

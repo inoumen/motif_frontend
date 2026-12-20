@@ -1,94 +1,107 @@
-игра	le jeu([lə ʒø])
-геймер	le joueur([lə ʒuœʁ])
-геймерша	la joueuse([la ʒuøz])
-гейминг	le gaming([lə ɡemiŋ])
-видеоигра	le jeu vidéo([lə ʒø video])
-компьютерная игра	le jeu sur ordinateur([lə ʒø syʁ ɔʁdinatœʁ])
-консоль	la console([la kɔ̃sɔl])
-контроллер	la manette([la manɛt])
-джойстик	le joystick([lə dʒɔjstik])
-клавиатура	le clavier([lə klavje])
-мышь	la souris([la suʁi])
-монитор	l'écran([lekʁɑ̃], m.)
-гарнитура	le casque([lə kask])
-микрофон	le microphone([lə mikʁɔfɔn])
-стрелялка	le jeu de tir([lə ʒø də tiʁ])
-шутер	le shooter([lə ʃutœʁ])
-FPS	le FPS([lə ɛfpeɛs])
-стратегия	le jeu de stratégie([lə ʒø də stʁateʒi])
-RTS	le RTS([lə ɛʁteɛs])
-MMORPG	le MMORPG([lə ɛmɛmɔʁpeʒe])
-онлайн-игра	le jeu en ligne([lə ʒø ɑ̃ liɲ])
-многопользовательская игра	le jeu multijoueur([lə ʒø myltiʒuœʁ])
-одиночная игра	le jeu solo([lə ʒø solo])
-кампания	la campagne([la kɑ̃paɲ])
-сюжет	le scénario([lə senarjo])
-квест	la quête([la kɛt])
-миссия	la mission([la misjɔ̃])
-уровень	le niveau([lə nivo])
-карта	la carte([la kaʁt])
-локация	le lieu([lə ljø])
-персонаж	le personnage([lə pɛʁsɔnaʒ])
-герой	le héros([lə eʁo])
-персонаж	le personnage([lə pɛʁsɔnaʒ])
-класс	la classe([la klas])
-раса	la race([la ʁas])
-навык	la compétence([la kɔ̃petɑ̃s])
-способность	le pouvoir([lə puvwaʁ])
-заклинание	le sort([lə sɔʁ])
-магия	la magie([la maʒi])
-оружие	l'arme([laʁm], f.)
-меч	l'épée([lepe], f.)
-лук	l'arc([laʁk], m.)
-стрела	la flèche([la flɛʃ])
-пистолет	le pistolet([lə pistolɛ])
-автомат	le fusil d'assaut([lə fyzi daso])
-снайперская винтовка	le fusil de sniper([lə fyzi də snajpœʁ])
-граната	la grenade([la ɡʁənad])
-броня	l'armure([laʁmyʁ], f.)
-щит	le bouclier([lə buklje])
-здоровье	la santé([la sɑ̃te])
-жизни	les vies([le vi])
-мана	le mana([lə mana])
-энергия	l'énergie([leneʁʒi], f.)
-опыт	l'expérience([lekspeʁjɑ̃s], f.)
-уровень	le niveau([lə nivo])
-прокачка	le leveling([lə levliŋ])
-ачивка	le succès([lə syksɛ])
-достижение	le succès([lə syksɛ])
-трофей	le trophée([lə tʁɔfe])
-босс	le boss([lə bɔs])
-мини-босс	le mini-boss([lə minibɔs])
-рейд	le raid([lə ʁɛd])
-данж	le donjon([lə dɔ̃ʒɔ̃])
-подземелье	le donjon([lə dɔ̃ʒɔ̃])
-гильдия	la guilde([la ɡild])
-клан	le clan([lə klɑ̃])
-команда	l'équipe([lekip], f.)
-PvP	le PvP([lə pevepe])
-PvE	le PvE([lə peveø])
-арена	l'arène([laʁɛn], f.)
-дуэль	le duel([lə dɥɛl])
-турнир	le tournoi([lə tuʁnwa])
-чемпионат	le championnat([lə ʃɑ̃pjɔna])
-стрим	le stream([lə stʁim])
-стример	le streamer([lə stʁimœʁ])
-стримить	streamer([stʁime])
-чат	le chat([lə ʃat])
-голосовой чат	le chat vocal([lə ʃat vɔkal])
-Discord	Discord([diskɔʁd])
-TeamSpeak	TeamSpeak([timspik])
-гильд-чат	le chat de guilde([lə ʃat də ɡild])
-лобби	le lobby([lə lɔbi])
-сервер	le serveur([lə sɛʁvœʁ])
-пинг	le ping([lə piŋ])
-лаг	le lag([lə laɡ])
-фриз	le freeze([lə fʁiz])
-баг	le bug([lə bœɡ])
-глитч	le glitch([lə ɡlitʃ])
-патч	le patch([lə patʃ])
-обновление	la mise à jour([la miz a ʒuʁ])
-DLC	le DLC([lə dele])
-дополнение	l'extension([lɛkstɑ̃sjɔ̃], f.)
-мод	le mod([lə mɔd])
-модификация	la modification([la mɔdifikasjɔ̃])
+игра	le jeu [lə ʒø]
+игры	les jeux (m pl.) [le ʒø]
+игрок, геймер	le joueur / la joueuse [lə ʒwœʁ / la ʒwøz]
+гейминг, увлечение видеоиграми	le gaming [lə ɡɛjmiŋ]
+видеоигра	le jeu vidéo [lə ʒø video]
+компьютерная игра	le jeu sur ordinateur [lə ʒø syʁ ɔʁdinatœʁ]
+игровая консоль	la console [la kɔ̃sɔl]
+контроллер	la manette [la manɛt]
+джойстик	le joystick [lə dʒɔjstik]
+клавиатура	le clavier [lə klavje]
+мышь	la souris [la suʁi]
+монитор	l'écran (m) [lekʁɑ̃]
+гарнитура	le casque-micro [lə kaskmikʁo]
+микрофон	le microphone [lə mikʁɔfɔn]
+шутер, игра со стрельбой	le jeu de tir [lə ʒø də tiʁ]
+шутер (разг., англицизм)	le shooter [lə ʃutœʁ]
+шутер от первого лица (FPS)	le jeu de tir à la première personne [lə ʒø də tiʁ a la pʁəmjɛʁ pɛʁsɔn]
+стратегия	le jeu de stratégie [lə ʒø də stʁateʒi]
+стратегия в реальном времени (RTS)	le jeu de stratégie en temps réel [lə ʒø də stʁateʒi ɑ̃ tɑ̃ ʁeɛl]
+массовая многопользовательская ролевая онлайн-игра	le MMORPG [lə ɛm ɛm o ɛʁ pe ʒe]
+онлайн-игра	le jeu en ligne [lə ʒø ɑ̃ liɲ]
+многопользовательская игра	le jeu multijoueur [lə ʒø myltiʒwœʁ]
+одиночная игра	le jeu solo [lə ʒø solo]
+кампания	la campagne [la kɑ̃paɲ]
+сюжет	le scénario [lə senaʁjo]
+квест	la quête [la kɛt]
+миссия	la mission [la misjɔ̃]
+уровень	le niveau [lə nivo]
+уровни	les niveaux (m pl.) [le nivo]
+карта	la carte [la kaʁt]
+игровая зона	la zone de jeu [la zon də ʒø]
+персонаж	le personnage [lə pɛʁsɔnaʒ]
+герой	le héros [lə eʁo]
+героиня	l'héroïne (f) [leʁɔin]
+класс персонажа	la classe [la klas]
+раса	la race [la ʁas]
+навык	la compétence [la kɔ̃petɑ̃s]
+особая сила	le pouvoir [lə puvwaʁ]
+заклинание	le sort [lə sɔʁ]
+магия	la magie [la maʒi]
+оружие	l'arme (f) [laʁm]
+меч	l'épée (f) [lepe]
+лук (оружие)	l'arc (m) [laʁk]
+стрела	la flèche [la flɛʃ]
+пистолет	le pistolet [lə pistolɛ]
+автомат	le fusil d'assaut [lə fyzi daso]
+снайперская винтовка	le fusil de sniper [lə fyzi də snajpœʁ]
+граната	la grenade [la ɡʁənad]
+броня	l'armure (f) [laʁmyʁ]
+щит	le bouclier [lə buklje]
+здоровье	la santé [la sɑ̃te]
+очки здоровья	les points de vie (m pl.) [le pwɛ̃ də vi]
+жизни	les vies (f pl.) [le vi]
+мана	le mana [lə mana]
+энергия	l'énergie (f) [leneʁʒi]
+игровой опыт	l'expérience (f) [lɛkspeʁjɑ̃s]
+прокачка персонажа	la progression du personnage [la pʁɔɡʁesjɔ̃ dy pɛʁsɔnaʒ]
+повысить уровень	monter de niveau [mɔ̃te də nivo]
+достижение, ачивка	le succès [lə syksɛ]
+трофей	le trophée [lə tʁɔfe]
+босс	le boss [lə bɔs]
+мини-босс	le mini-boss [lə minibɔs]
+рейд	le raid [lə ʁɛd]
+подземелье, данж	le donjon [lə dɔ̃ʒɔ̃]
+гильдия	la guilde [la ɡild]
+клан	le clan [lə klɑ̃]
+команда	l'équipe (f) [lekip]
+игрок против игрока (PvP)	le joueur contre joueur [lə ʒwœʁ kɔ̃tʁ ʒwœʁ]
+игрок против окружения (PvE)	le joueur contre environnement [lə ʒwœʁ kɔ̃tʁ ɑ̃viʁɔnmɑ̃]
+арена	l'arène (f) [laʁɛn]
+дуэль	le duel [lə dɥɛl]
+турнир	le tournoi [lə tuʁnwa]
+чемпионат	le championnat [lə ʃɑ̃pjɔna]
+стрим	le stream [lə stʁim]
+стример, стримерша	le streamer / la streameuse [lə stʁimœʁ / la stʁimøz]
+стримить	streamer [stʁime]
+текстовый чат	le tchat [lə tʃat]
+голосовой чат	le tchat vocal [lə tʃat vɔkal]
+Discord	Discord [diskɔʁd]
+TeamSpeak	TeamSpeak [timspik]
+чат гильдии	le tchat de guilde [lə tʃat də ɡild]
+лобби	le lobby [lə lɔbi]
+сервер	le serveur [lə sɛʁvœʁ]
+пинг	le ping [lə piŋ]
+лаг	le lag [lə laɡ]
+зависание игры, фриз	le freeze [lə fʁiz]
+баг	le bug [lə bœɡ]
+глитч	le glitch [lə ɡlitʃ]
+патч	le patch [lə patʃ]
+обновление	la mise à jour [la miz a ʒuʁ]
+загружаемый контент (DLC)	le DLC [lə de ɛl se]
+дополнение	l'extension (f) [lɛkstɑ̃sjɔ̃]
+мод	le mod [lə mɔd]
+модификация	la modification [la mɔdifikasjɔ̃]
+сохранение игры	la sauvegarde [la sovɡaʁd]
+загрузить сохранение	charger une sauvegarde [ʃaʁʒe yn sovɡaʁd]
+поставить игру на паузу	mettre le jeu en pause [mɛtʁ lə ʒø ɑ̃ poz]
+присоединиться к игре	rejoindre une partie [ʁəʒwɛ̃dʁ yn paʁti]
+совместный режим	le mode coopératif [lə mɔd kɔɔpeʁatif]
+добыча, лут	le butin [lə bytɛ̃]
+инвентарь	l'inventaire (m) [lɛ̃vɑ̃tɛʁ]
+возродиться в игре	réapparaître [ʁeapaʁɛtʁ]
+Сыграем ещё раз?	On refait une partie ? [ɔ̃ ʁəfɛ yn paʁti]
+Пригласи меня в команду.	Invite-moi dans ton équipe. [ɛ̃vit mwa dɑ̃ tɔ̃nekip]
+У меня игра вылетела.	Mon jeu a planté. [mɔ̃ ʒø a plɑ̃te]
+Прикрой меня!	Couvre-moi ! [kuvʁ mwa]
+Отлично сыграно!	Bien joué ! [bjɛ̃ ʒwe]

@@ -1,17 +1,75 @@
-первый	premier([pʁəmje])
-второй	deuxième([døzjɛm])
-третий	troisième([tʁwazjɛm])
-четвёртый	quatrième([katʁijɛm])
-пятый	cinquième([sɛ̃kjɛm])
-половина	la moitié([la mwatje])
-четверть	le quart([lə kaʁ])
-треть	le tiers([lə tjɛʁ])
-двойной	double([dubl])
-тройной	triple([tʁipl])
-четверной	quadruple([kadʁypl])
-пятерной	quintuple([kɛ̃typl])
-шестерной	sextuple([sɛkstyp])
-семерной	septuple([sɛptyp])
-восьмерной	octuple([ɔktypl])
-девятерной	nonuple([nɔnypl])
-десятерной	décuple([dekypl])
+цифра	le chiffre [lə ʃifʁ]
+число	le nombre [lə nɔ̃bʁ]
+номер	le numéro [lə nymeʁo]
+0 — ноль	zéro [zeʁo]
+1 — один, одна	un / une [œ̃ / yn]
+2 — два, две	deux [dø]
+3 — три	trois [tʁwa]
+4 — четыре	quatre [katʁ]
+5 — пять	cinq [sɛ̃k]
+6 — шесть	six [sis]
+7 — семь	sept [sɛt]
+8 — восемь	huit [ɥit]
+9 — девять	neuf [nœf]
+10 — десять	dix [dis]
+11 — одиннадцать	onze [ɔ̃z]
+12 — двенадцать	douze [duz]
+13 — тринадцать	treize [tʁɛz]
+14 — четырнадцать	quatorze [katɔʁz]
+15 — пятнадцать	quinze [kɛ̃z]
+16 — шестнадцать	seize [sɛz]
+17 — семнадцать	dix-sept [disɛt]
+18 — восемнадцать	dix-huit [dizɥit]
+19 — девятнадцать	dix-neuf [diznœf]
+20 — двадцать	vingt [vɛ̃]
+21 — двадцать один	vingt et un [vɛ̃t e œ̃]
+22 — двадцать два	vingt-deux [vɛ̃t dø]
+30 — тридцать	trente [tʁɑ̃t]
+40 — сорок	quarante [kaʁɑ̃t]
+50 — пятьдесят	cinquante [sɛ̃kɑ̃t]
+60 — шестьдесят	soixante [swasɑ̃t]
+70 — семьдесят	soixante-dix [swasɑ̃t dis]
+71 — семьдесят один	soixante et onze [swasɑ̃t e ɔ̃z]
+72 — семьдесят два	soixante-douze [swasɑ̃t duz]
+79 — семьдесят девять	soixante-dix-neuf [swasɑ̃t diznœf]
+80 — восемьдесят	quatre-vingts [katʁə vɛ̃]
+81 — восемьдесят один	quatre-vingt-un [katʁə vɛ̃ œ̃]
+90 — девяносто	quatre-vingt-dix [katʁə vɛ̃ dis]
+91 — девяносто один	quatre-vingt-onze [katʁə vɛ̃ ɔ̃z]
+99 — девяносто девять	quatre-vingt-dix-neuf [katʁə vɛ̃ diznœf]
+100 — сто	cent [sɑ̃]
+101 — сто один	cent un [sɑ̃ œ̃]
+200 — двести	deux cents [dø sɑ̃]
+201 — двести один	deux cent un [dø sɑ̃ œ̃]
+1 000 — тысяча	mille [mil]
+2 000 — две тысячи	deux mille [dø mil]
+1 000 000 — миллион	un million [œ̃ miljɔ̃]
+1 000 000 000 — миллиард	un milliard [œ̃ miljaʁ]
+шесть дней	six jours [si ʒuʁ]
+шесть лет	six ans [sizɑ̃]
+десять человек	dix personnes [di pɛʁsɔn]
+десять евро	dix euros [dizøʁo]
+первый, первая	premier / première [pʁəmje / pʁəmjɛʁ]
+второй, вторая	deuxième [døzjɛm]
+третий, третья	troisième [tʁwazjɛm]
+четвёртый, четвёртая	quatrième [katʁijɛm]
+пятый, пятая	cinquième [sɛ̃kjɛm]
+шестой, шестая	sixième [sizjɛm]
+седьмой, седьмая	septième [sɛtjɛm]
+восьмой, восьмая	huitième [ɥitjɛm]
+девятый, девятая	neuvième [nœvjɛm]
+десятый, десятая	dixième [dizjɛm]
+половина	la moitié [la mwatje]
+четверть	le quart [lə kaʁ]
+треть	le tiers [lə tjɛʁ]
+две трети	deux tiers [dø tjɛʁ]
+три четверти	trois quarts [tʁwa kaʁ]
+двойной, двойная	double [dubl]
+тройной, тройная	triple [tʁipl]
+четырёхкратный, четырёхкратная	quadruple [kadʁypl]
+пятикратный, пятикратная	quintuple [kɛ̃typl]
+шестикратный, шестикратная	sextuple [sɛkstypl]
+семикратный, семикратная	septuple [sɛptypl]
+восьмикратный, восьмикратная	octuple [ɔktypl]
+девятикратный, девятикратная	nonuple [nɔnypl]
+десятикратный, десятикратная	décuple [dekypl]

@@ -1,42 +1,64 @@
-дорога	la route([la ʁut])
-улица	la rue([la ʁy])
-проспект	l'avenue([lavəny], f.)
-бульвар	le boulevard([lə bulvaʁ])
-переулок	la ruelle([la ʁɥɛl])
-аллея	l'allée([lale], f.)
-шоссе	la route nationale([la ʁut nasjɔnal])
-автострада	l'autoroute([lotoʁut], f.)
-периферийная дорога	le périphérique([lə peʁifeʁik])
-кольцевая дорога	le boulevard périphérique([lə bulvaʁ peʁifeʁik])
-объездная дорога	la rocade([la ʁɔkad])
-развязка	le carrefour([lə kaʁfuʁ])
-круговое движение	le rond-point([lə ʁɔ̃pwɛ̃])
-кольцо	le rond-point([lə ʁɔ̃pwɛ̃])
-перекрёсток	le carrefour([lə kaʁfuʁ])
-пешеходный переход	le passage piéton([lə pasaʒ pjetɔ̃])
-зебра	le passage piéton([lə pasaʒ pjetɔ̃])
-светофор	le feu de circulation([lə fø də siʁkylasjɔ̃])
-красный свет	le feu rouge([lə fø ʁuʒ])
-жёлтый свет	le feu orange([lə fø ɔʁɑ̃ʒ])
-зелёный свет	le feu vert([lə fø vɛʁ])
-мигающий жёлтый	le feu clignotant([lə fø kliɲɔtɑ̃])
-стрелка	la flèche([la flɛʃ])
-стрелка поворота	la flèche de direction([la flɛʃ də diʁɛksjɔ̃])
-знак	le panneau([lə pano])
-дорожный знак	le panneau de signalisation([lə pano də siɲalizasjɔ̃])
-знак "Стоп"	le panneau "Stop"([lə pano stɔp])
-знак "Уступи дорогу"	le panneau "Cédez le passage"([lə pano sede lə pasaʒ])
-знак "Въезд запрещён"	le panneau "Sens interdit"([lə pano sɑ̃s ɛ̃teʁdi])
-знак "Одностороннее движение"	le panneau "Sens unique"([lə pano sɑ̃s ynik])
-знак "Ограничение скорости"	le panneau de limitation de vitesse([lə pano də limitasjɔ̃ də vitɛs])
-знак "Парковка запрещена"	le panneau "Stationnement interdit"([lə pano stasjɔnmɑ̃ ɛ̃teʁdi])
-знак "Парковка"	le panneau "Stationnement"([lə pano stasjɔnmɑ̃])
-знак "Пешеходная зона"	le panneau "Zone piétonne"([lə pano zon pjetɔn])
-знак "Жилая зона"	le panneau "Zone de rencontre"([lə pano zon də ʁɑ̃kɔ̃tʁ])
-знак "Школа"	le panneau "École"([lə pano ekɔl])
-знак "Дети"	le panneau "Enfants"([lə pano ɑ̃fɑ̃])
-знак "Больница"	le panneau "Hôpital"([lə pano opital])
-знак "Автозаправка"	le panneau "Station-service"([lə pano stasjɔ̃ sɛʁvis])
-знак "Ресторан"	le panneau "Restauration"([lə pano ʁɛstɔʁasjɔ̃])
-знак "Отель"	le panneau "Hébergement"([lə pano ebeʁʒəmɑ̃])
-знак "Кемпинг"	le panneau "Camping"([lə pano kɑ̃piŋ])
+дорога	la route [la ʁut]
+дорожное движение	la circulation routière [la siʁkylasjɔ̃ ʁutjɛʁ]
+проезжая часть	la chaussée [la ʃose]
+полоса движения	la voie de circulation [la vwa də siʁkylasjɔ̃]
+обочина	l'accotement (m) [lakɔtmɑ̃]
+тротуар	le trottoir [lə tʁɔtwaʁ]
+пешеход, пешеходка	le piéton / la piétonne [lə pjetɔ̃ / la pjetɔn]
+улица	la rue [la ʁy]
+проспект	l'avenue (f) [lavny]
+бульвар	le boulevard [lə bulvaʁ]
+переулок	la ruelle [la ʁɥɛl]
+аллея	l'allée (f) [lale]
+дорога национального значения	la route nationale [la ʁut nasjɔnal]
+автострада	l'autoroute (f) [lotoʁut]
+кольцевая дорога (сокращённо)	le périphérique [lə peʁifeʁik]
+кольцевая дорога	le boulevard périphérique [lə bulvaʁ peʁifeʁik]
+объездная дорога	la rocade [la ʁɔkad]
+транспортная развязка	l'échangeur (m) [leʃɑ̃ʒœʁ]
+перекрёсток с круговым движением (разг.)	le rond-point [lə ʁɔ̃pwɛ̃]
+круговая развязка	le carrefour à sens giratoire [lə kaʁfuʁ a sɑ̃s ʒiʁatwaʁ]
+перекрёсток	le carrefour [lə kaʁfuʁ]
+пешеходный переход, зебра	le passage piéton [lə pasaʒ pjetɔ̃]
+светофор	le feu de circulation [lə fø də siʁkylasjɔ̃]
+красный свет	le feu rouge [lə fø ʁuʒ]
+жёлтый свет	le feu orange [lə fø ɔʁɑ̃ʒ]
+зелёный свет	le feu vert [lə fø vɛʁ]
+мигающий жёлтый сигнал	le feu orange clignotant [lə fø ɔʁɑ̃ʒ kliɲɔtɑ̃]
+стрелка	la flèche [la flɛʃ]
+указатель направления (стрелка)	la flèche de direction [la flɛʃ də diʁɛksjɔ̃]
+поворотник	le clignotant [lə kliɲɔtɑ̃]
+включить поворотник	mettre son clignotant [mɛtʁ sɔ̃ kliɲɔtɑ̃]
+знак, информационный щит	le panneau [lə pano]
+дорожный знак	le panneau de signalisation [lə pano də siɲalizasjɔ̃]
+знак "Стоп"	le panneau "Stop" [lə pano stɔp]
+знак "Уступи дорогу"	le panneau "Cédez le passage" [lə pano sede lə pasaʒ]
+знак "Въезд запрещён"	le panneau "Sens interdit" [lə pano sɑ̃s ɛ̃teʁdi]
+знак "Одностороннее движение"	le panneau "Sens unique" [lə pano sɑ̃s ynik]
+знак "Ограничение скорости"	le panneau de limitation de vitesse [lə pano də limitasjɔ̃ də vitɛs]
+знак "Парковка запрещена"	le panneau "Stationnement interdit" [lə pano stasjɔnmɑ̃ ɛ̃teʁdi]
+знак "Парковка"	le panneau "Stationnement" [lə pano stasjɔnmɑ̃]
+знак "Пешеходная зона"	le panneau "Zone piétonne" [lə pano zon pjetɔn]
+знак «Зона совместного движения»	le panneau "Zone de rencontre" [lə pano zon də ʁɑ̃kɔ̃tʁ]
+указатель рядом со школой	le panneau « École » [lə pano ekɔl]
+знак «Дети»	le panneau de danger « Enfants » [lə pano də dɑ̃ʒe ɑ̃fɑ̃]
+знак "Больница"	le panneau "Hôpital" [lə pano opital]
+знак "Автозаправка"	le panneau "Station-service" [lə pano stasjɔ̃ sɛʁvis]
+знак "Ресторан"	le panneau "Restauration" [lə pano ʁɛstɔʁasjɔ̃]
+указатель места ночлега	le panneau "Hébergement" [lə pano ebeʁʒəmɑ̃]
+знак "Кемпинг"	le panneau "Camping" [lə pano kɑ̃piŋ]
+пробка на дороге	l'embouteillage (m) [lɑ̃butɛjaʒ]
+ограничение скорости	la limitation de vitesse [la limitasjɔ̃ də vitɛs]
+преимущество в движении	la priorité [la pʁijɔʁite]
+уступить дорогу	céder le passage [sede lə pasaʒ]
+снизить скорость	ralentir [ʁalɑ̃tiʁ]
+обогнать машину	dépasser une voiture [depase yn vwatyʁ]
+перестроиться	changer de voie [ʃɑ̃ʒe də vwa]
+развернуться	faire demi-tour [fɛʁ dəmi tuʁ]
+припарковаться	se garer [sə ɡaʁe]
+выезд с автомагистрали	la sortie d'autoroute [la sɔʁti dotoʁut]
+пункт оплаты проезда	le péage [lə peaʒ]
+аварийная сигнализация	les feux de détresse (m pl.) [le fø də detʁɛs]
+водительское удостоверение	le permis de conduire [lə pɛʁmi də kɔ̃dɥiʁ]
+ремень безопасности	la ceinture de sécurité [la sɛ̃tyʁ də sekyʁite]
+дорожная авария	l'accident de la route (m) [laksidɑ̃ də la ʁut]

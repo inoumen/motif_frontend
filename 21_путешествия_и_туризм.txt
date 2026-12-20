@@ -1,37 +1,58 @@
-путешествие	le voyage([lə vwajaʒ])
-туризм	le tourisme([lə tuʁism])
-турист	le touriste([lə tuʁist])
-путешественник	le voyageur([lə vwajaʒœʁ])
-отпуск	les vacances([le vakɑ̃s])
-каникулы	les vacances([le vakɑ̃s])
-поездка	le voyage([lə vwajaʒ])
-экскурсия	la visite guidée([la vizit ɡide])
-достопримечательность	le monument([lə mɔnymɑ̃])
-памятник	le monument([lə mɔnymɑ̃])
-музей	le musée([lə myze])
-замок	le château([lə ʃato])
-собор	la cathédrale([la katedʁal])
-церковь	l'église([legliz], f.)
-площадь	la place([la plas])
-улица	la rue([la ʁy])
-паспорт	le passeport([lə paspɔʁ])
-виза	le visa([lə viza])
-билет	le billet([lə bijɛ])
-авиабилет	le billet d'avion([lə bijɛ davjɔ̃])
-железнодорожный билет	le billet de train([lə bijɛ də tʁɛ̃])
-автобусный билет	le billet de bus([lə bijɛ də bys])
-отель	l'hôtel([lɔtɛl], m.)
-гостиница	l'hôtel([lɔtɛl], m.)
-номер	la chambre([la ʃɑ̃bʁ])
-бронирование	la réservation([la ʁezɛʁvasjɔ̃])
-регистрация	l'enregistrement([lɑ̃ʁəʒistʁəmɑ̃], m.)
-багаж	les bagages([le baɡaʒ])
-чемодан	la valise([la valiz])
-рюкзак	le sac à dos([lə sak a do])
-сувенир	le souvenir([lə suvəniʁ])
-фотография	la photo([la fɔto])
-камера	l'appareil photo([lapaʁɛj fɔto], m.)
-гид	le guide([lə ɡid])
-переводчик	l'interprète([lɛ̃tɛʁpʁɛt], m.)
-карта	la carte([la kaʁt])
-путеводитель	le guide touristique([lə ɡid tuʁistik])
+путешествие, поездка	le voyage [lə vwajaʒ]
+туризм	le tourisme [lə tuʁism]
+турист, туристка	le touriste / la touriste [lə tuʁist / la tuʁist]
+путешественник, путешественница	le voyageur / la voyageuse [lə vwajaʒœʁ / la vwajaʒøz]
+отпуск, каникулы	les vacances (f pl.) [le vakɑ̃s]
+путь от одного места до другого	le trajet [lə tʁaʒɛ]
+пребывание, поездка с проживанием	le séjour [lə seʒuʁ]
+экскурсия с гидом	la visite guidée [la vizit ɡide]
+достопримечательность	le site touristique [lə sit tuʁistik]
+памятник	le monument [lə mɔnymɑ̃]
+музей	le musée [lə myze]
+замок	le château [lə ʃato]
+замки (дворцы)	les châteaux (m pl.) [le ʃato]
+собор	la cathédrale [la katedʁal]
+церковь	l'église (f) [leɡliz]
+площадь	la place [la plas]
+улица	la rue [la ʁy]
+паспорт	le passeport [lə paspɔʁ]
+удостоверение личности	la pièce d'identité [la pjɛs didɑ̃tite]
+виза	le visa [lə viza]
+билет	le billet [lə bijɛ]
+билет в одну сторону	l'aller simple (m) [lale sɛ̃pl]
+билет туда и обратно	l'aller-retour (m) [lale ʁətuʁ]
+авиабилет	le billet d'avion [lə bijɛ davjɔ̃]
+железнодорожный билет	le billet de train [lə bijɛ də tʁɛ̃]
+билет на городской автобус	le ticket de bus [lə tikɛ də bys]
+отель, гостиница	l'hôtel (m) [lotɛl]
+молодёжный хостел	l'auberge de jeunesse (f) [lobɛʁʒ də ʒœnɛs]
+стойка регистрации в отеле	la réception [la ʁesɛpsjɔ̃]
+гостиничный номер	la chambre [la ʃɑ̃bʁ]
+номер на одного	la chambre simple [la ʃɑ̃bʁ sɛ̃pl]
+номер на двоих	la chambre double [la ʃɑ̃bʁ dubl]
+бронирование	la réservation [la ʁezɛʁvasjɔ̃]
+забронировать номер	réserver une chambre [ʁezɛʁve yn ʃɑ̃bʁ]
+отменить бронь	annuler une réservation [anyle yn ʁezɛʁvasjɔ̃]
+регистрация на рейс	l'enregistrement (m) [lɑ̃ʁəʒistʁəmɑ̃]
+посадочный талон	la carte d'embarquement [la kaʁt dɑ̃baʁkəmɑ̃]
+выход на посадку	la porte d'embarquement [la pɔʁt dɑ̃baʁkəmɑ̃]
+рейс (самолёта)	le vol [lə vɔl]
+пересадка	la correspondance [la kɔʁɛspɔ̃dɑ̃s]
+багаж	les bagages (m pl.) [le baɡaʒ]
+ручная кладь	le bagage à main [lə baɡaʒ a mɛ̃]
+сдаваемый багаж	le bagage en soute [lə baɡaʒ ɑ̃ sut]
+камера хранения	la consigne [la kɔ̃siɲ]
+чемодан	la valise [la valiz]
+рюкзак	le sac à dos [lə sak a do]
+сувенир	le souvenir [lə suvəniʁ]
+фотография	la photo [la fɔto]
+фотоаппарат	l'appareil photo (m) [lapaʁɛj fɔto]
+гид, экскурсовод	le guide / la guide [lə ɡid / la ɡid]
+устный переводчик	l'interprète (m/f) [lɛ̃tɛʁpʁɛt]
+географическая карта	la carte [la kaʁt]
+план города	le plan de la ville [lə plɑ̃ də la vil]
+путеводитель (книга)	le guide touristique [lə ɡid tuʁistik]
+У меня бронь на имя Мартен.	J'ai une réservation au nom de Martin. [ʒe yn ʁezɛʁvasjɔ̃ o nɔ̃ də maʁtɛ̃]
+Завтрак включён?	Le petit déjeuner est compris ? [lə pəti deʒœne ɛ kɔ̃pʁi]
+Во сколько нужно освободить номер?	À quelle heure faut-il libérer la chambre ? [a kɛl œʁ fotil libeʁe la ʃɑ̃bʁ]
+Можно оставить здесь багаж?	Je peux laisser mes bagages ici ? [ʒə pø lese me baɡaʒ isi]

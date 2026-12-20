@@ -1,59 +1,79 @@
-школа	l'école([lekɔl], f.)
-университет	l'université([lynivɛʁsite], f.)
-студент	l'étudiant([letydjɑ̃], m.)
-учитель	le professeur([lə pʁɔfesœʁ])
-ученик	l'élève([lelev], m./f.)
-класс	la classe([la klas])
-урок	la leçon([la ləsɔ̃])
-книга	le livre([lə livʁ])
-тетрадь	le cahier([lə kaje])
-ручка	le stylo([lə stilo])
-карандаш	le crayon([lə kʁɛjɔ̃])
-бумага	le papier([lə papje])
-доска	le tableau([lə tablo])
-мел	la craie([la kʁɛ])
-ластик	la gomme([la gɔm])
-линейка	la règle([la ʁɛgl])
-пенал	la trousse([la tʁus])
-портфель	le cartable([lə kaʁtabl])
-библиотека	la bibliothèque([la bibliɔtɛk])
-учиться	apprendre([apʁɑ̃dʁ])
-учить	enseigner([ɑ̃sɛɲe])
-изучать	étudier([etydje])
-читать	lire([liʁ])
-писать	écrire([ekʁiʁ])
-рисовать	dessiner([desine])
-считать	compter([kɔ̃te])
-экзамен	l'examen([legzamɛ̃], m.)
-оценка	la note([la nɔt])
-диплом	le diplôme([lə diplom])
-степень	le diplôme([lə diplom])
-наука	la science([la sjɑ̃s])
-математика	les mathématiques([le matematik])
-физика	la physique([la fizik])
-химия	la chimie([la ʃimi])
-биология	la biologie([la bjɔlɔʒi])
-история	l'histoire([listɔaʁ], f.)
-география	la géographie([la ʒeɔgʁafi])
-литература	la littérature([la liteʁatyʁ])
-язык	la langue([la lɑ̃g])
-детский сад	la maternelle([la matɛʁnɛl])
-начальная школа	l'école primaire([lekɔl pʁimɛʁ], f.)
-средняя школа	le collège([lə kɔlɛʒ])
-лицей	le lycée([lə lise])
-институт	l'institut([lɛ̃stity], m.)
-академия	l'académie([lakademi], f.)
-колледж	le collège([lə kɔlɛʒ])
-школьник	l'écolier([lekɔlje], m.)
-школьница	l'écolière([lekɔljɛʁ], f.)
-студентка	l'étudiante([letydjɑ̃t], f.)
-преподаватель	le professeur([lə pʁɔfesœʁ])
-преподавательница	la professeure([la pʁɔfesœʁ])
-репетитор	le répétiteur([lə repetitœʁ])
-учительница	la maîtresse([la mɛtʁɛs])
-директор	le directeur([lə diʁɛktœʁ])
-директриса	la directrice([la diʁɛktʁis])
-завуч	le directeur adjoint([lə diʁɛktœʁ adʒwɛ̃])
-классный руководитель	le professeur principal([lə pʁɔfesœʁ pʁɛ̃sipal])
-воспитатель	l'éducateur([ledykatœʁ], m.)
-воспитательница	l'éducatrice([ledykatʁis], f.)
+школа	l'école (f) [lekɔl]
+университет	l'université (f) [lynivɛʁsite]
+студент	l'étudiant (m) [letydjɑ̃]
+учитель, преподаватель	le professeur [lə pʁɔfɛsœʁ]
+ученик, ученица	l'élève (m/f) [lelɛv]
+класс (группа учеников)	la classe [la klas]
+классная комната	la salle de classe [la sal də klas]
+урок (материал для изучения)	la leçon [la ləsɔ̃]
+занятие, курс	le cours [lə kuʁ]
+учебный предмет	la matière [la matjɛʁ]
+домашнее задание	les devoirs (m pl.) [le dəvwaʁ]
+упражнение	l'exercice (m) [lɛɡzɛʁsis]
+перемена	la récréation [la ʁekʁeasjɔ̃]
+расписание занятий	l'emploi du temps (m) [lɑ̃plwa dy tɑ̃]
+книга	le livre [lə livʁ]
+учебник	le manuel scolaire [lə manɥɛl skɔlɛʁ]
+тетрадь	le cahier [lə kaje]
+ручка	le stylo [lə stilo]
+карандаш	le crayon [lə kʁɛjɔ̃]
+бумага	le papier [lə papje]
+классная доска	le tableau [lə tablo]
+мел	la craie [la kʁɛ]
+ластик	la gomme [la ɡɔm]
+линейка	la règle [la ʁɛɡl]
+пенал	la trousse [la tʁus]
+портфель	le cartable [lə kaʁtabl]
+библиотека	la bibliothèque [la bibliɔtɛk]
+учиться чему-либо, узнавать	apprendre [apʁɑ̃dʁ]
+преподавать, обучать	enseigner [ɑ̃sɛɲe]
+изучать, учиться в вузе	étudier [etydje]
+читать	lire [liʁ]
+писать	écrire [ekʁiʁ]
+рисовать	dessiner [desine]
+считать	compter [kɔ̃te]
+экзамен	l'examen (m) [leɡzamɛ̃]
+сдавать экзамен (проходить испытание)	passer un examen [pase œ̃nɛɡzamɛ̃]
+успешно сдать экзамен	réussir un examen [ʁeysiʁ œ̃nɛɡzamɛ̃]
+провалить экзамен	rater un examen [ʁate œ̃nɛɡzamɛ̃]
+повторять материал	réviser [ʁevize]
+оценка за работу	la note [la nɔt]
+диплом	le diplôme [lə diplom]
+академическая степень	le grade universitaire [lə ɡʁad ynivɛʁsitɛʁ]
+французский аналог бакалавриата в вузе	la licence [la lisɑ̃s]
+магистратура	le master [lə mastɛʁ]
+докторантура, докторская степень	le doctorat [lə dɔktɔʁa]
+наука	la science [la sjɑ̃s]
+математика	les mathématiques (f pl.) [le matematik]
+физика	la physique [la fizik]
+химия	la chimie [la ʃimi]
+биология	la biologie [la bjɔlɔʒi]
+история	l'histoire (f) [listwaʁ]
+география	la géographie [la ʒeɔɡʁafi]
+литература	la littérature [la liteʁatyʁ]
+язык	la langue [la lɑ̃ɡ]
+дошкольная ступень, детский сад во Франции	l'école maternelle (f) [lekɔl matɛʁnɛl]
+начальная школа (включая дошкольную ступень во Франции)	l'école primaire (f) [lekɔl pʁimɛʁ]
+начальная школа (после дошкольной ступени)	l'école élémentaire (f) [lekɔl elemɑ̃tɛʁ]
+первая ступень средней школы во Франции	le collège [lə kɔlɛʒ]
+лицей (старшая школа во Франции)	le lycée [lə lise]
+выпускной экзамен в лицее и диплом	le baccalauréat [lə bakaloʁea]
+институт	l'institut (m) [lɛ̃stity]
+академия	l'académie (f) [lakademi]
+школьник	l'écolier (m) [lekɔlje]
+школьница	l'écolière (f) [lekɔljɛʁ]
+студентка	l'étudiante (f) [letydjɑ̃t]
+преподавательница, учительница	la professeure [la pʁɔfɛsœʁ]
+частный преподаватель, репетитор	le professeur particulier [lə pʁɔfesœʁ paʁtikylje]
+учительница начальных классов (в речи детей)	la maîtresse [la mɛtʁɛs]
+учитель начальных классов (в речи детей)	le maître [lə mɛtʁ]
+директор начальной школы	le directeur [lə diʁɛktœʁ]
+директор начальной школы (женщина)	la directrice [la diʁɛktʁis]
+заместитель директора	le directeur adjoint [lə diʁɛktœʁ adʒwɛ̃]
+классный руководитель	le professeur principal [lə pʁɔfesœʁ pʁɛ̃sipal]
+воспитатель	l'éducateur (m) [ledykatœʁ]
+воспитательница	l'éducatrice (f) [ledykatʁis]
+задавать вопрос	poser une question [poze yn kɛstjɔ̃]
+отвечать на вопрос	répondre à une question [ʁepɔ̃dʁ a yn kɛstjɔ̃]
+делать заметки	prendre des notes [pʁɑ̃dʁ de nɔt]
+сдавать письменную работу	rendre un devoir [ʁɑ̃dʁ œ̃ dəvwaʁ]
