@@ -13,7 +13,7 @@ const { decks } = require("./data.cjs");
 const resources = app.isPackaged
   ? process.resourcesPath
   : path.join(__dirname, "..");
-const defaults = app.isPackaged ? path.join(resources, "words") : path.dirname(resources);
+const defaults = path.join(resources, "topics");
 if (process.env.MOTIF_TEST === "1" && !app.isPackaged)
   app.setPath("userData", path.resolve(".test-profile"));
 if (!app.requestSingleInstanceLock()) app.quit();

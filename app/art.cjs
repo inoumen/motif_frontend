@@ -1,6 +1,6 @@
 const fs = require("fs");
 const { decks } = require("./data.cjs");
-const words = decks("..").flatMap((d) => d.words);
+const words = decks("topics").flatMap((d) => d.words);
 const clean = (s) =>
   s
     .toLowerCase()
@@ -82,7 +82,7 @@ const palette =
   "121212 ffffff e42d33 1759da 269344 ffdd21 ff8424 8837c6 ff84b5 969696 80492c e5d4b8 b680c9 80ccff 152d61 37cbbb 7d1938 fff4ce d6aa32 c2c7d0 b66b48 cfd3d6 f6e9e5 b6814e 89929c - ff2400 862060 c75b20 80452b ff776a caa2dc b7a4ec c69e13 858532 dc185e - - - - - - - 98df82 16592c ffd6e7 8c0c14 - - - 492486 8b8958 e92296 ff00ff c76b4e 78365f f3e0bb 693b25 009966 48263e ffa969 93e7c4 c01843 99002e 87c8fe c8e7ff 45494f 462918 fff6a8 badd21 0087db".split(
     " ",
   );
-const original = decks("..").find((d) => d.code === "09");
+const original = decks("topics").find((d) => d.code === "09");
 const names =
   "noir,blanc,rouge,bleu,vert,jaune,orange,violet,rose,gris,marron,beige,mauve,bleu ciel,bleu marine,turquoise,bordeaux,crème,doré,argenté,cuivré,gris perle,nacré,bronze,métallique,transparent,écarlate,pourpre,roux,châtain,corail,lilas,lavande,moutarde,olive,framboise,vif,clair,sombre,foncé,mat,brillant,pastel,vert clair,vert foncé,rose clair,rouge foncé,la couleur,la nuance,?,indigo,kaki,fuchsia,magenta,terre cuite,prune,champagne,chocolat,émeraude,aubergine,abricot,menthe,cramoisi,carmin,bleu clair,bleu pâle,gris foncé,brun foncé,jaune pâle,vert citron,azur".split(
     ",",

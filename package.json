@@ -10,15 +10,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/inoumen/quizlet_words.git"
+    "url": "git+https://github.com/inoumen/motif_frontend.git"
   },
   "keywords": [],
   "author": "inoumen",
   "license": "UNLICENSED",
   "bugs": {
-    "url": "https://github.com/inoumen/quizlet_words/issues"
+    "url": "https://github.com/inoumen/motif_frontend/issues"
   },
-  "homepage": "https://github.com/inoumen/quizlet_words#readme",
+  "homepage": "https://github.com/inoumen/motif_frontend#readme",
   "description": "Французский словарь и тренажёр",
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
@@ -58,8 +58,8 @@
     ],
     "extraResources": [
       {
-        "from": "..",
-        "to": "words",
+        "from": "topics",
+        "to": "topics",
         "filter": [
           "??_*.txt"
         ]
