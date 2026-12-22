@@ -1,8 +1,11 @@
 import React, { useEffect, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
-import { fsrs, createEmptyCard, type Card, type Grade } from "ts-fsrs";
+import { fsrs, createEmptyCard, State, type Card, type Grade } from "ts-fsrs";
 import {
   Copy,
+  CircleCheck,
+  Circle,
+  CircleDashed,
   Trash2,
   LoaderCircle,
   BookOpen,
@@ -378,14 +381,21 @@ function App({ lib }: { lib: Library }) {
       });
   }
   function speak(w: Word) {
-    L(w.id);
+    const immediate = page === "play" && mode === 3 && w.id === current.id;
+    L(immediate ? w.id : "");
     const request = say(w),
       token = seq;
+    const timer = immediate
+      ? undefined
+      : window.setTimeout(() => {
+          if (token === seq) L(w.id);
+        }, 500);
     request
       .catch(() => {
         if (token === seq) E("Голос недоступен. Проверьте папку voice.");
       })
       .finally(() => {
+        window.clearTimeout(timer);
         if (token === seq) L("");
       });
   }
@@ -398,10 +408,12 @@ function App({ lib }: { lib: Library }) {
       E(String(e));
     }
   }
+  React.useLayoutEffect(() => {
+    if (page === "play" && current && mode === 3) speak(current);
+  }, [current, page, mode]);
   useEffect(() => {
     if (page === "play" && current) {
       picture("get");
-      if (mode === 3) speak(current);
       if (mode === 2) input.current?.focus();
     }
   }, [current, page]);
@@ -424,7 +436,8 @@ function App({ lib }: { lib: Library }) {
         return;
       }
       if (e.target instanceof HTMLInputElement && result === null) return;
-      if (e.key === "ArrowLeft" && !mode) {
+      if (!mode && (e.key === "ArrowLeft" || e.key === "Backspace")) {
+        e.preventDefault();
         previous();
         return;
       }
@@ -469,9 +482,9 @@ function App({ lib }: { lib: Library }) {
   };
   const sound = (id: string) =>
     busy === id ? (
-      <LoaderCircle className="spinner" aria-label="Загрузка" />
+      <LoaderCircle className="speaker spinner" aria-label="Загрузка" />
     ) : (
-      <Volume2 />
+      <Volume2 className="speaker" />
     );
   const [copied, setCopied] = useState("");
   const copy = (text: string, title: string) => (
@@ -546,7 +559,6 @@ function App({ lib }: { lib: Library }) {
   const french = (x: Word) => (
     <>
       {x.fr}
-      {copy(x.fr, "Копировать слово")}
       {prefs.ipa && x.ipa && <em>[{x.ipa}]</em>}
     </>
   );
@@ -563,27 +575,27 @@ function App({ lib }: { lib: Library }) {
       </button>
     ) : (
       <div className="usage" onClick={(e) => e.stopPropagation()}>
-        <button
-          type="button"
-          className="icon"
-          title="Озвучить пример"
-          onClick={() => speakExample(x)}
-        >
-          {sound("example:" + x.id)}
-        </button>
-        <div>
+        <div className="usage-text">
           <div lang="fr">{x.usage[0]}</div>
           <div lang="ru">{x.usage[1]}</div>
-          <div className="flex">
-            {copy(x.usage[0], "Копировать пример")}
-            <button
-              className="icon"
-              title="Изменить пример"
-              onClick={() => manage(x)}
-            >
-              <PenLine />
-            </button>
-          </div>
+        </div>
+        <div className="usage-actions">
+          <button
+            type="button"
+            className="icon"
+            title="Озвучить пример"
+            onClick={() => speakExample(x)}
+          >
+            {sound("example:" + x.id)}
+          </button>
+          <button
+            className="icon"
+            title="Изменить пример"
+            onClick={() => manage(x)}
+          >
+            <PenLine />
+          </button>
+          {copy(x.usage[0], "Копировать пример")}
         </div>
       </div>
     );
@@ -961,9 +973,6 @@ function App({ lib }: { lib: Library }) {
             <>
               <header>
                 <h1>{deck.name}</h1>
-                <span>
-                  Пройдено {ds.seen} из {words.length}
-                </span>
                 <button
                   className="icon remove"
                   title="Удалить тему"
@@ -972,6 +981,17 @@ function App({ lib }: { lib: Library }) {
                   <Trash2 />
                 </button>
               </header>
+              <div className="deck-meter">
+                <progress
+                  className="deck-progress"
+                  aria-label="Прогресс темы"
+                  value={ds.seen}
+                  max={words.length}
+                />
+                <small>
+                  Пройдено {ds.seen} из {words.length}
+                </small>
+              </div>
               <section>
                 <div className="modes">
                   {modes.map((n, i) => {
@@ -1060,27 +1080,32 @@ function App({ lib }: { lib: Library }) {
               </header>
               <section className="list">
                 {chosen.filter(find).map((x) => (
-                  <div key={x.id} className="word">
-                    <div>
-                      {x.ru}
-                      {state(x).card && (
-                        <small>
-                          Повтор ·{" "}
-                          {new Date(state(x).card!.due).toLocaleString("ru-RU")}
-                        </small>
-                      )}
-                    </div>
-                    <div>
-                      {french(x)}
-                      {x.usage ? (
-                        <details>
-                          <summary>Пример</summary>
-                          {usage(x)}
-                        </details>
+                  <div
+                    key={x.id}
+                    className="word"
+                    onClick={(event) => {
+                      if (
+                        event.target instanceof Element &&
+                        !event.target.closest("button, details")
+                      )
+                        start([x]);
+                    }}
+                  >
+                    <span className="word-status">
+                      {state(x).card?.state === State.Review ? (
+                        <CircleCheck aria-label="Изучено" className="learned" />
+                      ) : state(x).count ? (
+                        <CircleDashed aria-label="В процессе" />
                       ) : (
-                        usage(x)
+                        <Circle aria-label="Новое" className="new-word" />
                       )}
+                    </span>
+                    <div>
+                      <button className="open-word" onClick={() => start([x])}>
+                        {x.ru}
+                      </button>
                     </div>
+                    <div className="word-fr">{french(x)}</div>
                     <button
                       className="icon remove"
                       title="Удалить слово"
@@ -1091,13 +1116,14 @@ function App({ lib }: { lib: Library }) {
                     {vol(x)}
                     {flag(x, "star")}
                     {flag(x, "hard")}
-                    <button
-                      className="icon"
-                      title="Тренировать эту карточку"
-                      onClick={() => start([x])}
-                    >
-                      <ArrowRight />
-                    </button>
+                    {x.usage ? (
+                      <details>
+                        <summary>Пример</summary>
+                        {usage(x)}
+                      </details>
+                    ) : (
+                      usage(x)
+                    )}
                   </div>
                 ))}
               </section>
@@ -1106,22 +1132,7 @@ function App({ lib }: { lib: Library }) {
           {onPlay && w && (
             <div className="study">
               <header>
-                {mode === 0 ? (
-                  <button
-                    className="soft previous"
-                    disabled={!index}
-                    title="Вернуться и отменить последнюю оценку"
-                    onClick={previous}
-                  >
-                    <ArrowLeft />
-                    Назад
-                  </button>
-                ) : (
-                  <h3>{modes[mode]}</h3>
-                )}
-                <span>
-                  Пройдено {ds.seen} из {words.length}
-                </span>
+                <h3>{modes[mode]}</h3>
                 <b>
                   {index + 1} / {queue.length}
                 </b>
@@ -1152,6 +1163,11 @@ function App({ lib }: { lib: Library }) {
                       <ImagePlus />
                     </button>
                     {(rev || show || result !== null) && vol(w)}
+                    {(result !== null ||
+                      (mode === 0
+                        ? show !== rev
+                        : mode !== 3 && mode !== 4 && rev)) &&
+                      copy(w.fr, "Копировать слово")}
                   </div>
                 </div>
                 <div
@@ -1166,33 +1182,23 @@ function App({ lib }: { lib: Library }) {
                   )}
                   {mode === 3 && result === null ? (
                     <button className="listen" onClick={() => speak(w)}>
-                      {busy ? sound(w.id) : <Headphones />}
-                      {busy ? "Подготовка…" : "Прослушать ещё раз"}
+                      {busy === w.id ? sound(w.id) : <Headphones />}
+                      {busy === w.id ? "Подготовка…" : "Прослушать ещё раз"}
                     </button>
                   ) : (
                     <h2>
-                      {mode === 4 ? (
-                        "… " + clean(w.fr).replace(/^(le |la |les |l')/, "")
-                      ) : show !== rev ? (
-                        french(w)
-                      ) : (
-                        <>
-                          {w.ru}
-                          {copy(w.ru, "Копировать перевод")}
-                        </>
-                      )}
+                      {mode === 4
+                        ? "… " + clean(w.fr).replace(/^(le |la |les |l')/, "")
+                        : show !== rev
+                          ? french(w)
+                          : w.ru}
                     </h2>
                   )}
                   {rev &&
                     !show &&
                     result === null &&
                     mode !== 3 &&
-                    w.example && (
-                      <small>
-                        {w.example}
-                        {copy(w.example, "Копировать пример")}
-                      </small>
-                    )}
+                    w.example && <small>{w.example}</small>}
                   {mode === 0 && show && usage(w)}
                   {mode === 0 && (
                     <small>
@@ -1217,10 +1223,23 @@ function App({ lib }: { lib: Library }) {
                     ))}
                   </div>
                 ) : (
-                  <button className="primary center" onClick={() => R(true)}>
-                    Показать ответ
-                    <ArrowRight />
-                  </button>
+                  <div className="reveal">
+                    {index > 0 && (
+                      <button
+                        className="previous"
+                        title="Отменить последнюю оценку (Backspace или ←)"
+                        aria-keyshortcuts="Backspace ArrowLeft"
+                        onClick={previous}
+                      >
+                        <ArrowLeft />
+                        Вернуться назад
+                      </button>
+                    )}
+                    <button className="primary" onClick={() => R(true)}>
+                      Показать ответ
+                      <ArrowRight />
+                    </button>
+                  </div>
                 )
               ) : mode === 2 ? (
                 <form
@@ -1307,34 +1326,37 @@ function App({ lib }: { lib: Library }) {
                   </button>
                 </section>
               )}
-              <div className="flex justify-center gap-5">
-                {check("ipa", "Транскрипция")}
-                {check("pics", "Картинки")}
-              </div>
-              <small className="shortcuts">
-                <span>
-                  <kbd>Esc</kbd>выйти
-                </span>
-                {mode === 2 ? (
+              <footer className="study-footer">
+                <small className="shortcuts">
                   <span>
-                    <kbd>Enter</kbd>проверить или продолжить
+                    <kbd>Esc</kbd>выйти
                   </span>
-                ) : (
-                  <span>
-                    <kbd>1–4</kbd>выбрать ответ
-                  </span>
-                )}
-                {mode !== 2 && (rev || show || result !== null) && (
-                  <span>
-                    <kbd>S</kbd>звук
-                  </span>
-                )}
-                {canPlayExample && (
-                  <span>
-                    <kbd>Shift + S</kbd>пример
-                  </span>
-                )}
-              </small>
+                  {mode === 0 && index > 0 && (
+                    <span>
+                      <kbd>Backspace</kbd>назад
+                    </span>
+                  )}
+                  {mode === 2 ? (
+                    <span>
+                      <kbd>Enter</kbd>проверить или продолжить
+                    </span>
+                  ) : (
+                    <span>
+                      <kbd>1–4</kbd>выбрать ответ
+                    </span>
+                  )}
+                  {mode !== 2 && (rev || show || result !== null) && (
+                    <span>
+                      <kbd>S</kbd>звук
+                    </span>
+                  )}
+                  {canPlayExample && (
+                    <span>
+                      <kbd>Shift + S</kbd>пример
+                    </span>
+                  )}
+                </small>
+              </footer>
             </div>
           )}
           {page === "done" && (

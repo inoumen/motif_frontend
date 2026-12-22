@@ -64,6 +64,12 @@ else
         let folder = get("folder") || defaults,
           sets,
           warning = "";
+        // Earlier installers stored the absolute path of the bundled words folder.
+        const legacy = path.join(resources, "words");
+        if (path.relative(legacy, folder) === "" && !fs.existsSync(legacy)) {
+          folder = defaults;
+          put("folder", defaults);
+        }
         try {
           sets = library(folder);
         } catch (e) {

@@ -4,7 +4,7 @@
   cursor: pointer;
   color: var(--blue);
   font-size: 13px;
-  margin-top: 5px;
+  width: fit-content;
 }
 .usage {
   display: flex;
@@ -254,13 +254,14 @@ select,
 }
 select {
   font-size: 14px;
+  border-radius: 999px;
   padding: 11px 16px;
   gap: 20px;
   align-items: center;
   justify-content: space-between;
 }
 select,
-::picker(select) {
+select::picker(select) {
   appearance: base-select;
 }
 select:first-child {
@@ -277,18 +278,19 @@ select:open,
 select:hover {
   border-color: var(--blue);
 }
-::picker(select) {
+select::picker(select) {
   margin-block: 6px;
   background: var(--paper);
   color: var(--ink);
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 22px;
+  overflow: auto;
   padding: 6px;
   box-shadow: 0 12px 32px #10162426;
 }
 option {
   padding: 10px 12px;
-  border-radius: 10px;
+  border-radius: 16px;
   gap: 10px;
 }
 option:hover,
@@ -305,28 +307,40 @@ option:checked {
     rotate: 360deg;
   }
 }
-.icon.copy {
-  display: inline-flex;
-  vertical-align: middle;
-  margin-left: 4px;
-  color: var(--sub);
-  width: 30px;
-  height: 30px;
-  padding: 5px;
-}
 .remove:hover:not(:disabled) {
   color: var(--red);
 }
 .usage {
   overflow-wrap: anywhere;
 }
-.usage > div {
+.usage-text {
   flex: 1;
   min-width: 0;
 }
-.usage .flex {
-  justify-content: flex-end;
+.usage-actions {
+  display: flex;
+  flex-shrink: 0;
   align-items: center;
+}
+.usage-actions .icon {
+  padding: 7px;
+}
+button .speaker {
+  width: 23px;
+  height: 23px;
+}
+.deck-meter {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  white-space: nowrap;
+  color: var(--sub);
+  margin: -7px 0 20px;
+}
+.deck-meter .deck-progress {
+  margin: 0;
+  min-width: 0;
+  flex: 1;
 }
 dialog {
   margin: auto;
@@ -538,13 +552,15 @@ progress::-webkit-progress-value {
   padding: 8px 16px;
   margin-bottom: 15px;
 }
+.study-footer {
+  padding: 32px 0 16px;
+}
 .shortcuts {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 8px 24px;
   color: var(--sub);
-  margin: 4px 0 16px;
 }
 .shortcuts span {
   display: inline-flex;
@@ -587,15 +603,53 @@ progress::-webkit-progress-value {
   padding: 0 18px;
 }
 .word {
-  grid-template-columns: 1fr 1.15fr repeat(5, 38px);
-  gap: 6px;
+  grid-template-columns: 32px minmax(0, 1fr) minmax(0, 1.15fr) repeat(4, 38px);
+  gap: 2px 6px;
   align-items: center;
   padding: 15px 0;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.word-status {
+  color: var(--blue);
+}
+.word-status svg {
+  width: 21px;
+  height: 21px;
+}
+.word-status .new-word {
+  color: var(--sub);
+  opacity: 0.55;
+}
+.word-status .learned {
+  color: var(--green);
+}
+.word .open-word {
+  padding: 0;
+  font-weight: inherit;
+  text-align: left;
+  display: block;
+}
+.word:hover .open-word,
+.word .open-word:hover:not(:disabled) {
+  background: transparent;
+  color: var(--blue);
+}
+.word details,
+.word > .soft {
+  grid-column: 3/-1;
+}
+.word > .soft {
+  justify-self: start;
+}
+.word .usage {
+  margin: 8px 0 0;
+  max-width: none;
 }
 .word > div {
   padding-right: 10px;
 }
-.word > div:nth-child(2) {
+.word-fr {
   font-weight: 700;
 }
 .word small,
@@ -618,7 +672,6 @@ em {
 .stats,
 .grades {
   grid-template-columns: repeat(4, 1fr);
-  margin-bottom: 18px;
 }
 .stat {
   font-size: 13px;
@@ -701,8 +754,15 @@ input[type="checkbox"] {
   font-size: 12px;
   margin: 12px auto 0;
 }
-.center {
-  margin: auto;
+.reveal {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+.reveal .previous {
+  border: 1px solid var(--line);
+  color: var(--sub);
+  background: transparent;
 }
 .choices {
   grid-template-columns: 1fr 1fr;
@@ -752,7 +812,7 @@ input[type="checkbox"] {
   background: color-mix(in srgb, var(--grade) 14%, var(--paper));
 }
 .feedback {
-  margin: 15px 0;
+  margin: 15px 0 0;
   padding: 16px;
 }
 .feedback em {
