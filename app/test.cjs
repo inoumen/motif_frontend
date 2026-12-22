@@ -9,7 +9,10 @@ const { _electron } = require("playwright-core"),
   delete env.ELECTRON_RUN_AS_NODE;
   const app = await _electron.launch({
     executablePath: packaged
-      ? path.resolve("release/win-unpacked/Motif.exe")
+      ? path.resolve(
+          process.env.MOTIF_BUILD_DIR || "release",
+          "win-unpacked/Motif.exe",
+        )
       : require("electron"),
     args: [...(packaged ? [] : ["."]), "--user-data-dir=" + folder],
     env,
@@ -63,6 +66,7 @@ const { _electron } = require("playwright-core"),
     assert(audio > 9000);
     await w.screenshot({ path: ".test-home.png" });
     await click("Начать учить");
+    assert.equal(await w.locator("select").first().inputValue(), "5");
     await w.locator(".word summary").first().click();
     await w.locator(".word .usage").first().waitFor();
     await w.locator(".config .primary").click();
@@ -85,7 +89,7 @@ const { _electron } = require("playwright-core"),
         window.played++;
       };
     });
-    await w.locator(".face .usage button").click();
+    await w.locator('.face .usage [title="Озвучить пример"]').click();
     await w.waitForFunction(() => window.played === 1);
     await w.keyboard.press("Shift+s");
     await w.waitForFunction(() => window.played === 2);
@@ -93,6 +97,9 @@ const { _electron } = require("playwright-core"),
     await checkGrades();
     assert.equal(await count(".face .usage"), 1);
     await w.screenshot({ path: ".test-card.png" });
+    await w.keyboard.press("1");
+    await w.locator(".previous").click();
+    await click("Показать ответ");
     await w.keyboard.press("1");
     await w.keyboard.press("Escape");
     for (const m of ["Тест", "Письмо", "Аудирование", "Артикли"]) {
@@ -170,6 +177,41 @@ const { _electron } = require("playwright-core"),
     await w.waitForTimeout(350);
     await checkGrades();
     await w.screenshot({ path: ".test-dark.png" });
+    await w.locator('.face [title="Изменить пример"]').click();
+    await w.locator("dialog input[name=fr]").fill("Voici mon exemple.");
+    await click("Сохранить");
+    await w.waitForSelector('.face :text("Voici mon exemple.")');
+    await w.evaluate(() => {
+      navigator.clipboard.writeText = async (text) => {
+        window.copied = text;
+      };
+    });
+    await w.locator('.face [title="Копировать пример"]').click();
+    assert.equal(await w.evaluate(() => window.copied), "Voici mon exemple.");
+    await w.keyboard.press("Escape");
+    assert(await w.getByText("Артикли", { exact: true }).isDisabled());
+    await w.locator('[title="Удалить слово"]').first().click();
+    await click("Удалить");
+    await w.waitForFunction(
+      () => document.querySelectorAll(".word").length === 149,
+    );
+    await w.locator('[title="Удалить тему"]').click();
+    await click("Удалить");
+    await w.waitForSelector(".tile");
+    await w.reload();
+    await w.waitForSelector(".tile");
+    assert.equal(await count(".tile"), 40);
+    assert(
+      await w.evaluate(async () =>
+        Object.values((await window.motif.load()).edits).some(
+          (pair) => pair[0] === "Voici mon exemple.",
+        ),
+      ),
+    );
+    await click("Настройки");
+    await click("Восстановить все удалённые темы и слова");
+    await click("Мои темы");
+    assert.equal(await count(".tile"), 41);
     console.log("saved OK");
   } finally {
     await app.close();

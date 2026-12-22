@@ -56,6 +56,10 @@ else
         if (!sets.length) throw Error("Нет файлов вида 01_название.txt");
         return sets;
       }
+      let editKey;
+      ipcMain.handle("edit", (_, edits) => {
+        put(editKey, JSON.stringify(edits));
+      });
       ipcMain.handle("load", () => {
         let folder = get("folder") || defaults,
           sets,
@@ -67,7 +71,9 @@ else
           folder = defaults;
           sets = library(folder);
         }
+        editKey = "edits:" + (folder === defaults ? "builtin" : folder);
         return {
+          edits: JSON.parse(get(editKey) || "{}"),
           sets,
           warning,
           folder,
@@ -134,6 +140,8 @@ else
                 "piper/espeak-ng-data",
                 "--model",
                 "fr_FR-siwis-medium.onnx",
+                "--length_scale",
+                "1.1",
                 "--output_raw",
               ],
               {

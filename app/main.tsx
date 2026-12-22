@@ -2,6 +2,9 @@ import React, { useEffect, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { fsrs, createEmptyCard, type Card, type Grade } from "ts-fsrs";
 import {
+  Copy,
+  Trash2,
+  LoaderCircle,
   BookOpen,
   Layers,
   Star,
@@ -53,7 +56,9 @@ type RecordData = {
   count?: number;
   last?: number;
 };
+type Edits = Record<string, "deleted" | [string, string]>;
 type Library = {
+  edits: Edits;
   sets: Deck[];
   progress: Record<string, RecordData>;
   folder: string;
@@ -62,6 +67,7 @@ type Library = {
 declare global {
   interface Window {
     motif: {
+      edit(edits: Edits): Promise<void>;
       load(): Promise<Library>;
       save(id: string, p: RecordData): Promise<boolean>;
       audio(s: string): Promise<Uint8Array | null>;
@@ -147,12 +153,52 @@ async function say(w: Word) {
   source.start();
 }
 function App({ lib }: { lib: Library }) {
-  const { sets } = lib;
+  const [edits, setEdits] = useState(lib.edits);
+  const sets = React.useMemo(
+    () =>
+      lib.sets
+        .filter((d) => edits[d.code] !== "deleted")
+        .map((d) => ({
+          ...d,
+          words: d.words
+            .filter((x) => edits["removed:" + x.id] !== "deleted")
+            .map((x) => {
+              const usage = edits[x.id];
+              return Array.isArray(usage)
+                ? { ...x, usage, example: x.example ? usage[0] : "" }
+                : x;
+            }),
+        }))
+        .filter((d) => d.words.length),
+    [lib, edits],
+  );
+  const [target, setTarget] = useState<Word | Deck | null>(null);
+  const modal = useRef<HTMLDialogElement>(null);
+  const [deleting, setDeleting] = useState(false);
+  function manage(item: Word | Deck, remove = false) {
+    setTarget(item);
+    setDeleting(remove);
+    modal.current?.showModal();
+  }
+  async function commit(changes: Edits) {
+    try {
+      await api.edit(changes);
+      setEdits(changes);
+      modal.current?.close();
+      if (deleting && target) {
+        if ("code" in target || words.length === 1) navigate("library");
+        else M(0);
+      }
+    } catch {
+      E("Не удалось сохранить изменения.");
+      modal.current?.close();
+    }
+  }
   const [progress, setProgress] = useState(lib.progress);
   const [page, go] = useState("library"),
     [query, search] = useState(""),
     [mode, M] = useState(0),
-    [filter, F] = useState(0);
+    [filter, F] = useState(5);
   const [prefs, P] = useState(() => ({
     theme: false,
     ipa: true,
@@ -168,7 +214,8 @@ function App({ lib }: { lib: Library }) {
     P(b);
     localStorage.settings = JSON.stringify(b);
   };
-  const deck = sets.find((x) => x.code === prefs.code) || sets[0],
+  const deck = sets.find((x) => x.code === prefs.code) ||
+      sets[0] || { ...lib.sets[0], words: [] as Word[] },
     words = deck.words;
   const [queue, Q] = useState<Word[]>([]),
     [index, I] = useState(0),
@@ -178,7 +225,29 @@ function App({ lib }: { lib: Library }) {
     [result, B] = useState<boolean | null>(null);
   const [custom, C] = useState<{ id: string; u: string } | null>(null),
     [error, E] = useState(lib.warning),
-    [busy, L] = useState(false);
+    [busy, L] = useState("");
+  const history = useRef<{ before: RecordData; ok: boolean }[]>([]);
+  function previous() {
+    if (!index) return;
+    if (document.activeElement instanceof HTMLElement)
+      document.activeElement.blur();
+    stop();
+    L("");
+    for (let i = history.current.length - 1; i >= index - 1; i--) {
+      const { before, ok } = history.current.pop()!;
+      const item = queue[i];
+      update(item, {
+        card: before.card,
+        wrong: before.wrong,
+        count: before.count,
+        good: before.good,
+        last: before.last,
+      });
+      if (ok) S((n) => n - 1);
+    }
+    reset();
+    I(index - 1);
+  }
   const input = useRef<HTMLInputElement>(null);
   const state = (w: Word) => progress[w.id] || {};
   const due = (w: Word) => {
@@ -194,11 +263,16 @@ function App({ lib }: { lib: Library }) {
       state(w).wrong,
       !state(w).count,
     ][i];
-  const eligible = (w: Word) =>
-    mode !== 4 || (article(w) && !w.fr.includes(" / ") && !w.example);
+  const noun = (w: Word) =>
+    !!article(w) && !w.fr.includes(" / ") && !w.example && !/[,?!]/.test(w.fr);
+  const hasArticles =
+    !/выражение собственного мнения|повседневный французский/i.test(
+      deck.name,
+    ) && words.some(noun);
+  const eligible = (w: Word) => mode !== 4 || noun(w);
   const pool = words.filter(eligible),
     chosen = pool.filter((w) => test(w, filter));
-  const current = queue[index],
+  const current = words.find((x) => x.id === queue[index]?.id) || queue[index],
     rev = mode === 3 || (mode !== 4 && prefs.rev);
   const update = (w: Word, delta: RecordData) => {
     const p = { ...state(w), ...delta };
@@ -211,11 +285,12 @@ function App({ lib }: { lib: Library }) {
   };
   function navigate(p: string) {
     stop();
+    L("");
     go(p);
     search("");
     window.scrollTo(0, 0);
   }
-  function open(d: Deck, f = 0) {
+  function open(d: Deck, f = 5) {
     pref({ code: d.code });
     F(f);
     M(0);
@@ -240,6 +315,7 @@ function App({ lib }: { lib: Library }) {
           : list;
     Q(batch.slice(0, prefs.size));
     I(0);
+    history.current = [];
     S(0);
     reset();
     navigate("play");
@@ -256,9 +332,11 @@ function App({ lib }: { lib: Library }) {
       count: (prev.count || 0) + 1,
       last: +now,
     });
+    history.current.push({ before: prev, ok });
     if (ok) S((x) => x + 1);
   }
   function next() {
+    L("");
     stop();
     reset();
     if (index + 1 >= queue.length) navigate("done");
@@ -291,13 +369,25 @@ function App({ lib }: { lib: Library }) {
   const canPlayExample =
     current?.usage && (mode === 0 ? show : result !== null);
   function speakExample(word: Word) {
-    if (word.usage) speak({ ...word, fr: word.usage[0], example: "" });
+    if (word.usage)
+      speak({
+        ...word,
+        id: "example:" + word.id,
+        fr: word.usage[0],
+        example: "",
+      });
   }
   function speak(w: Word) {
-    L(true);
-    say(w)
-      .catch(() => E("Голос недоступен. Проверьте папку voice."))
-      .finally(() => L(false));
+    L(w.id);
+    const request = say(w),
+      token = seq;
+    request
+      .catch(() => {
+        if (token === seq) E("Голос недоступен. Проверьте папку voice.");
+      })
+      .finally(() => {
+        if (token === seq) L("");
+      });
   }
   async function picture(action: string) {
     try {
@@ -321,15 +411,29 @@ function App({ lib }: { lib: Library }) {
   }, []);
   useEffect(() => {
     function key(e: KeyboardEvent) {
-      if (e.repeat || e.ctrlKey || e.altKey || page !== "play") return;
+      if (
+        modal.current?.open ||
+        e.repeat ||
+        e.ctrlKey ||
+        e.altKey ||
+        page !== "play"
+      )
+        return;
       if (e.key === "Escape") {
         navigate("deck");
         return;
       }
       if (e.target instanceof HTMLInputElement && result === null) return;
+      if (e.key === "ArrowLeft" && !mode) {
+        previous();
+        return;
+      }
       const i = Number(e.key) - 1;
       if (e.key === "Enter" || e.code === "Space") {
-        if (e.target instanceof Element && e.target.closest(".usage button"))
+        if (
+          e.target instanceof Element &&
+          e.target.closest(".usage button, .copy, .previous")
+        )
           return;
         e.preventDefault();
         if (!mode) R(!show);
@@ -363,13 +467,34 @@ function App({ lib }: { lib: Library }) {
       </button>
     );
   };
-  const vol = (w: Word) => (
-    <button
-      title="Озвучить"
-      className={"icon " + (busy ? "pulse" : "")}
-      onClick={() => speak(w)}
-    >
+  const sound = (id: string) =>
+    busy === id ? (
+      <LoaderCircle className="spinner" aria-label="Загрузка" />
+    ) : (
       <Volume2 />
+    );
+  const [copied, setCopied] = useState("");
+  const copy = (text: string, title: string) => (
+    <button
+      className="icon copy"
+      title={title}
+      onClick={async (e) => {
+        e.stopPropagation();
+        try {
+          await navigator.clipboard.writeText(text);
+          setCopied(text);
+          setTimeout(() => setCopied((old) => (old === text ? "" : old)), 1400);
+        } catch {
+          E("Не удалось скопировать текст.");
+        }
+      }}
+    >
+      {copied === text ? <Check /> : <Copy />}
+    </button>
+  );
+  const vol = (w: Word) => (
+    <button title="Озвучить" className="icon" onClick={() => speak(w)}>
+      {sound(w.id)}
     </button>
   );
   const all = sets.flatMap((d) => d.words);
@@ -421,11 +546,22 @@ function App({ lib }: { lib: Library }) {
   const french = (x: Word) => (
     <>
       {x.fr}
+      {copy(x.fr, "Копировать слово")}
       {prefs.ipa && x.ipa && <em>[{x.ipa}]</em>}
     </>
   );
   const usage = (x: Word) =>
-    x.usage && (
+    !x.usage ? (
+      <button
+        className="soft copy"
+        onClick={(e) => {
+          e.stopPropagation();
+          manage(x);
+        }}
+      >
+        Добавить пример
+      </button>
+    ) : (
       <div className="usage" onClick={(e) => e.stopPropagation()}>
         <button
           type="button"
@@ -433,11 +569,21 @@ function App({ lib }: { lib: Library }) {
           title="Озвучить пример"
           onClick={() => speakExample(x)}
         >
-          <Volume2 />
+          {sound("example:" + x.id)}
         </button>
         <div>
           <div lang="fr">{x.usage[0]}</div>
           <div lang="ru">{x.usage[1]}</div>
+          <div className="flex">
+            {copy(x.usage[0], "Копировать пример")}
+            <button
+              className="icon"
+              title="Изменить пример"
+              onClick={() => manage(x)}
+            >
+              <PenLine />
+            </button>
+          </div>
         </div>
       </div>
     );
@@ -475,6 +621,84 @@ function App({ lib }: { lib: Library }) {
   );
   return (
     <div className={prefs.theme ? "dark shell" : "shell"}>
+      <dialog ref={modal} onClose={() => setTarget(null)}>
+        {target && (
+          <form
+            key={"code" in target ? target.code : target.id}
+            onSubmit={(e) => {
+              e.preventDefault();
+              const fields = new FormData(e.currentTarget);
+              const id = "code" in target ? target.code : target.id;
+              const fr = String(fields.get("fr")).trim();
+              if (!deleting && !fr) return;
+              commit({
+                ...edits,
+                [deleting && "id" in target ? "removed:" + id : id]: deleting
+                  ? "deleted"
+                  : [fr, String(fields.get("ru")).trim()],
+              });
+            }}
+          >
+            {deleting ? (
+              <>
+                <h3>
+                  Удалить {"code" in target ? "тему" : "слово"} «
+                  {"code" in target ? target.name : target.fr}»?
+                </h3>
+                <p>
+                  Изменения затронут только эту библиотеку. Восстановить
+                  удалённые карточки можно в настройках.
+                </p>
+              </>
+            ) : (
+              "id" in target && (
+                <>
+                  <h3>Пример · {target.fr}</h3>
+                  <label>
+                    На французском
+                    <input
+                      name="fr"
+                      required
+                      pattern=".*\S.*"
+                      maxLength={600}
+                      defaultValue={target.usage?.[0]}
+                    />
+                  </label>
+                  <label>
+                    Перевод
+                    <input
+                      name="ru"
+                      maxLength={600}
+                      defaultValue={target.usage?.[1]}
+                    />
+                  </label>
+                  {edits[target.id] && (
+                    <button
+                      type="button"
+                      className="soft"
+                      onClick={() => {
+                        const next = { ...edits };
+                        delete next[target.id];
+                        commit(next);
+                      }}
+                    >
+                      Вернуть исходный пример
+                    </button>
+                  )}
+                </>
+              )
+            )}
+            <div className="row">
+              <button type="button" onClick={() => modal.current?.close()}>
+                Отмена
+              </button>
+              <button className="primary">
+                {deleting ? "Удалить" : "Сохранить"}
+              </button>
+            </div>
+          </form>
+        )}
+      </dialog>
       <aside>
         {logo}
         <p>ФРАНЦУЗСКИЙ</p>
@@ -520,7 +744,7 @@ function App({ lib }: { lib: Library }) {
                 <h1>{nav.find((n) => n[0] === page)?.[1]}</h1>
                 {bar}
               </header>
-              {page === "library" && !query && (
+              {page === "library" && sets.length > 0 && !query && (
                 <section className="hero">
                   <div>
                     <p>
@@ -566,7 +790,7 @@ function App({ lib }: { lib: Library }) {
                       className="tile"
                       key={d.code}
                       onClick={() => {
-                        open(d, Math.max(scope, 0));
+                        open(d, scope > 0 ? scope : query ? 0 : 5);
                         if (query && !norm(d.name).includes(norm(query)))
                           search(query);
                       }}
@@ -642,6 +866,23 @@ function App({ lib }: { lib: Library }) {
           {page === "settings" && (
             <>
               <h1>Настройки</h1>
+              {Object.values(edits).includes("deleted") && (
+                <button
+                  className="soft"
+                  onClick={() => {
+                    setDeleting(false);
+                    commit(
+                      Object.fromEntries(
+                        Object.entries(edits).filter(
+                          ([, v]) => v !== "deleted",
+                        ),
+                      ),
+                    );
+                  }}
+                >
+                  Восстановить все удалённые темы и слова
+                </button>
+              )}
               <section>
                 <h3>Тренировка</h3>
                 {check("theme", "Тёмная тема")}
@@ -652,13 +893,14 @@ function App({ lib }: { lib: Library }) {
                   className="soft"
                   onClick={() =>
                     speak({
-                      ...words[0],
+                      ...lib.sets[0].words[0],
+                      id: "preview",
                       fr: "Bonjour ! Comment ça va ?",
                       example: "",
                     })
                   }
                 >
-                  <Volume2 />
+                  {sound("preview")}
                   {busy ? "Подготовка…" : "Проверить французский голос"}
                 </button>
               </section>
@@ -719,7 +961,16 @@ function App({ lib }: { lib: Library }) {
             <>
               <header>
                 <h1>{deck.name}</h1>
-                <span>{words.length} карточек</span>
+                <span>
+                  Пройдено {ds.seen} из {words.length}
+                </span>
+                <button
+                  className="icon remove"
+                  title="Удалить тему"
+                  onClick={() => manage(deck, true)}
+                >
+                  <Trash2 />
+                </button>
               </header>
               <section>
                 <div className="modes">
@@ -728,6 +979,7 @@ function App({ lib }: { lib: Library }) {
                     return (
                       <button
                         key={n}
+                        disabled={i === 4 && !hasArticles}
                         className={mode === i ? "active" : ""}
                         onClick={() => M(i)}
                       >
@@ -820,13 +1072,22 @@ function App({ lib }: { lib: Library }) {
                     </div>
                     <div>
                       {french(x)}
-                      {x.usage && (
+                      {x.usage ? (
                         <details>
                           <summary>Пример</summary>
                           {usage(x)}
                         </details>
+                      ) : (
+                        usage(x)
                       )}
                     </div>
+                    <button
+                      className="icon remove"
+                      title="Удалить слово"
+                      onClick={() => manage(x, true)}
+                    >
+                      <Trash2 />
+                    </button>
                     {vol(x)}
                     {flag(x, "star")}
                     {flag(x, "hard")}
@@ -845,7 +1106,22 @@ function App({ lib }: { lib: Library }) {
           {onPlay && w && (
             <div className="study">
               <header>
-                <h3>{modes[mode]}</h3>
+                {mode === 0 ? (
+                  <button
+                    className="soft previous"
+                    disabled={!index}
+                    title="Вернуться и отменить последнюю оценку"
+                    onClick={previous}
+                  >
+                    <ArrowLeft />
+                    Назад
+                  </button>
+                ) : (
+                  <h3>{modes[mode]}</h3>
+                )}
+                <span>
+                  Пройдено {ds.seen} из {words.length}
+                </span>
                 <b>
                   {index + 1} / {queue.length}
                 </b>
@@ -890,23 +1166,33 @@ function App({ lib }: { lib: Library }) {
                   )}
                   {mode === 3 && result === null ? (
                     <button className="listen" onClick={() => speak(w)}>
-                      <Headphones />
+                      {busy ? sound(w.id) : <Headphones />}
                       {busy ? "Подготовка…" : "Прослушать ещё раз"}
                     </button>
                   ) : (
                     <h2>
-                      {mode === 4
-                        ? "… " + clean(w.fr).replace(/^(le |la |les |l')/, "")
-                        : show !== rev
-                          ? french(w)
-                          : w.ru}
+                      {mode === 4 ? (
+                        "… " + clean(w.fr).replace(/^(le |la |les |l')/, "")
+                      ) : show !== rev ? (
+                        french(w)
+                      ) : (
+                        <>
+                          {w.ru}
+                          {copy(w.ru, "Копировать перевод")}
+                        </>
+                      )}
                     </h2>
                   )}
                   {rev &&
                     !show &&
                     result === null &&
                     mode !== 3 &&
-                    w.example && <small>{w.example}</small>}
+                    w.example && (
+                      <small>
+                        {w.example}
+                        {copy(w.example, "Копировать пример")}
+                      </small>
+                    )}
                   {mode === 0 && show && usage(w)}
                   {mode === 0 && (
                     <small>

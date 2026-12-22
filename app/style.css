@@ -254,6 +254,108 @@ select,
 }
 select {
   font-size: 14px;
+  padding: 11px 16px;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+}
+select,
+::picker(select) {
+  appearance: base-select;
+}
+select:first-child {
+  min-width: 205px;
+}
+select::picker-icon {
+  color: var(--blue);
+  transition: rotate 0.18s;
+}
+select:open::picker-icon {
+  rotate: 180deg;
+}
+select:open,
+select:hover {
+  border-color: var(--blue);
+}
+::picker(select) {
+  margin-block: 6px;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 6px;
+  box-shadow: 0 12px 32px #10162426;
+}
+option {
+  padding: 10px 12px;
+  border-radius: 10px;
+  gap: 10px;
+}
+option:hover,
+option:focus,
+option:checked {
+  background: var(--soft);
+  color: var(--blue);
+}
+.spinner {
+  animation: spin 0.85s linear infinite;
+}
+@keyframes spin {
+  to {
+    rotate: 360deg;
+  }
+}
+.icon.copy {
+  display: inline-flex;
+  vertical-align: middle;
+  margin-left: 4px;
+  color: var(--sub);
+  width: 30px;
+  height: 30px;
+  padding: 5px;
+}
+.remove:hover:not(:disabled) {
+  color: var(--red);
+}
+.usage {
+  overflow-wrap: anywhere;
+}
+.usage > div {
+  flex: 1;
+  min-width: 0;
+}
+.usage .flex {
+  justify-content: flex-end;
+  align-items: center;
+}
+dialog {
+  margin: auto;
+  width: min(480px, 90vw);
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 14px 60px #10162433;
+}
+dialog::backdrop {
+  background: #0b152d70;
+}
+dialog form,
+dialog label {
+  display: grid;
+  gap: 14px;
+}
+dialog label {
+  gap: 6px;
+}
+dialog form input {
+  width: 100%;
+  min-width: 0;
+  color: var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px;
 }
 .search {
   width: 280px;
@@ -485,7 +587,7 @@ progress::-webkit-progress-value {
   padding: 0 18px;
 }
 .word {
-  grid-template-columns: 1fr 1.15fr repeat(4, 38px);
+  grid-template-columns: 1fr 1.15fr repeat(5, 38px);
   gap: 6px;
   align-items: center;
   padding: 15px 0;
