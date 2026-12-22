@@ -269,9 +269,9 @@ const { _electron } = require("playwright-core"),
     await w.locator(".tile").click();
     assert.equal(await count(".word"), 150);
     await w.locator(".word summary").first().click();
-    assert.match(
+    assert.equal(
       await w.locator(".word .usage").first().innerText(),
-      /réserver/,
+      require("./examples.json")["33|penser à"].join("\n"),
     );
     await w.screenshot({ path: ".test-scroll.png" });
     await w.locator(".modes button").first().click();

@@ -1,7 +1,6 @@
-const examples = require("./examples.json");
 const fs = require("node:fs"),
   path = require("node:path");
-function decks(folder) {
+function decks(folder, examples = require("./examples.json")) {
   return fs
     .readdirSync(folder)
     .filter((n) => /^\d\d_.+\.txt$/i.test(n))
@@ -29,16 +28,18 @@ function decks(folder) {
           if (seen.has(id)) throw Error(file + " · повтор " + fr);
           seen.add(id);
           const separator = example ? ru.indexOf(" — ") : -1;
-          const usage = example
-            ? [example, separator < 0 ? "" : ru.slice(separator + 3)]
-            : examples[id];
+          const usage =
+            examples[id] ??
+            (example
+              ? [example, separator < 0 ? "" : ru.slice(separator + 3)]
+              : undefined);
           return [
             {
               id,
               ru: separator < 0 ? ru : ru.slice(0, separator),
               fr,
               ipa,
-              example,
+              example: example ? usage[0] : "",
               usage,
             },
           ];

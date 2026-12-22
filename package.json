@@ -1,9 +1,10 @@
 {
   "name": "motif-fr",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "main": "app/main.cjs",
   "scripts": {
-    "build": "tsc --noEmit && node app/art.cjs && vite build",
+    "samples": "node scripts/merge-samples.cjs",
+    "build": "npm run samples && tsc --noEmit && node app/art.cjs && vite build",
     "start": "npm run build && electron .",
     "pack": "node app/icon.mjs && npm run build && electron-builder --win nsis --publish never",
     "test": "node app/test.cjs"
